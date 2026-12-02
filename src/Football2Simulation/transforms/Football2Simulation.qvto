@@ -16,7 +16,6 @@ main() {
 -- Match -> Simulation
 mapping FOOTBALL::Match::toSimulation() : SIM::Simulation {
 	matchId := self.id;
-	ticks := 1000;          -- pass attempts per match
 	numOfRuns := runs();
 	team := self.team->map toSimTeam();
 }

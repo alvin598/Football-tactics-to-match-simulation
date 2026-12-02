@@ -31,7 +31,6 @@ import simulationMM.SimulationMMPackage;
  * </p>
  * <ul>
  *   <li>{@link simulationMM.impl.SimulationImpl#getMatchId <em>Match Id</em>}</li>
- *   <li>{@link simulationMM.impl.SimulationImpl#getTicks <em>Ticks</em>}</li>
  *   <li>{@link simulationMM.impl.SimulationImpl#getTeam <em>Team</em>}</li>
  *   <li>{@link simulationMM.impl.SimulationImpl#getNumOfRuns <em>Num Of Runs</em>}</li>
  * </ul>
@@ -58,26 +57,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 	 * @ordered
 	 */
 	protected int matchId = MATCH_ID_EDEFAULT;
-
-	/**
-	 * The default value of the '{@link #getTicks() <em>Ticks</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see #getTicks()
-	 * @generated
-	 * @ordered
-	 */
-	protected static final int TICKS_EDEFAULT = 0;
-
-	/**
-	 * The cached value of the '{@link #getTicks() <em>Ticks</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see #getTicks()
-	 * @generated
-	 * @ordered
-	 */
-	protected int ticks = TICKS_EDEFAULT;
 
 	/**
 	 * The cached value of the '{@link #getTeam() <em>Team</em>}' containment reference list.
@@ -157,29 +136,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 	 * @generated
 	 */
 	@Override
-	public int getTicks() {
-		return ticks;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public void setTicks(int newTicks) {
-		int oldTicks = ticks;
-		ticks = newTicks;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, SimulationMMPackage.SIMULATION__TICKS, oldTicks, ticks));
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
 	public EList<SimTeam> getTeam() {
 		if (team == null) {
 			team = new EObjectContainmentEList<SimTeam>(SimTeam.class, this, SimulationMMPackage.SIMULATION__TEAM);
@@ -234,8 +190,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 		switch (featureID) {
 			case SimulationMMPackage.SIMULATION__MATCH_ID:
 				return getMatchId();
-			case SimulationMMPackage.SIMULATION__TICKS:
-				return getTicks();
 			case SimulationMMPackage.SIMULATION__TEAM:
 				return getTeam();
 			case SimulationMMPackage.SIMULATION__NUM_OF_RUNS:
@@ -255,9 +209,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 		switch (featureID) {
 			case SimulationMMPackage.SIMULATION__MATCH_ID:
 				setMatchId((Integer)newValue);
-				return;
-			case SimulationMMPackage.SIMULATION__TICKS:
-				setTicks((Integer)newValue);
 				return;
 			case SimulationMMPackage.SIMULATION__TEAM:
 				getTeam().clear();
@@ -281,9 +232,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 			case SimulationMMPackage.SIMULATION__MATCH_ID:
 				setMatchId(MATCH_ID_EDEFAULT);
 				return;
-			case SimulationMMPackage.SIMULATION__TICKS:
-				setTicks(TICKS_EDEFAULT);
-				return;
 			case SimulationMMPackage.SIMULATION__TEAM:
 				getTeam().clear();
 				return;
@@ -304,8 +252,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 		switch (featureID) {
 			case SimulationMMPackage.SIMULATION__MATCH_ID:
 				return matchId != MATCH_ID_EDEFAULT;
-			case SimulationMMPackage.SIMULATION__TICKS:
-				return ticks != TICKS_EDEFAULT;
 			case SimulationMMPackage.SIMULATION__TEAM:
 				return team != null && !team.isEmpty();
 			case SimulationMMPackage.SIMULATION__NUM_OF_RUNS:
@@ -326,8 +272,6 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 		StringBuilder result = new StringBuilder(super.toString());
 		result.append(" (matchId: ");
 		result.append(matchId);
-		result.append(", ticks: ");
-		result.append(ticks);
 		result.append(", numOfRuns: ");
 		result.append(numOfRuns);
 		result.append(')');

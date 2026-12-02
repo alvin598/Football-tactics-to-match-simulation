@@ -4,7 +4,7 @@
     <semanticResources>simulationMM.ecore</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_pPSncN6QEfGC1-a6hiTDag">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_qy8ykN6QEfGC1-a6hiTDag" name="simulationMM class diagram" repPath="#_qyzBkN6QEfGC1-a6hiTDag" changeId="1795612150977">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_qy8ykN6QEfGC1-a6hiTDag" name="simulationMM class diagram" repPath="#_qyzBkN6QEfGC1-a6hiTDag" changeId="1796221136667">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="simulationMM.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -28,10 +28,6 @@
             <children xmi:type="notation:Node" xmi:id="_2UtkkN6bEfGC1-a6hiTDag" type="3010" element="_2UjMgN6bEfGC1-a6hiTDag">
               <styles xmi:type="notation:FontStyle" xmi:id="_2Utkkd6bEfGC1-a6hiTDag" fontColor="2697711" fontName=".AppleSystemUIFont" fontHeight="8"/>
               <layoutConstraint xmi:type="notation:Location" xmi:id="_2Utkkt6bEfGC1-a6hiTDag"/>
-            </children>
-            <children xmi:type="notation:Node" xmi:id="_S7Lc4OfrEfGQ6YrZzdfLOw" type="3010" element="_S60QgefrEfGQ6YrZzdfLOw">
-              <styles xmi:type="notation:FontStyle" xmi:id="_S7Lc4efrEfGQ6YrZzdfLOw" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
-              <layoutConstraint xmi:type="notation:Location" xmi:id="_S7Lc4ufrEfGQ6YrZzdfLOw"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_VF_2IOjREfG2iYq0bdzvUA" type="3010" element="_VF5vgOjREfG2iYq0bdzvUA">
               <styles xmi:type="notation:FontStyle" xmi:id="_VF_2IejREfG2iYq0bdzvUA" fontColor="2697711" fontName="Segoe UI" fontHeight="8"/>
@@ -138,14 +134,6 @@
         <target xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/matchId"/>
         <semanticElements xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/matchId"/>
         <ownedStyle xmi:type="diagram:BundledImage" uid="_5wiLMt6bEfGC1-a6hiTDag" labelAlignment="LEFT" description="_5wiLMN6bEfGC1-a6hiTDag">
-          <labelFormat>bold</labelFormat>
-        </ownedStyle>
-        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
-      </ownedElements>
-      <ownedElements xmi:type="diagram:DNodeListElement" uid="_S60QgefrEfGQ6YrZzdfLOw" name="ticks : EInt" tooltipText="">
-        <target xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/ticks"/>
-        <semanticElements xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/ticks"/>
-        <ownedStyle xmi:type="diagram:BundledImage" uid="_S61eoOfrEfGQ6YrZzdfLOw" labelAlignment="LEFT" description="_5wiLMN6bEfGC1-a6hiTDag">
           <labelFormat>bold</labelFormat>
         </ownedStyle>
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>

@@ -154,18 +154,8 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 	 * @generated
 	 */
 	@Override
-	public EAttribute getSimulation_Ticks() {
-		return (EAttribute)simulationEClass.getEStructuralFeatures().get(1);
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
 	public EReference getSimulation_Team() {
-		return (EReference)simulationEClass.getEStructuralFeatures().get(2);
+		return (EReference)simulationEClass.getEStructuralFeatures().get(1);
 	}
 
 	/**
@@ -175,7 +165,7 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 	 */
 	@Override
 	public EAttribute getSimulation_NumOfRuns() {
-		return (EAttribute)simulationEClass.getEStructuralFeatures().get(3);
+		return (EAttribute)simulationEClass.getEStructuralFeatures().get(2);
 	}
 
 	/**
@@ -359,7 +349,6 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 		// Create classes and their features
 		simulationEClass = createEClass(SIMULATION);
 		createEAttribute(simulationEClass, SIMULATION__MATCH_ID);
-		createEAttribute(simulationEClass, SIMULATION__TICKS);
 		createEReference(simulationEClass, SIMULATION__TEAM);
 		createEAttribute(simulationEClass, SIMULATION__NUM_OF_RUNS);
 
@@ -415,7 +404,6 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 		// Initialize classes, features, and operations; add parameters
 		initEClass(simulationEClass, Simulation.class, "Simulation", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEAttribute(getSimulation_MatchId(), ecorePackage.getEInt(), "matchId", null, 1, 1, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getSimulation_Ticks(), ecorePackage.getEInt(), "ticks", null, 1, 1, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getSimulation_Team(), this.getSimTeam(), null, "team", null, 2, 2, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getSimulation_NumOfRuns(), ecorePackage.getEInt(), "numOfRuns", null, 1, 1, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 

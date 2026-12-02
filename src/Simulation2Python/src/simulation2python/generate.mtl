@@ -1,7 +1,38 @@
 [module generate('http://lnu.se/4dt903/simulation')/]
 
-[comment right now it creates an empty file /]
+[comment Generates match_<matchId>.py: the two teams from the model + a call to run_many in the simulation engine /]
+[comment @main /]
 [template public generateSimulation(aSimulation : simulationMM::Simulation)]
   [file ('match_' + aSimulation.matchId.toString() + '.py', overwrite, 'UTF-8')]
+    from sample_match_simulation_realistic import run_many, Team, Formation, Depth, PassingStyle, TICKS_MEAN, TICKS_SD
+    import json
+
+
+    RUNS = [aSimulation.numOfRuns/]
+
+    [aSimulation.team->select(t | t.homeTeam)->first().pythonTeam()/]
+
+    [aSimulation.team->select(t | not t.homeTeam)->first().pythonTeam()/]
+
+
+    if __name__ == "__main__":
+
+        result = run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)
+
+        with open("match_[aSimulation.matchId/]_results.json", "w", encoding="utf-8") as f:
+            json.dump(result, f, indent=4, ensure_ascii=False)
   [/file]
+[/template]
+
+[comment HOME = Team(...) or AWAY = Team(...) for a SimTeam /]
+[template private pythonTeam(t : simulationMM::SimTeam)]
+  [if (t.homeTeam)]HOME[else]AWAY[/if] = Team("[t.name/]",
+              home_team=[if (t.homeTeam)]True[else]False[/if],
+              passing=[t.passing/],
+              recovery=[t.recovery/],
+              shooting=[t.shooting/],
+              goalkeeping=[t.goalkeeping/],
+              formation=Formation.[t.formation/],
+              depth=Depth.[t.depth/],
+              style=PassingStyle.[t.passingStyle/])
 [/template]

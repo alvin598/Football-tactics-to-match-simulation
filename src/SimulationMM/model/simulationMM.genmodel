@@ -23,7 +23,6 @@
     </genEnums>
     <genClasses ecoreClass="simulationMM.ecore#//Simulation">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Simulation/matchId"/>
-      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Simulation/ticks"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference simulationMM.ecore#//Simulation/team"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Simulation/numOfRuns"/>
     </genClasses>

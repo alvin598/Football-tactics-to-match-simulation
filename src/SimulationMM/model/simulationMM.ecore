@@ -4,7 +4,6 @@
   <eClassifiers xsi:type="ecore:EClass" name="Simulation">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="matchId" lowerBound="1"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="ticks" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="team" lowerBound="2" upperBound="2"
         eType="#//SimTeam" containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="numOfRuns" lowerBound="1"

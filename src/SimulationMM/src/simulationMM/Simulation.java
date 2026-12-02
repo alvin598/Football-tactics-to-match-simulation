@@ -16,7 +16,6 @@ import org.eclipse.emf.ecore.EObject;
  * </p>
  * <ul>
  *   <li>{@link simulationMM.Simulation#getMatchId <em>Match Id</em>}</li>
- *   <li>{@link simulationMM.Simulation#getTicks <em>Ticks</em>}</li>
  *   <li>{@link simulationMM.Simulation#getTeam <em>Team</em>}</li>
  *   <li>{@link simulationMM.Simulation#getNumOfRuns <em>Num Of Runs</em>}</li>
  * </ul>
@@ -47,28 +46,6 @@ public interface Simulation extends EObject {
 	 * @generated
 	 */
 	void setMatchId(int value);
-
-	/**
-	 * Returns the value of the '<em><b>Ticks</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Ticks</em>' attribute.
-	 * @see #setTicks(int)
-	 * @see simulationMM.SimulationMMPackage#getSimulation_Ticks()
-	 * @model required="true"
-	 * @generated
-	 */
-	int getTicks();
-
-	/**
-	 * Sets the value of the '{@link simulationMM.Simulation#getTicks <em>Ticks</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Ticks</em>' attribute.
-	 * @see #getTicks()
-	 * @generated
-	 */
-	void setTicks(int value);
 
 	/**
 	 * Returns the value of the '<em><b>Team</b></em>' containment reference list.

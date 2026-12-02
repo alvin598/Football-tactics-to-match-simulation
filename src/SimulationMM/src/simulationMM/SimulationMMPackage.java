@@ -77,22 +77,13 @@ public interface SimulationMMPackage extends EPackage {
 	int SIMULATION__MATCH_ID = 0;
 
 	/**
-	 * The feature id for the '<em><b>Ticks</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int SIMULATION__TICKS = 1;
-
-	/**
 	 * The feature id for the '<em><b>Team</b></em>' containment reference list.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int SIMULATION__TEAM = 2;
+	int SIMULATION__TEAM = 1;
 
 	/**
 	 * The feature id for the '<em><b>Num Of Runs</b></em>' attribute.
@@ -101,7 +92,7 @@ public interface SimulationMMPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int SIMULATION__NUM_OF_RUNS = 3;
+	int SIMULATION__NUM_OF_RUNS = 2;
 
 	/**
 	 * The number of structural features of the '<em>Simulation</em>' class.
@@ -110,7 +101,7 @@ public interface SimulationMMPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int SIMULATION_FEATURE_COUNT = 4;
+	int SIMULATION_FEATURE_COUNT = 3;
 
 	/**
 	 * The number of operations of the '<em>Simulation</em>' class.
@@ -318,17 +309,6 @@ public interface SimulationMMPackage extends EPackage {
 	 * @generated
 	 */
 	EAttribute getSimulation_MatchId();
-
-	/**
-	 * Returns the meta object for the attribute '{@link simulationMM.Simulation#getTicks <em>Ticks</em>}'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the meta object for the attribute '<em>Ticks</em>'.
-	 * @see simulationMM.Simulation#getTicks()
-	 * @see #getSimulation()
-	 * @generated
-	 */
-	EAttribute getSimulation_Ticks();
 
 	/**
 	 * Returns the meta object for the containment reference list '{@link simulationMM.Simulation#getTeam <em>Team</em>}'.
@@ -552,14 +532,6 @@ public interface SimulationMMPackage extends EPackage {
 		 * @generated
 		 */
 		EAttribute SIMULATION__MATCH_ID = eINSTANCE.getSimulation_MatchId();
-
-		/**
-		 * The meta object literal for the '<em><b>Ticks</b></em>' attribute feature.
-		 * <!-- begin-user-doc -->
-		 * <!-- end-user-doc -->
-		 * @generated
-		 */
-		EAttribute SIMULATION__TICKS = eINSTANCE.getSimulation_Ticks();
 
 		/**
 		 * The meta object literal for the '<em><b>Team</b></em>' containment reference list feature.
