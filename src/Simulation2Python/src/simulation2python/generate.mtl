@@ -6,6 +6,7 @@
   [file ('match_' + aSimulation.matchId.toString() + '.py', overwrite, 'UTF-8')]
     from sample_match_simulation_realistic import run_many, Team, Formation, Depth, PassingStyle, TICKS_MEAN, TICKS_SD
     import json
+    from pathlib import Path
 
 
     RUNS = [aSimulation.numOfRuns/]
@@ -19,7 +20,10 @@
 
         result = run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)
 
-        with open("match_[aSimulation.matchId/]_results.json", "w", encoding="utf-8") as f:
+        # results/ next to this script, no matter which folder it is run from
+        out = Path(__file__).parent / "results" / "match_[aSimulation.matchId/]_results.json"
+        out.parent.mkdir(exist_ok=True)
+        with open(out, "w", encoding="utf-8") as f:
             json.dump(result, f, indent=4, ensure_ascii=False)
   [/file]
 [/template]

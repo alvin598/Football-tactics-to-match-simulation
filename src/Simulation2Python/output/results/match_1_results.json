@@ -1,0 +1,28 @@
+{
+    "numOfRuns": 67,
+    "homeWinRate": 0.8208955223880597,
+    "drawRate": 0.1044776119402985,
+    "awayWinRate": 0.07462686567164178,
+    "avgGoals": 7.223880597014926,
+    "avgShots": 50.791044776119406,
+    "avgPasses": 987.3582089552239,
+    "home": {
+        "name": "Växjö FC",
+        "avgGoals": 5.149253731343284,
+        "avgShots": 38.776119402985074,
+        "avgPasses": 581.7164179104477,
+        "possession": 0.5894039671954575
+    },
+    "away": {
+        "name": "Kalmar aik",
+        "avgGoals": 2.074626865671642,
+        "avgShots": 12.014925373134329,
+        "avgPasses": 405.64179104477614,
+        "possession": 0.41059603280454227
+    },
+    "predictedScore": {
+        "homeGoals": 8,
+        "awayGoals": 3,
+        "frequency": 0.07462686567164178
+    }
+}
