@@ -19,6 +19,7 @@ distribution (mean 1000, sd 100), as in real matches.
 import random
 from collections import Counter
 from enum import Enum
+import json
 
 
 class Zone(Enum):
@@ -230,22 +231,37 @@ class MatchSimulation:
         return stats, events
 
 
+def predicted_score(scores, home_wins, draws, away_wins):
+    # Step 1: the outcome (home win / draw / away win) that happened most often
+    outcome = max((home_wins, "home"), (draws, "draw"), (away_wins, "away"))[1]
+    # Step 2: the most common score among the runs with that outcome
+    matching = Counter({(h, a): c for (h, a), c in scores.items()
+                        if (outcome == "home" and h > a)
+                        or (outcome == "draw" and h == a)
+                        or (outcome == "away" and h < a)})
+    return matching.most_common(1)[0]  # ((home goals, away goals), count)
+
+
 def run_many(home, away, ticks_mean, ticks_sd, n):
-    # Play the same match n times and print a summary
+    # Play the same match n times, print a summary and return the result
     home_wins = 0
     draws = 0
     away_wins = 0
-    goals = shots = passes = completed = 0
     scores = Counter()
+    totals = {}
+    for team in (home, away):
+        totals[team] = {"goals": 0, "shots": 0, "passes": 0, "possession": 0.0}
 
     for i in range(n):
         stats, _ = MatchSimulation(home, away, ticks_mean, ticks_sd, seed=i).run()
         h, a = stats[home]["goals"], stats[away]["goals"]
         scores[(h, a)] += 1
-        goals += h + a
-        shots += stats[home]["shots"] + stats[away]["shots"]
-        passes += stats[home]["passes"] + stats[away]["passes"]
-        completed += stats[home]["completed"] + stats[away]["completed"]
+        ticks_played = stats[home]["possession"] + stats[away]["possession"]
+        for team in (home, away):
+            totals[team]["goals"] += stats[team]["goals"]
+            totals[team]["shots"] += stats[team]["shots"]
+            totals[team]["passes"] += stats[team]["passes"]
+            totals[team]["possession"] += stats[team]["possession"] / ticks_played  # share of this match
         if h > a:
             home_wins += 1
         elif h == a:
@@ -253,19 +269,44 @@ def run_many(home, away, ticks_mean, ticks_sd, n):
         else:
             away_wins += 1
 
-    print(f"\n--- {n} simulations ---")
-    print(f"Home win {home_wins / n:6.1%}   Draw {draws / n:6.1%}   Away win {away_wins / n:6.1%}")
-    print(f"Average goals per match: {goals / n:.2f}")
-    print(f"Average shots per match: {shots / n:.2f}  (conversion {goals / shots:.1%})")
-    print(f"Average passes per match: {passes / n:.0f}  (completion {completed / passes:.1%})")
-    print("Most common scores:",
-          ", ".join(f"{h}-{a} ({c / n:.1%})" for (h, a), c in scores.most_common(5)))
-    most_goals = max(sum(score) for score in scores)
-    highest_scoring = [f"{h}-{a}" for (h, a) in scores if h + a == most_goals]
-    biggest_margin = max(abs(h - a) for h, a in scores)
-    widest_wins = [f"{h}-{a}" for (h, a) in scores if abs(h - a) == biggest_margin]
-    print(f"Most goals in a match: {most_goals} ({', '.join(highest_scoring)})")
-    print(f"Biggest winning margin: {biggest_margin} goals ({', '.join(widest_wins)})")
+    # Averages per team: totals / n
+    teams = {}
+    for side, team in (("home", home), ("away", away)):
+        teams[side] = {
+            "name": team.name,
+            "avgGoals": totals[team]["goals"] / n,
+            "avgShots": totals[team]["shots"] / n,
+            "avgPasses": totals[team]["passes"] / n,
+            "possession": totals[team]["possession"] / n,
+        }
+
+    (score_h, score_a), score_count = predicted_score(scores, home_wins, draws, away_wins)
+
+    result = {
+        "numOfRuns": n,
+        "homeWinRate": home_wins / n,
+        "drawRate": draws / n,
+        "awayWinRate": away_wins / n,
+        # Match averages: home + away
+        "avgGoals": teams["home"]["avgGoals"] + teams["away"]["avgGoals"],
+        "avgShots": teams["home"]["avgShots"] + teams["away"]["avgShots"],
+        "avgPasses": teams["home"]["avgPasses"] + teams["away"]["avgPasses"],
+        "home": teams["home"],
+        "away": teams["away"],
+        "predictedScore": {"homeGoals": score_h, "awayGoals": score_a, "frequency": score_count / n},
+    }
+
+    print(f"\n--- {n} simulations: {home.name} vs {away.name} ---")
+    print(f"Home win {result['homeWinRate']:6.1%}   Draw {result['drawRate']:6.1%}   "
+          f"Away win {result['awayWinRate']:6.1%}")
+    print(f"{'':<20}{home.name:>12}{away.name:>12}{'Match':>12}")
+    for label, key in (("Avg goals", "avgGoals"), ("Avg shots", "avgShots"), ("Avg passes", "avgPasses")):
+        print(f"{label:<20}{teams['home'][key]:>12.2f}{teams['away'][key]:>12.2f}{result[key]:>12.2f}")
+    print(f"{'Possession':<20}{teams['home']['possession']:>12.0%}{teams['away']['possession']:>12.0%}")
+    print(f"Predicted score: {home.name} {score_h} - {score_a} {away.name} "
+          f"(happened in {score_count / n:.1%} of the runs)")
+
+    return result
 
 
 # =============================================================================
@@ -287,21 +328,7 @@ AWAY = Team("Kalmar AIK", home_team = False,
 if __name__ == "__main__":
     stats, events = MatchSimulation(HOME, AWAY, TICKS_MEAN, TICKS_SD, seed=42).run()
 
-    print(f"{HOME.name} vs {AWAY.name}\n")
-    for minute, kind, text in events:
-        if kind == "shot":
-            print(f"{minute:>3}'  {text}")
+    result =run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)
 
-    h, a = stats[HOME], stats[AWAY]
-    print(f"\nFull time: {HOME.name} {h['goals']} - {a['goals']} {AWAY.name}\n")
-    print(f"{'':<20}{HOME.name:>12}{AWAY.name:>12}")
-    total = h["possession"] + a["possession"]
-    print(f"{'Possession':<20}{h['possession'] / total:>12.0%}{a['possession'] / total:>12.0%}")
-    home_passes = f"{h['passes']} ({h['completed']})"
-    away_passes = f"{a['passes']} ({a['completed']})"
-    print(f"{'Passes (completed)':<20}{home_passes:>12}{away_passes:>12}")
-    print(f"{'Recoveries':<20}{h['recoveries']:>12}{a['recoveries']:>12}")
-    print(f"{'Shots':<20}{h['shots']:>12}{a['shots']:>12}")
-    print(f"{'Total events':<20}{len(events):>24}")
-
-    run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)
+    with open("match_simulation_realistic_results.json", "w") as f:
+        json.dump(result, f, indent=4, ensure_ascii=False)
