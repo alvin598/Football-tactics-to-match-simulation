@@ -1,0 +1,28 @@
+{
+    "numOfRuns": 1000,
+    "homeWinRate": 0.447,
+    "drawRate": 0.314,
+    "awayWinRate": 0.239,
+    "avgGoals": 1.779,
+    "avgShots": 11.236999999999998,
+    "avgPasses": 1002.22,
+    "home": {
+        "name": "Vaxjo FC",
+        "avgGoals": 1.064,
+        "avgShots": 6.459,
+        "avgPasses": 528.68,
+        "possession": 0.5274339737208384
+    },
+    "away": {
+        "name": "Kalmar AIK",
+        "avgGoals": 0.715,
+        "avgShots": 4.778,
+        "avgPasses": 473.54,
+        "possession": 0.4725660262791617
+    },
+    "predictedScore": {
+        "homeGoals": 1,
+        "awayGoals": 0,
+        "frequency": 0.188
+    }
+}
