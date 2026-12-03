@@ -193,7 +193,7 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 	 * @generated
 	 */
 	@Override
-	public EAttribute getMatch_ShotConversion() {
+	public EAttribute getMatch_AvgPasses() {
 		return (EAttribute) matchEClass.getEStructuralFeatures().get(7);
 	}
 
@@ -203,28 +203,8 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 	 * @generated
 	 */
 	@Override
-	public EAttribute getMatch_AvgPasses() {
-		return (EAttribute) matchEClass.getEStructuralFeatures().get(8);
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public EAttribute getMatch_PassCompletion() {
-		return (EAttribute) matchEClass.getEStructuralFeatures().get(9);
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
 	public EReference getMatch_Home() {
-		return (EReference) matchEClass.getEStructuralFeatures().get(10);
+		return (EReference) matchEClass.getEStructuralFeatures().get(8);
 	}
 
 	/**
@@ -234,7 +214,7 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 	 */
 	@Override
 	public EReference getMatch_Away() {
-		return (EReference) matchEClass.getEStructuralFeatures().get(11);
+		return (EReference) matchEClass.getEStructuralFeatures().get(9);
 	}
 
 	/**
@@ -243,8 +223,8 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 	 * @generated
 	 */
 	@Override
-	public EReference getMatch_MostCommonScore() {
-		return (EReference) matchEClass.getEStructuralFeatures().get(12);
+	public EReference getMatch_PredictedScore() {
+		return (EReference) matchEClass.getEStructuralFeatures().get(10);
 	}
 
 	/**
@@ -283,8 +263,28 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 	 * @generated
 	 */
 	@Override
-	public EAttribute getTeamStats_Possession() {
+	public EAttribute getTeamStats_AvgShots() {
 		return (EAttribute) teamStatsEClass.getEStructuralFeatures().get(2);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public EAttribute getTeamStats_AvgPasses() {
+		return (EAttribute) teamStatsEClass.getEStructuralFeatures().get(3);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public EAttribute getTeamStats_Possession() {
+		return (EAttribute) teamStatsEClass.getEStructuralFeatures().get(4);
 	}
 
 	/**
@@ -365,16 +365,16 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 		createEAttribute(matchEClass, MATCH__AWAY_WIN_RATE);
 		createEAttribute(matchEClass, MATCH__AVG_GOALS);
 		createEAttribute(matchEClass, MATCH__AVG_SHOTS);
-		createEAttribute(matchEClass, MATCH__SHOT_CONVERSION);
 		createEAttribute(matchEClass, MATCH__AVG_PASSES);
-		createEAttribute(matchEClass, MATCH__PASS_COMPLETION);
 		createEReference(matchEClass, MATCH__HOME);
 		createEReference(matchEClass, MATCH__AWAY);
-		createEReference(matchEClass, MATCH__MOST_COMMON_SCORE);
+		createEReference(matchEClass, MATCH__PREDICTED_SCORE);
 
 		teamStatsEClass = createEClass(TEAM_STATS);
 		createEAttribute(teamStatsEClass, TEAM_STATS__TEAM_NAME);
 		createEAttribute(teamStatsEClass, TEAM_STATS__AVG_GOALS);
+		createEAttribute(teamStatsEClass, TEAM_STATS__AVG_SHOTS);
+		createEAttribute(teamStatsEClass, TEAM_STATS__AVG_PASSES);
 		createEAttribute(teamStatsEClass, TEAM_STATS__POSSESSION);
 
 		scoreEClass = createEClass(SCORE);
@@ -429,11 +429,7 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getMatch_AvgShots(), ecorePackage.getEDouble(), "avgShots", null, 1, 1, Match.class,
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getMatch_ShotConversion(), ecorePackage.getEDouble(), "shotConversion", null, 1, 1, Match.class,
-				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getMatch_AvgPasses(), ecorePackage.getEDouble(), "avgPasses", null, 1, 1, Match.class,
-				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getMatch_PassCompletion(), ecorePackage.getEDouble(), "passCompletion", null, 1, 1, Match.class,
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getMatch_Home(), this.getTeamStats(), null, "home", null, 1, 1, Match.class, !IS_TRANSIENT,
 				!IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED,
@@ -441,7 +437,7 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 		initEReference(getMatch_Away(), this.getTeamStats(), null, "away", null, 1, 1, Match.class, !IS_TRANSIENT,
 				!IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED,
 				IS_ORDERED);
-		initEReference(getMatch_MostCommonScore(), this.getScore(), null, "mostCommonScore", null, 1, 1, Match.class,
+		initEReference(getMatch_PredictedScore(), this.getScore(), null, "predictedScore", null, 1, 1, Match.class,
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE,
 				IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
@@ -450,6 +446,10 @@ public class ResultMMPackageImpl extends EPackageImpl implements ResultMMPackage
 		initEAttribute(getTeamStats_TeamName(), ecorePackage.getEString(), "teamName", null, 1, 1, TeamStats.class,
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTeamStats_AvgGoals(), ecorePackage.getEDouble(), "avgGoals", null, 1, 1, TeamStats.class,
+				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTeamStats_AvgShots(), ecorePackage.getEDouble(), "avgShots", null, 1, 1, TeamStats.class,
+				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTeamStats_AvgPasses(), ecorePackage.getEDouble(), "avgPasses", null, 1, 1, TeamStats.class,
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTeamStats_Possession(), ecorePackage.getEDouble(), "possession", null, 1, 1, TeamStats.class,
 				!IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);

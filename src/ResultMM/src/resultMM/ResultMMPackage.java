@@ -130,31 +130,13 @@ public interface ResultMMPackage extends EPackage {
 	int MATCH__AVG_SHOTS = 6;
 
 	/**
-	 * The feature id for the '<em><b>Shot Conversion</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int MATCH__SHOT_CONVERSION = 7;
-
-	/**
 	 * The feature id for the '<em><b>Avg Passes</b></em>' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int MATCH__AVG_PASSES = 8;
-
-	/**
-	 * The feature id for the '<em><b>Pass Completion</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int MATCH__PASS_COMPLETION = 9;
+	int MATCH__AVG_PASSES = 7;
 
 	/**
 	 * The feature id for the '<em><b>Home</b></em>' containment reference.
@@ -163,7 +145,7 @@ public interface ResultMMPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int MATCH__HOME = 10;
+	int MATCH__HOME = 8;
 
 	/**
 	 * The feature id for the '<em><b>Away</b></em>' containment reference.
@@ -172,16 +154,16 @@ public interface ResultMMPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int MATCH__AWAY = 11;
+	int MATCH__AWAY = 9;
 
 	/**
-	 * The feature id for the '<em><b>Most Common Score</b></em>' containment reference.
+	 * The feature id for the '<em><b>Predicted Score</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int MATCH__MOST_COMMON_SCORE = 12;
+	int MATCH__PREDICTED_SCORE = 10;
 
 	/**
 	 * The number of structural features of the '<em>Match</em>' class.
@@ -190,7 +172,7 @@ public interface ResultMMPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int MATCH_FEATURE_COUNT = 13;
+	int MATCH_FEATURE_COUNT = 11;
 
 	/**
 	 * The number of operations of the '<em>Match</em>' class.
@@ -230,13 +212,31 @@ public interface ResultMMPackage extends EPackage {
 	int TEAM_STATS__AVG_GOALS = 1;
 
 	/**
+	 * The feature id for the '<em><b>Avg Shots</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int TEAM_STATS__AVG_SHOTS = 2;
+
+	/**
+	 * The feature id for the '<em><b>Avg Passes</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int TEAM_STATS__AVG_PASSES = 3;
+
+	/**
 	 * The feature id for the '<em><b>Possession</b></em>' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int TEAM_STATS__POSSESSION = 2;
+	int TEAM_STATS__POSSESSION = 4;
 
 	/**
 	 * The number of structural features of the '<em>Team Stats</em>' class.
@@ -245,7 +245,7 @@ public interface ResultMMPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TEAM_STATS_FEATURE_COUNT = 3;
+	int TEAM_STATS_FEATURE_COUNT = 5;
 
 	/**
 	 * The number of operations of the '<em>Team Stats</em>' class.
@@ -399,17 +399,6 @@ public interface ResultMMPackage extends EPackage {
 	EAttribute getMatch_AvgShots();
 
 	/**
-	 * Returns the meta object for the attribute '{@link resultMM.Match#getShotConversion <em>Shot Conversion</em>}'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the meta object for the attribute '<em>Shot Conversion</em>'.
-	 * @see resultMM.Match#getShotConversion()
-	 * @see #getMatch()
-	 * @generated
-	 */
-	EAttribute getMatch_ShotConversion();
-
-	/**
 	 * Returns the meta object for the attribute '{@link resultMM.Match#getAvgPasses <em>Avg Passes</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -419,17 +408,6 @@ public interface ResultMMPackage extends EPackage {
 	 * @generated
 	 */
 	EAttribute getMatch_AvgPasses();
-
-	/**
-	 * Returns the meta object for the attribute '{@link resultMM.Match#getPassCompletion <em>Pass Completion</em>}'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the meta object for the attribute '<em>Pass Completion</em>'.
-	 * @see resultMM.Match#getPassCompletion()
-	 * @see #getMatch()
-	 * @generated
-	 */
-	EAttribute getMatch_PassCompletion();
 
 	/**
 	 * Returns the meta object for the containment reference '{@link resultMM.Match#getHome <em>Home</em>}'.
@@ -454,15 +432,15 @@ public interface ResultMMPackage extends EPackage {
 	EReference getMatch_Away();
 
 	/**
-	 * Returns the meta object for the containment reference '{@link resultMM.Match#getMostCommonScore <em>Most Common Score</em>}'.
+	 * Returns the meta object for the containment reference '{@link resultMM.Match#getPredictedScore <em>Predicted Score</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the containment reference '<em>Most Common Score</em>'.
-	 * @see resultMM.Match#getMostCommonScore()
+	 * @return the meta object for the containment reference '<em>Predicted Score</em>'.
+	 * @see resultMM.Match#getPredictedScore()
 	 * @see #getMatch()
 	 * @generated
 	 */
-	EReference getMatch_MostCommonScore();
+	EReference getMatch_PredictedScore();
 
 	/**
 	 * Returns the meta object for class '{@link resultMM.TeamStats <em>Team Stats</em>}'.
@@ -495,6 +473,28 @@ public interface ResultMMPackage extends EPackage {
 	 * @generated
 	 */
 	EAttribute getTeamStats_AvgGoals();
+
+	/**
+	 * Returns the meta object for the attribute '{@link resultMM.TeamStats#getAvgShots <em>Avg Shots</em>}'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the attribute '<em>Avg Shots</em>'.
+	 * @see resultMM.TeamStats#getAvgShots()
+	 * @see #getTeamStats()
+	 * @generated
+	 */
+	EAttribute getTeamStats_AvgShots();
+
+	/**
+	 * Returns the meta object for the attribute '{@link resultMM.TeamStats#getAvgPasses <em>Avg Passes</em>}'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the attribute '<em>Avg Passes</em>'.
+	 * @see resultMM.TeamStats#getAvgPasses()
+	 * @see #getTeamStats()
+	 * @generated
+	 */
+	EAttribute getTeamStats_AvgPasses();
 
 	/**
 	 * Returns the meta object for the attribute '{@link resultMM.TeamStats#getPossession <em>Possession</em>}'.
@@ -640,28 +640,12 @@ public interface ResultMMPackage extends EPackage {
 		EAttribute MATCH__AVG_SHOTS = eINSTANCE.getMatch_AvgShots();
 
 		/**
-		 * The meta object literal for the '<em><b>Shot Conversion</b></em>' attribute feature.
-		 * <!-- begin-user-doc -->
-		 * <!-- end-user-doc -->
-		 * @generated
-		 */
-		EAttribute MATCH__SHOT_CONVERSION = eINSTANCE.getMatch_ShotConversion();
-
-		/**
 		 * The meta object literal for the '<em><b>Avg Passes</b></em>' attribute feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
 		 */
 		EAttribute MATCH__AVG_PASSES = eINSTANCE.getMatch_AvgPasses();
-
-		/**
-		 * The meta object literal for the '<em><b>Pass Completion</b></em>' attribute feature.
-		 * <!-- begin-user-doc -->
-		 * <!-- end-user-doc -->
-		 * @generated
-		 */
-		EAttribute MATCH__PASS_COMPLETION = eINSTANCE.getMatch_PassCompletion();
 
 		/**
 		 * The meta object literal for the '<em><b>Home</b></em>' containment reference feature.
@@ -680,12 +664,12 @@ public interface ResultMMPackage extends EPackage {
 		EReference MATCH__AWAY = eINSTANCE.getMatch_Away();
 
 		/**
-		 * The meta object literal for the '<em><b>Most Common Score</b></em>' containment reference feature.
+		 * The meta object literal for the '<em><b>Predicted Score</b></em>' containment reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
 		 */
-		EReference MATCH__MOST_COMMON_SCORE = eINSTANCE.getMatch_MostCommonScore();
+		EReference MATCH__PREDICTED_SCORE = eINSTANCE.getMatch_PredictedScore();
 
 		/**
 		 * The meta object literal for the '{@link resultMM.impl.TeamStatsImpl <em>Team Stats</em>}' class.
@@ -712,6 +696,22 @@ public interface ResultMMPackage extends EPackage {
 		 * @generated
 		 */
 		EAttribute TEAM_STATS__AVG_GOALS = eINSTANCE.getTeamStats_AvgGoals();
+
+		/**
+		 * The meta object literal for the '<em><b>Avg Shots</b></em>' attribute feature.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EAttribute TEAM_STATS__AVG_SHOTS = eINSTANCE.getTeamStats_AvgShots();
+
+		/**
+		 * The meta object literal for the '<em><b>Avg Passes</b></em>' attribute feature.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EAttribute TEAM_STATS__AVG_PASSES = eINSTANCE.getTeamStats_AvgPasses();
 
 		/**
 		 * The meta object literal for the '<em><b>Possession</b></em>' attribute feature.

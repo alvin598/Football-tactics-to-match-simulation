@@ -22,6 +22,8 @@ import resultMM.TeamStats;
  * <ul>
  *   <li>{@link resultMM.impl.TeamStatsImpl#getTeamName <em>Team Name</em>}</li>
  *   <li>{@link resultMM.impl.TeamStatsImpl#getAvgGoals <em>Avg Goals</em>}</li>
+ *   <li>{@link resultMM.impl.TeamStatsImpl#getAvgShots <em>Avg Shots</em>}</li>
+ *   <li>{@link resultMM.impl.TeamStatsImpl#getAvgPasses <em>Avg Passes</em>}</li>
  *   <li>{@link resultMM.impl.TeamStatsImpl#getPossession <em>Possession</em>}</li>
  * </ul>
  *
@@ -67,6 +69,46 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 	 * @ordered
 	 */
 	protected double avgGoals = AVG_GOALS_EDEFAULT;
+
+	/**
+	 * The default value of the '{@link #getAvgShots() <em>Avg Shots</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getAvgShots()
+	 * @generated
+	 * @ordered
+	 */
+	protected static final double AVG_SHOTS_EDEFAULT = 0.0;
+
+	/**
+	 * The cached value of the '{@link #getAvgShots() <em>Avg Shots</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getAvgShots()
+	 * @generated
+	 * @ordered
+	 */
+	protected double avgShots = AVG_SHOTS_EDEFAULT;
+
+	/**
+	 * The default value of the '{@link #getAvgPasses() <em>Avg Passes</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getAvgPasses()
+	 * @generated
+	 * @ordered
+	 */
+	protected static final double AVG_PASSES_EDEFAULT = 0.0;
+
+	/**
+	 * The cached value of the '{@link #getAvgPasses() <em>Avg Passes</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getAvgPasses()
+	 * @generated
+	 * @ordered
+	 */
+	protected double avgPasses = AVG_PASSES_EDEFAULT;
 
 	/**
 	 * The default value of the '{@link #getPossession() <em>Possession</em>}' attribute.
@@ -161,6 +203,54 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 	 * @generated
 	 */
 	@Override
+	public double getAvgShots() {
+		return avgShots;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public void setAvgShots(double newAvgShots) {
+		double oldAvgShots = avgShots;
+		avgShots = newAvgShots;
+		if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.TEAM_STATS__AVG_SHOTS, oldAvgShots,
+					avgShots));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public double getAvgPasses() {
+		return avgPasses;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public void setAvgPasses(double newAvgPasses) {
+		double oldAvgPasses = avgPasses;
+		avgPasses = newAvgPasses;
+		if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.TEAM_STATS__AVG_PASSES, oldAvgPasses,
+					avgPasses));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
 	public double getPossession() {
 		return possession;
 	}
@@ -191,6 +281,10 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 			return getTeamName();
 		case ResultMMPackage.TEAM_STATS__AVG_GOALS:
 			return getAvgGoals();
+		case ResultMMPackage.TEAM_STATS__AVG_SHOTS:
+			return getAvgShots();
+		case ResultMMPackage.TEAM_STATS__AVG_PASSES:
+			return getAvgPasses();
 		case ResultMMPackage.TEAM_STATS__POSSESSION:
 			return getPossession();
 		}
@@ -210,6 +304,12 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 			return;
 		case ResultMMPackage.TEAM_STATS__AVG_GOALS:
 			setAvgGoals((Double) newValue);
+			return;
+		case ResultMMPackage.TEAM_STATS__AVG_SHOTS:
+			setAvgShots((Double) newValue);
+			return;
+		case ResultMMPackage.TEAM_STATS__AVG_PASSES:
+			setAvgPasses((Double) newValue);
 			return;
 		case ResultMMPackage.TEAM_STATS__POSSESSION:
 			setPossession((Double) newValue);
@@ -232,6 +332,12 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 		case ResultMMPackage.TEAM_STATS__AVG_GOALS:
 			setAvgGoals(AVG_GOALS_EDEFAULT);
 			return;
+		case ResultMMPackage.TEAM_STATS__AVG_SHOTS:
+			setAvgShots(AVG_SHOTS_EDEFAULT);
+			return;
+		case ResultMMPackage.TEAM_STATS__AVG_PASSES:
+			setAvgPasses(AVG_PASSES_EDEFAULT);
+			return;
 		case ResultMMPackage.TEAM_STATS__POSSESSION:
 			setPossession(POSSESSION_EDEFAULT);
 			return;
@@ -251,6 +357,10 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 			return TEAM_NAME_EDEFAULT == null ? teamName != null : !TEAM_NAME_EDEFAULT.equals(teamName);
 		case ResultMMPackage.TEAM_STATS__AVG_GOALS:
 			return avgGoals != AVG_GOALS_EDEFAULT;
+		case ResultMMPackage.TEAM_STATS__AVG_SHOTS:
+			return avgShots != AVG_SHOTS_EDEFAULT;
+		case ResultMMPackage.TEAM_STATS__AVG_PASSES:
+			return avgPasses != AVG_PASSES_EDEFAULT;
 		case ResultMMPackage.TEAM_STATS__POSSESSION:
 			return possession != POSSESSION_EDEFAULT;
 		}
@@ -272,6 +382,10 @@ public class TeamStatsImpl extends MinimalEObjectImpl.Container implements TeamS
 		result.append(teamName);
 		result.append(", avgGoals: ");
 		result.append(avgGoals);
+		result.append(", avgShots: ");
+		result.append(avgShots);
+		result.append(", avgPasses: ");
+		result.append(avgPasses);
 		result.append(", possession: ");
 		result.append(possession);
 		result.append(')');

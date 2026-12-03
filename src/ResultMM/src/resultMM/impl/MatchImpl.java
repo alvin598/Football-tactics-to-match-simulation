@@ -31,12 +31,10 @@ import resultMM.TeamStats;
  *   <li>{@link resultMM.impl.MatchImpl#getAwayWinRate <em>Away Win Rate</em>}</li>
  *   <li>{@link resultMM.impl.MatchImpl#getAvgGoals <em>Avg Goals</em>}</li>
  *   <li>{@link resultMM.impl.MatchImpl#getAvgShots <em>Avg Shots</em>}</li>
- *   <li>{@link resultMM.impl.MatchImpl#getShotConversion <em>Shot Conversion</em>}</li>
  *   <li>{@link resultMM.impl.MatchImpl#getAvgPasses <em>Avg Passes</em>}</li>
- *   <li>{@link resultMM.impl.MatchImpl#getPassCompletion <em>Pass Completion</em>}</li>
  *   <li>{@link resultMM.impl.MatchImpl#getHome <em>Home</em>}</li>
  *   <li>{@link resultMM.impl.MatchImpl#getAway <em>Away</em>}</li>
- *   <li>{@link resultMM.impl.MatchImpl#getMostCommonScore <em>Most Common Score</em>}</li>
+ *   <li>{@link resultMM.impl.MatchImpl#getPredictedScore <em>Predicted Score</em>}</li>
  * </ul>
  *
  * @generated
@@ -183,26 +181,6 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	protected double avgShots = AVG_SHOTS_EDEFAULT;
 
 	/**
-	 * The default value of the '{@link #getShotConversion() <em>Shot Conversion</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see #getShotConversion()
-	 * @generated
-	 * @ordered
-	 */
-	protected static final double SHOT_CONVERSION_EDEFAULT = 0.0;
-
-	/**
-	 * The cached value of the '{@link #getShotConversion() <em>Shot Conversion</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see #getShotConversion()
-	 * @generated
-	 * @ordered
-	 */
-	protected double shotConversion = SHOT_CONVERSION_EDEFAULT;
-
-	/**
 	 * The default value of the '{@link #getAvgPasses() <em>Avg Passes</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -221,26 +199,6 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	 * @ordered
 	 */
 	protected double avgPasses = AVG_PASSES_EDEFAULT;
-
-	/**
-	 * The default value of the '{@link #getPassCompletion() <em>Pass Completion</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see #getPassCompletion()
-	 * @generated
-	 * @ordered
-	 */
-	protected static final double PASS_COMPLETION_EDEFAULT = 0.0;
-
-	/**
-	 * The cached value of the '{@link #getPassCompletion() <em>Pass Completion</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see #getPassCompletion()
-	 * @generated
-	 * @ordered
-	 */
-	protected double passCompletion = PASS_COMPLETION_EDEFAULT;
 
 	/**
 	 * The cached value of the '{@link #getHome() <em>Home</em>}' containment reference.
@@ -263,14 +221,14 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	protected TeamStats away;
 
 	/**
-	 * The cached value of the '{@link #getMostCommonScore() <em>Most Common Score</em>}' containment reference.
+	 * The cached value of the '{@link #getPredictedScore() <em>Predicted Score</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see #getMostCommonScore()
+	 * @see #getPredictedScore()
 	 * @generated
 	 * @ordered
 	 */
-	protected Score mostCommonScore;
+	protected Score predictedScore;
 
 	/**
 	 * <!-- begin-user-doc -->
@@ -465,30 +423,6 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	 * @generated
 	 */
 	@Override
-	public double getShotConversion() {
-		return shotConversion;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public void setShotConversion(double newShotConversion) {
-		double oldShotConversion = shotConversion;
-		shotConversion = newShotConversion;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.MATCH__SHOT_CONVERSION,
-					oldShotConversion, shotConversion));
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
 	public double getAvgPasses() {
 		return avgPasses;
 	}
@@ -505,30 +439,6 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 		if (eNotificationRequired())
 			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.MATCH__AVG_PASSES, oldAvgPasses,
 					avgPasses));
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public double getPassCompletion() {
-		return passCompletion;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public void setPassCompletion(double newPassCompletion) {
-		double oldPassCompletion = passCompletion;
-		passCompletion = newPassCompletion;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.MATCH__PASS_COMPLETION,
-					oldPassCompletion, passCompletion));
 	}
 
 	/**
@@ -639,8 +549,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	 * @generated
 	 */
 	@Override
-	public Score getMostCommonScore() {
-		return mostCommonScore;
+	public Score getPredictedScore() {
+		return predictedScore;
 	}
 
 	/**
@@ -648,12 +558,12 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public NotificationChain basicSetMostCommonScore(Score newMostCommonScore, NotificationChain msgs) {
-		Score oldMostCommonScore = mostCommonScore;
-		mostCommonScore = newMostCommonScore;
+	public NotificationChain basicSetPredictedScore(Score newPredictedScore, NotificationChain msgs) {
+		Score oldPredictedScore = predictedScore;
+		predictedScore = newPredictedScore;
 		if (eNotificationRequired()) {
 			ENotificationImpl notification = new ENotificationImpl(this, Notification.SET,
-					ResultMMPackage.MATCH__MOST_COMMON_SCORE, oldMostCommonScore, newMostCommonScore);
+					ResultMMPackage.MATCH__PREDICTED_SCORE, oldPredictedScore, newPredictedScore);
 			if (msgs == null)
 				msgs = notification;
 			else
@@ -668,21 +578,21 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 	 * @generated
 	 */
 	@Override
-	public void setMostCommonScore(Score newMostCommonScore) {
-		if (newMostCommonScore != mostCommonScore) {
+	public void setPredictedScore(Score newPredictedScore) {
+		if (newPredictedScore != predictedScore) {
 			NotificationChain msgs = null;
-			if (mostCommonScore != null)
-				msgs = ((InternalEObject) mostCommonScore).eInverseRemove(this,
-						EOPPOSITE_FEATURE_BASE - ResultMMPackage.MATCH__MOST_COMMON_SCORE, null, msgs);
-			if (newMostCommonScore != null)
-				msgs = ((InternalEObject) newMostCommonScore).eInverseAdd(this,
-						EOPPOSITE_FEATURE_BASE - ResultMMPackage.MATCH__MOST_COMMON_SCORE, null, msgs);
-			msgs = basicSetMostCommonScore(newMostCommonScore, msgs);
+			if (predictedScore != null)
+				msgs = ((InternalEObject) predictedScore).eInverseRemove(this,
+						EOPPOSITE_FEATURE_BASE - ResultMMPackage.MATCH__PREDICTED_SCORE, null, msgs);
+			if (newPredictedScore != null)
+				msgs = ((InternalEObject) newPredictedScore).eInverseAdd(this,
+						EOPPOSITE_FEATURE_BASE - ResultMMPackage.MATCH__PREDICTED_SCORE, null, msgs);
+			msgs = basicSetPredictedScore(newPredictedScore, msgs);
 			if (msgs != null)
 				msgs.dispatch();
 		} else if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.MATCH__MOST_COMMON_SCORE,
-					newMostCommonScore, newMostCommonScore));
+			eNotify(new ENotificationImpl(this, Notification.SET, ResultMMPackage.MATCH__PREDICTED_SCORE,
+					newPredictedScore, newPredictedScore));
 	}
 
 	/**
@@ -697,8 +607,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 			return basicSetHome(null, msgs);
 		case ResultMMPackage.MATCH__AWAY:
 			return basicSetAway(null, msgs);
-		case ResultMMPackage.MATCH__MOST_COMMON_SCORE:
-			return basicSetMostCommonScore(null, msgs);
+		case ResultMMPackage.MATCH__PREDICTED_SCORE:
+			return basicSetPredictedScore(null, msgs);
 		}
 		return super.eInverseRemove(otherEnd, featureID, msgs);
 	}
@@ -725,18 +635,14 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 			return getAvgGoals();
 		case ResultMMPackage.MATCH__AVG_SHOTS:
 			return getAvgShots();
-		case ResultMMPackage.MATCH__SHOT_CONVERSION:
-			return getShotConversion();
 		case ResultMMPackage.MATCH__AVG_PASSES:
 			return getAvgPasses();
-		case ResultMMPackage.MATCH__PASS_COMPLETION:
-			return getPassCompletion();
 		case ResultMMPackage.MATCH__HOME:
 			return getHome();
 		case ResultMMPackage.MATCH__AWAY:
 			return getAway();
-		case ResultMMPackage.MATCH__MOST_COMMON_SCORE:
-			return getMostCommonScore();
+		case ResultMMPackage.MATCH__PREDICTED_SCORE:
+			return getPredictedScore();
 		}
 		return super.eGet(featureID, resolve, coreType);
 	}
@@ -770,14 +676,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 		case ResultMMPackage.MATCH__AVG_SHOTS:
 			setAvgShots((Double) newValue);
 			return;
-		case ResultMMPackage.MATCH__SHOT_CONVERSION:
-			setShotConversion((Double) newValue);
-			return;
 		case ResultMMPackage.MATCH__AVG_PASSES:
 			setAvgPasses((Double) newValue);
-			return;
-		case ResultMMPackage.MATCH__PASS_COMPLETION:
-			setPassCompletion((Double) newValue);
 			return;
 		case ResultMMPackage.MATCH__HOME:
 			setHome((TeamStats) newValue);
@@ -785,8 +685,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 		case ResultMMPackage.MATCH__AWAY:
 			setAway((TeamStats) newValue);
 			return;
-		case ResultMMPackage.MATCH__MOST_COMMON_SCORE:
-			setMostCommonScore((Score) newValue);
+		case ResultMMPackage.MATCH__PREDICTED_SCORE:
+			setPredictedScore((Score) newValue);
 			return;
 		}
 		super.eSet(featureID, newValue);
@@ -821,14 +721,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 		case ResultMMPackage.MATCH__AVG_SHOTS:
 			setAvgShots(AVG_SHOTS_EDEFAULT);
 			return;
-		case ResultMMPackage.MATCH__SHOT_CONVERSION:
-			setShotConversion(SHOT_CONVERSION_EDEFAULT);
-			return;
 		case ResultMMPackage.MATCH__AVG_PASSES:
 			setAvgPasses(AVG_PASSES_EDEFAULT);
-			return;
-		case ResultMMPackage.MATCH__PASS_COMPLETION:
-			setPassCompletion(PASS_COMPLETION_EDEFAULT);
 			return;
 		case ResultMMPackage.MATCH__HOME:
 			setHome((TeamStats) null);
@@ -836,8 +730,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 		case ResultMMPackage.MATCH__AWAY:
 			setAway((TeamStats) null);
 			return;
-		case ResultMMPackage.MATCH__MOST_COMMON_SCORE:
-			setMostCommonScore((Score) null);
+		case ResultMMPackage.MATCH__PREDICTED_SCORE:
+			setPredictedScore((Score) null);
 			return;
 		}
 		super.eUnset(featureID);
@@ -865,18 +759,14 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 			return avgGoals != AVG_GOALS_EDEFAULT;
 		case ResultMMPackage.MATCH__AVG_SHOTS:
 			return avgShots != AVG_SHOTS_EDEFAULT;
-		case ResultMMPackage.MATCH__SHOT_CONVERSION:
-			return shotConversion != SHOT_CONVERSION_EDEFAULT;
 		case ResultMMPackage.MATCH__AVG_PASSES:
 			return avgPasses != AVG_PASSES_EDEFAULT;
-		case ResultMMPackage.MATCH__PASS_COMPLETION:
-			return passCompletion != PASS_COMPLETION_EDEFAULT;
 		case ResultMMPackage.MATCH__HOME:
 			return home != null;
 		case ResultMMPackage.MATCH__AWAY:
 			return away != null;
-		case ResultMMPackage.MATCH__MOST_COMMON_SCORE:
-			return mostCommonScore != null;
+		case ResultMMPackage.MATCH__PREDICTED_SCORE:
+			return predictedScore != null;
 		}
 		return super.eIsSet(featureID);
 	}
@@ -906,12 +796,8 @@ public class MatchImpl extends MinimalEObjectImpl.Container implements Match {
 		result.append(avgGoals);
 		result.append(", avgShots: ");
 		result.append(avgShots);
-		result.append(", shotConversion: ");
-		result.append(shotConversion);
 		result.append(", avgPasses: ");
 		result.append(avgPasses);
-		result.append(", passCompletion: ");
-		result.append(passCompletion);
 		result.append(')');
 		return result.toString();
 	}

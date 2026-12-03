@@ -20,12 +20,10 @@ import org.eclipse.emf.ecore.EObject;
  *   <li>{@link resultMM.Match#getAwayWinRate <em>Away Win Rate</em>}</li>
  *   <li>{@link resultMM.Match#getAvgGoals <em>Avg Goals</em>}</li>
  *   <li>{@link resultMM.Match#getAvgShots <em>Avg Shots</em>}</li>
- *   <li>{@link resultMM.Match#getShotConversion <em>Shot Conversion</em>}</li>
  *   <li>{@link resultMM.Match#getAvgPasses <em>Avg Passes</em>}</li>
- *   <li>{@link resultMM.Match#getPassCompletion <em>Pass Completion</em>}</li>
  *   <li>{@link resultMM.Match#getHome <em>Home</em>}</li>
  *   <li>{@link resultMM.Match#getAway <em>Away</em>}</li>
- *   <li>{@link resultMM.Match#getMostCommonScore <em>Most Common Score</em>}</li>
+ *   <li>{@link resultMM.Match#getPredictedScore <em>Predicted Score</em>}</li>
  * </ul>
  *
  * @see resultMM.ResultMMPackage#getMatch()
@@ -188,28 +186,6 @@ public interface Match extends EObject {
 	void setAvgShots(double value);
 
 	/**
-	 * Returns the value of the '<em><b>Shot Conversion</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Shot Conversion</em>' attribute.
-	 * @see #setShotConversion(double)
-	 * @see resultMM.ResultMMPackage#getMatch_ShotConversion()
-	 * @model required="true"
-	 * @generated
-	 */
-	double getShotConversion();
-
-	/**
-	 * Sets the value of the '{@link resultMM.Match#getShotConversion <em>Shot Conversion</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Shot Conversion</em>' attribute.
-	 * @see #getShotConversion()
-	 * @generated
-	 */
-	void setShotConversion(double value);
-
-	/**
 	 * Returns the value of the '<em><b>Avg Passes</b></em>' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -230,28 +206,6 @@ public interface Match extends EObject {
 	 * @generated
 	 */
 	void setAvgPasses(double value);
-
-	/**
-	 * Returns the value of the '<em><b>Pass Completion</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Pass Completion</em>' attribute.
-	 * @see #setPassCompletion(double)
-	 * @see resultMM.ResultMMPackage#getMatch_PassCompletion()
-	 * @model required="true"
-	 * @generated
-	 */
-	double getPassCompletion();
-
-	/**
-	 * Sets the value of the '{@link resultMM.Match#getPassCompletion <em>Pass Completion</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Pass Completion</em>' attribute.
-	 * @see #getPassCompletion()
-	 * @generated
-	 */
-	void setPassCompletion(double value);
 
 	/**
 	 * Returns the value of the '<em><b>Home</b></em>' containment reference.
@@ -298,25 +252,25 @@ public interface Match extends EObject {
 	void setAway(TeamStats value);
 
 	/**
-	 * Returns the value of the '<em><b>Most Common Score</b></em>' containment reference.
+	 * Returns the value of the '<em><b>Predicted Score</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Most Common Score</em>' containment reference.
-	 * @see #setMostCommonScore(Score)
-	 * @see resultMM.ResultMMPackage#getMatch_MostCommonScore()
+	 * @return the value of the '<em>Predicted Score</em>' containment reference.
+	 * @see #setPredictedScore(Score)
+	 * @see resultMM.ResultMMPackage#getMatch_PredictedScore()
 	 * @model containment="true" required="true"
 	 * @generated
 	 */
-	Score getMostCommonScore();
+	Score getPredictedScore();
 
 	/**
-	 * Sets the value of the '{@link resultMM.Match#getMostCommonScore <em>Most Common Score</em>}' containment reference.
+	 * Sets the value of the '{@link resultMM.Match#getPredictedScore <em>Predicted Score</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Most Common Score</em>' containment reference.
-	 * @see #getMostCommonScore()
+	 * @param value the new value of the '<em>Predicted Score</em>' containment reference.
+	 * @see #getPredictedScore()
 	 * @generated
 	 */
-	void setMostCommonScore(Score value);
+	void setPredictedScore(Score value);
 
 } // Match

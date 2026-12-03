@@ -15,6 +15,8 @@ import org.eclipse.emf.ecore.EObject;
  * <ul>
  *   <li>{@link resultMM.TeamStats#getTeamName <em>Team Name</em>}</li>
  *   <li>{@link resultMM.TeamStats#getAvgGoals <em>Avg Goals</em>}</li>
+ *   <li>{@link resultMM.TeamStats#getAvgShots <em>Avg Shots</em>}</li>
+ *   <li>{@link resultMM.TeamStats#getAvgPasses <em>Avg Passes</em>}</li>
  *   <li>{@link resultMM.TeamStats#getPossession <em>Possession</em>}</li>
  * </ul>
  *
@@ -66,6 +68,50 @@ public interface TeamStats extends EObject {
 	 * @generated
 	 */
 	void setAvgGoals(double value);
+
+	/**
+	 * Returns the value of the '<em><b>Avg Shots</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Avg Shots</em>' attribute.
+	 * @see #setAvgShots(double)
+	 * @see resultMM.ResultMMPackage#getTeamStats_AvgShots()
+	 * @model required="true"
+	 * @generated
+	 */
+	double getAvgShots();
+
+	/**
+	 * Sets the value of the '{@link resultMM.TeamStats#getAvgShots <em>Avg Shots</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @param value the new value of the '<em>Avg Shots</em>' attribute.
+	 * @see #getAvgShots()
+	 * @generated
+	 */
+	void setAvgShots(double value);
+
+	/**
+	 * Returns the value of the '<em><b>Avg Passes</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Avg Passes</em>' attribute.
+	 * @see #setAvgPasses(double)
+	 * @see resultMM.ResultMMPackage#getTeamStats_AvgPasses()
+	 * @model required="true"
+	 * @generated
+	 */
+	double getAvgPasses();
+
+	/**
+	 * Sets the value of the '{@link resultMM.TeamStats#getAvgPasses <em>Avg Passes</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @param value the new value of the '<em>Avg Passes</em>' attribute.
+	 * @see #getAvgPasses()
+	 * @generated
+	 */
+	void setAvgPasses(double value);
 
 	/**
 	 * Returns the value of the '<em><b>Possession</b></em>' attribute.
