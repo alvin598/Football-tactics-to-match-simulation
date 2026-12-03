@@ -13,49 +13,75 @@ main() {
 -- ---------------------------------------------------------------------------
 -- Fixtures: round-robin with the circle method
 -- ---------------------------------------------------------------------------
--- The teams sit in m slots (m = number of teams, +1 empty slot if it is odd).
--- Each round, slot i plays slot m+1-i; a team paired with the empty slot rests.
--- After each round slot 1 stays and the others rotate one step.
--- Slot 1 alternates home/away every round, the other pairs keep slot order,
--- which gives every team (almost) half of its games at home.
+-- The league always has an even number of teams, 2 or more (constraint evenTeams),
+-- so every team plays once per round: numTeams-1 rounds per leg.
+-- Each team has a number: its index in the league's team list (1..numTeams).
+-- "positions" is the circle: positions->at(p) = the number of the team at position p.
+-- Each round, position 1 plays the last position, position 2 the second last, and so on.
+-- After each round position 1 stays and the other teams move one step around the circle.
+-- The team at position 1 alternates home/away every round, in the other pairs
+-- the team on the left is home, which gives every team (almost) half of its games at home.
 -- Leg 2 repeats leg 1 with home and away swapped.
--- Every team plays once per round: m-1 rounds per leg.
 
 helper FOOTBALL::League::createSimulations() {
 	var teams : OrderedSet(FOOTBALL::Team) := self.team;
-	var n : Integer := teams->size();
-	var m : Integer := if n.mod(2) = 0 then n else n + 1 endif;
+	var numTeams : Integer := teams->size();
+	var roundsPerLeg : Integer := numTeams - 1;
+	var matchesPerRound : Integer := numTeams.div(2);
 	var matchId : Integer := 0;
 
 	var leg : Integer := 1;
 	while (leg <= self.legs) {
-		var slots : Sequence(Integer) := Sequence{1..m};
-		var r : Integer := 1;
-		while (r < m) {
-			var i : Integer := 1;
-			while (i <= m.div(2)) {
-				var a : Integer := slots->at(i);
-				var b : Integer := slots->at(m + 1 - i);
-				if (a <= n and b <= n) then {
-					var swap : Boolean := (i = 1 and r.mod(2) = 0) xor (leg = 2);
-					var home : FOOTBALL::Team := if swap then teams->at(b) else teams->at(a) endif;
-					var away : FOOTBALL::Team := if swap then teams->at(a) else teams->at(b) endif;
-					matchId := matchId + 1;
-					createSimulation(matchId, (leg - 1) * (m - 1) + r, self.numOfRuns, home, away);
+		var positions : Sequence(Integer) := Sequence{1..numTeams};
+
+		var roundInLeg : Integer := 1;
+		while (roundInLeg <= roundsPerLeg) {
+			-- round number counted over the whole league (leg 2 continues after leg 1)
+			var roundNo : Integer := (leg - 1) * roundsPerLeg + roundInLeg;
+
+			var pairNo : Integer := 1;
+			while (pairNo <= matchesPerRound) {
+				-- fold the circle in half: position pairNo plays the position opposite it
+				var leftPos : Integer := pairNo;
+				var rightPos : Integer := numTeams + 1 - pairNo;
+				var leftTeamNo : Integer := positions->at(leftPos);
+				var rightTeamNo : Integer := positions->at(rightPos);
+
+				-- home or away: normally the left team is home
+				var leftIsHome : Boolean := true;
+
+				-- the team at position 1 never moves, so it would always be home:
+				-- let it play away in even rounds
+				if (pairNo = 1 and roundInLeg.mod(2) = 0) then {
+					leftIsHome := false;
 				} endif;
-				i := i + 1;
+
+				-- leg 2 swap the boolean
+				if (leg = 2) then {
+					leftIsHome := not leftIsHome;
+				} endif;
+
+				var homeTeamNo : Integer := if leftIsHome then leftTeamNo else rightTeamNo endif;
+				var awayTeamNo : Integer := if leftIsHome then rightTeamNo else leftTeamNo endif;
+
+				matchId := matchId + 1;
+				createSimulation(matchId, roundNo, self.numOfRuns,
+					teams->at(homeTeamNo), teams->at(awayTeamNo));
+				pairNo := pairNo + 1;
 			};
-			-- rotate: slot 1 stays, the last slot moves to position 2
-			if (m > 2) then {
-				slots := Sequence{slots->at(1), slots->at(m)}->union(slots->subSequence(2, m - 1));
+
+			-- rotate the circle: 1, 2, 3, 4, 5, 6 -> 1, 6, 2, 3, 4, 5
+			if (numTeams > 2) then {
+				positions := Sequence{positions->at(1), positions->at(numTeams)}
+					->union(positions->subSequence(2, numTeams - 1));
 			} endif;
-			r := r + 1;
+			roundInLeg := roundInLeg + 1;
 		};
 		leg := leg + 1;
 	};
 }
 
--- One match: a Simulation with a copy of each team's stats as they are now
+-- create the simulation class
 helper createSimulation(id : Integer, roundNo : Integer, runs : Integer,
 		home : FOOTBALL::Team, away : FOOTBALL::Team) : SIM::Simulation {
 	return object SIM::Simulation@destModel {
@@ -66,9 +92,7 @@ helper createSimulation(id : Integer, roundNo : Integer, runs : Integer,
 	};
 }
 
--- Team -> SimTeam (team stats from rule-definitions.md).
--- A helper, not a mapping: a team plays many matches and needs a new SimTeam in each
--- (a mapping would return the same SimTeam every time and move it between matches).
+-- create the simulation teams
 helper FOOTBALL::Team::toSimTeam(isHome : Boolean) : SIM::SimTeam {
 	return object SIM::SimTeam@destModel {
 		name := self.name;
