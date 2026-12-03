@@ -21,8 +21,6 @@
         upperBound="11" eType="#//Player" containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="tactics" lowerBound="1"
         eType="#//Tactics" containment="true"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="homeTeam" lowerBound="1"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Player" abstract="true">
     <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">
@@ -58,17 +56,21 @@
     <eLiterals name="One_touch" value="1" literal="One_Touch"/>
     <eLiterals name="Target_man" value="2" literal="Target_Man"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EClass" name="Match">
+  <eClassifiers xsi:type="ecore:EClass" name="League">
     <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">
-      <details key="constraints" value="oneHomeTeam"/>
+      <details key="constraints" value="validLegs positiveRuns uniqueTeamNames"/>
     </eAnnotations>
     <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot">
-      <details key="oneHomeTeam" value="&#xA;&#x9;&#x9;&#x9;team->select(t | t.homeTeam)->size() = 1"/>
+      <details key="validLegs" value="&#xA;&#x9;&#x9;&#x9;legs = 1 or legs = 2"/>
+      <details key="positiveRuns" value="&#xA;&#x9;&#x9;&#x9;numOfRuns > 0"/>
+      <details key="uniqueTeamNames" value="&#xA;&#x9;&#x9;&#x9;team->isUnique(name)"/>
     </eAnnotations>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"
-        iD="true"/>
-    <eStructuralFeatures xsi:type="ecore:EReference" name="team" lowerBound="2" upperBound="2"
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="team" lowerBound="2" upperBound="-1"
         eType="#//Team" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="legs" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="numOfRuns" lowerBound="1"
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="OutfieldPlayer" eSuperTypes="#//Player">
     <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">

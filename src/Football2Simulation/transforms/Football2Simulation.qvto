@@ -1,43 +1,88 @@
 modeltype FOOTBALL uses "http://lnu.se/4dt903/football";
 modeltype SIM uses "http://lnu.se/4dt903/simulation";
 
--- FootballMM (players + tactics) -> SimulationMM (aggregated team stats)
+-- FootballMM League (teams + legs) -> SimulationMM: one Simulation per match of the league
 transformation Football2Simulation(in srcModel:FOOTBALL, out destModel:SIM);
 
--- Parameter: how many times each match is simulated.
--- Set it in Run Configurations -> Configuration tab; 1000 is used if it is left empty.
-configuration property numOfRuns : Integer;
-
 main() {
-	-- every Match in the input model, not only root objects
-	srcModel.objectsOfType(FOOTBALL::Match)->map toSimulation();
+	srcModel.objectsOfType(FOOTBALL::League)->forEach(league) {
+		league.createSimulations();
+	};
 }
 
--- Match -> Simulation
-mapping FOOTBALL::Match::toSimulation() : SIM::Simulation {
-	matchId := self.id;
-	numOfRuns := runs();
-	team := self.team->map toSimTeam();
+-- ---------------------------------------------------------------------------
+-- Fixtures: round-robin with the circle method
+-- ---------------------------------------------------------------------------
+-- The teams sit in m slots (m = number of teams, +1 empty slot if it is odd).
+-- Each round, slot i plays slot m+1-i; a team paired with the empty slot rests.
+-- After each round slot 1 stays and the others rotate one step.
+-- Slot 1 alternates home/away every round, the other pairs keep slot order,
+-- which gives every team (almost) half of its games at home.
+-- Leg 2 repeats leg 1 with home and away swapped.
+-- Every team plays once per round: m-1 rounds per leg.
+
+helper FOOTBALL::League::createSimulations() {
+	var teams : OrderedSet(FOOTBALL::Team) := self.team;
+	var n : Integer := teams->size();
+	var m : Integer := if n.mod(2) = 0 then n else n + 1 endif;
+	var matchId : Integer := 0;
+
+	var leg : Integer := 1;
+	while (leg <= self.legs) {
+		var slots : Sequence(Integer) := Sequence{1..m};
+		var r : Integer := 1;
+		while (r < m) {
+			var i : Integer := 1;
+			while (i <= m.div(2)) {
+				var a : Integer := slots->at(i);
+				var b : Integer := slots->at(m + 1 - i);
+				if (a <= n and b <= n) then {
+					var swap : Boolean := (i = 1 and r.mod(2) = 0) xor (leg = 2);
+					var home : FOOTBALL::Team := if swap then teams->at(b) else teams->at(a) endif;
+					var away : FOOTBALL::Team := if swap then teams->at(a) else teams->at(b) endif;
+					matchId := matchId + 1;
+					createSimulation(matchId, (leg - 1) * (m - 1) + r, self.numOfRuns, home, away);
+				} endif;
+				i := i + 1;
+			};
+			-- rotate: slot 1 stays, the last slot moves to position 2
+			if (m > 2) then {
+				slots := Sequence{slots->at(1), slots->at(m)}->union(slots->subSequence(2, m - 1));
+			} endif;
+			r := r + 1;
+		};
+		leg := leg + 1;
+	};
 }
 
--- numOfRuns parameter, or 1000 when it is not set
-query runs() : Integer {
-	return if numOfRuns.oclIsUndefined() then 1000 else numOfRuns endif;
+-- One match: a Simulation with a copy of each team's stats as they are now
+helper createSimulation(id : Integer, roundNo : Integer, runs : Integer,
+		home : FOOTBALL::Team, away : FOOTBALL::Team) : SIM::Simulation {
+	return object SIM::Simulation@destModel {
+		matchId := id;
+		round := roundNo;
+		numOfRuns := runs;
+		team := Sequence{home.toSimTeam(true), away.toSimTeam(false)};
+	};
 }
 
--- Team -> SimTeam (team stats from rule-definitions.md)
-mapping FOOTBALL::Team::toSimTeam() : SIM::SimTeam {
-	name := self.name;
-	homeTeam := self.homeTeam;
+-- Team -> SimTeam (team stats from rule-definitions.md).
+-- A helper, not a mapping: a team plays many matches and needs a new SimTeam in each
+-- (a mapping would return the same SimTeam every time and move it between matches).
+helper FOOTBALL::Team::toSimTeam(isHome : Boolean) : SIM::SimTeam {
+	return object SIM::SimTeam@destModel {
+		name := self.name;
+		homeTeam := isHome;
 
-	passing := self.avgPassing();
-	recovery := self.avgDefending();
-	shooting := self.avgShooting();
-	goalkeeping := self.goalkeeperRating();
+		passing := self.avgPassing();
+		recovery := self.avgDefending();
+		shooting := self.avgShooting();
+		goalkeeping := self.goalkeeperRating();
 
-	formation := self.tactics.formation.toSimFormation();
-	depth := self.tactics.depth.toSimDepth();
-	passingStyle := self.tactics.passingStyle.toSimPassingStyle();
+		formation := self.tactics.formation.toSimFormation();
+		depth := self.tactics.depth.toSimDepth();
+		passingStyle := self.tactics.passingStyle.toSimPassingStyle();
+	};
 }
 
 -- ---------------------------------------------------------------------------

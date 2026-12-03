@@ -29,7 +29,6 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//Team/name"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference footballMM.ecore#//Team/player"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference footballMM.ecore#//Team/tactics"/>
-      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//Team/homeTeam"/>
     </genClasses>
     <genClasses ecoreClass="footballMM.ecore#//Player">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//Player/id"/>
@@ -40,9 +39,11 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//Tactics/depth"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//Tactics/passingStyle"/>
     </genClasses>
-    <genClasses ecoreClass="footballMM.ecore#//Match">
-      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//Match/id"/>
-      <genFeatures children="true" createChild="true" propertySortChoices="true" ecoreFeature="ecore:EReference footballMM.ecore#//Match/team"/>
+    <genClasses ecoreClass="footballMM.ecore#//League">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//League/name"/>
+      <genFeatures children="true" createChild="true" propertySortChoices="true" ecoreFeature="ecore:EReference footballMM.ecore#//League/team"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//League/legs"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//League/numOfRuns"/>
     </genClasses>
     <genClasses ecoreClass="footballMM.ecore#//OutfieldPlayer">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute footballMM.ecore#//OutfieldPlayer/shooting"/>

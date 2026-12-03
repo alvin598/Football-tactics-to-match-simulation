@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<footballMM:Match
+<footballMM:League
     xmi:version="2.0"
     xmlns:xmi="http://www.omg.org/XMI"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:footballMM="http://lnu.se/4dt903/football"
     xsi:schemaLocation="http://lnu.se/4dt903/football footballMM.ecore"
-    id="1">
-  <team name="Växjö FC"
-      homeTeam="true">
+    name="Allsvenskan"
+    legs="2"
+    numOfRuns="1000">
+  <team name="Växjö FC">
     <player
         xsi:type="footballMM:GoalKeeper"
         id="1"
@@ -18,29 +19,25 @@
         id="2"
         passing="74"
         shooting="30"
-        defending="78"
-        position="Defender"/>
+        defending="78"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="3"
         passing="73"
         shooting="44"
-        defending="74"
-        position="Defender"/>
+        defending="74"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="4"
         passing="56"
         shooting="39"
-        defending="75"
-        position="Defender"/>
+        defending="75"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="5"
         passing="58"
         shooting="55"
-        defending="69"
-        position="Defender"/>
+        defending="69"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="6"
@@ -98,29 +95,25 @@
         id="13"
         passing="67"
         shooting="38"
-        defending="80"
-        position="Defender"/>
+        defending="80"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="14"
         passing="65"
         shooting="33"
-        defending="69"
-        position="Defender"/>
+        defending="69"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="15"
         passing="57"
         shooting="43"
-        defending="81"
-        position="Defender"/>
+        defending="81"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="16"
         passing="60"
         shooting="41"
-        defending="68"
-        position="Defender"/>
+        defending="68"/>
     <player
         xsi:type="footballMM:OutfieldPlayer"
         id="17"
@@ -167,4 +160,158 @@
         formation="F433"
         depth="1"/>
   </team>
-</footballMM:Match>
+  <team name="Malmö FF">
+    <player
+        xsi:type="footballMM:GoalKeeper"
+        id="23"
+        passing="99"
+        goalkeeping="99"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="24"
+        passing="76"
+        shooting="34"
+        defending="80"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="25"
+        passing="74"
+        shooting="38"
+        defending="99"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="26"
+        passing="72"
+        shooting="32"
+        defending="99"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="27"
+        passing="77"
+        shooting="45"
+        defending="74"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="28"
+        passing="84"
+        shooting="62"
+        defending="66"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="29"
+        passing="82"
+        shooting="58"
+        defending="70"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="30"
+        passing="80"
+        shooting="66"
+        defending="60"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="31"
+        passing="79"
+        shooting="99"
+        defending="55"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="32"
+        passing="73"
+        shooting="85"
+        defending="42"
+        position="Attacker"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="33"
+        passing="70"
+        shooting="99"
+        defending="40"
+        position="Attacker"/>
+    <tactics
+        depth="2"
+        passingStyle="One_Touch"/>
+  </team>
+  <team name="IFK Göteborg">
+    <player
+        xsi:type="footballMM:GoalKeeper"
+        id="34"
+        passing="60"
+        goalkeeping="66"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="35"
+        passing="62"
+        shooting="30"
+        defending="74"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="36"
+        passing="60"
+        shooting="33"
+        defending="72"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="37"
+        passing="63"
+        shooting="36"
+        defending="70"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="38"
+        passing="68"
+        shooting="52"
+        defending="64"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="39"
+        passing="70"
+        shooting="55"
+        defending="60"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="40"
+        passing="66"
+        shooting="50"
+        defending="66"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="41"
+        passing="69"
+        shooting="60"
+        defending="55"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="42"
+        passing="64"
+        shooting="48"
+        defending="62"
+        position="Midfielder"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="43"
+        passing="58"
+        shooting="77"
+        defending="44"
+        position="Attacker"/>
+    <player
+        xsi:type="footballMM:OutfieldPlayer"
+        id="44"
+        passing="61"
+        shooting="74"
+        defending="40"
+        position="Attacker"/>
+    <tactics
+        formation="F352"
+        depth="1"
+        passingStyle="Target_Man"/>
+  </team>
+</footballMM:League>

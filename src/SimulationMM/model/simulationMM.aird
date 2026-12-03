@@ -4,7 +4,7 @@
     <semanticResources>simulationMM.ecore</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_pPSncN6QEfGC1-a6hiTDag">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_qy8ykN6QEfGC1-a6hiTDag" name="simulationMM class diagram" repPath="#_qyzBkN6QEfGC1-a6hiTDag" changeId="1796221136667">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_qy8ykN6QEfGC1-a6hiTDag" name="simulationMM class diagram" repPath="#_qyzBkN6QEfGC1-a6hiTDag" changeId="1796295347229">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="simulationMM.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -32,6 +32,10 @@
             <children xmi:type="notation:Node" xmi:id="_VF_2IOjREfG2iYq0bdzvUA" type="3010" element="_VF5vgOjREfG2iYq0bdzvUA">
               <styles xmi:type="notation:FontStyle" xmi:id="_VF_2IejREfG2iYq0bdzvUA" fontColor="2697711" fontName="Segoe UI" fontHeight="8"/>
               <layoutConstraint xmi:type="notation:Location" xmi:id="_VF_2IujREfG2iYq0bdzvUA"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_DsR5UO8IEfG4K8a34drVkA" type="3010" element="_DsMZwO8IEfG4K8a34drVkA">
+              <styles xmi:type="notation:FontStyle" xmi:id="_DsR5Ue8IEfG4K8a34drVkA" fontColor="2697711" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_DsR5Uu8IEfG4K8a34drVkA"/>
             </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_gUNtZd6REfGC1-a6hiTDag"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_gUOUcN6REfGC1-a6hiTDag"/>
@@ -126,7 +130,7 @@
     <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_gUIN0N6REfGC1-a6hiTDag" name="Simulation" tooltipText="" outgoingEdges="_S7DhEOfrEfGQ6YrZzdfLOw" width="12" height="10">
       <target xmi:type="ecore:EClass" href="simulationMM.ecore#//Simulation"/>
       <semanticElements xmi:type="ecore:EClass" href="simulationMM.ecore#//Simulation"/>
-      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_YtgIUejREfG2iYq0bdzvUA" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_GFX3oe8IEfG4K8a34drVkA" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
@@ -142,6 +146,14 @@
         <target xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/numOfRuns"/>
         <semanticElements xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/numOfRuns"/>
         <ownedStyle xmi:type="diagram:BundledImage" uid="_Yth9gejREfG2iYq0bdzvUA" labelAlignment="LEFT" description="_5wiLMN6bEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_DsMZwO8IEfG4K8a34drVkA" name="round : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/round"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="simulationMM.ecore#//Simulation/round"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_GFX3qO8IEfG4K8a34drVkA" labelAlignment="LEFT" description="_5wiLMN6bEfGC1-a6hiTDag">
           <labelFormat>bold</labelFormat>
         </ownedStyle>
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
