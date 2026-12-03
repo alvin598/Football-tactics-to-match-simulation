@@ -1,7 +1,6 @@
 modeltype FOOTBALL uses "http://lnu.se/4dt903/football";
 modeltype SIM uses "http://lnu.se/4dt903/simulation";
 
--- FootballMM League (teams + legs) -> SimulationMM: one Simulation per match of the league
 transformation Football2Simulation(in srcModel:FOOTBALL, out destModel:SIM);
 
 main() {
@@ -130,9 +129,6 @@ query FOOTBALL::Team::avgDefending() : Real {
 query FOOTBALL::Team::avgShooting() : Real {
 	var outfield := self.player[FOOTBALL::OutfieldPlayer];
 	var attackers := outfield->select(p | p.position = FOOTBALL::Position::Attacker);
-	if (attackers->isEmpty()) then {
-		attackers := outfield;
-	} endif;
 	return attackers->collect(p | p.shooting)->sum() / attackers->size();
 }
 
