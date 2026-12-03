@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 
+MATCH_ID = 1
 RUNS = 67
 
 HOME = Team("Växjö FC",
@@ -28,10 +29,10 @@ AWAY = Team("Kalmar aik",
 
 if __name__ == "__main__":
 
-    result = run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)
+    result = {"matchId": MATCH_ID, **run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)}
 
     # results/ next to this script, no matter which folder it is run from
-    out = Path(__file__).parent / "results" / "match_1_results.json"
+    out = Path(__file__).parent / "results" / f"match_{MATCH_ID}_results.json"
     out.parent.mkdir(exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=4, ensure_ascii=False)

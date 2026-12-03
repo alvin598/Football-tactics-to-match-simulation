@@ -32,14 +32,23 @@ class PassingStyle(Enum):
 
 HOME_ADVANTAGE = 2 # +2 % to passes, shots and ball recovery for the home team
 
-# --- Calibration (the only rule changes compared to the simple model) ---------
-# With ~1000 pass attempts per match the simple model's values (base 50 %,
-# threshold 6) give ~35 goals per match, so these are re-tuned:
-SHOT_THRESHOLD = 17  # progression needed for a shot           (simple: 6)
-PASS_BASE = 74       # base pass success %   -> ~80 % completed (simple: 50)
-RECOVERY_BASE = 50   # base recovery % after a failed pass      (simple: 50)
-GOAL_BASE = 8.5      # base goal % per shot  -> ~11 % converted (simple: 50)
-GOAL_DIVISOR = 5     # (Shooting - Goalkeeping) / this          (simple: 2)
+# --- Calibration (the only rule changes compared to rule-definitions.md) -----
+# One tick = one real pass attempt (~1000 per match), so the base values are
+# re-tuned. Calibrated over all 729 home/away tactic combinations to match
+# top-league averages: ~2.7 goals, ~24 shots, ~77 % pass completion,
+# ~11 % shot conversion and ~42 % home wins between equal teams.
+SHOT_THRESHOLD = 13  # progression needed for a shot           (rules: 6)
+PASS_BASE = 74       # base pass success %                      (rules: 50)
+RECOVERY_BASE = 50   # base recovery % after a failed pass      (rules: 50)
+GOAL_BASE = 8.5      # base goal % per shot                     (rules: 50)
+GOAL_DIVISOR = 5     # (Shooting - Goalkeeping) / this          (rules: 2)
+
+# The modifier tables below are kept exactly as in rule-definitions.md. They were
+# written for the rules' scale (threshold 6, 50 % base), so at this scale they
+# are multiplied by these factors - otherwise one tactic dominates every match:
+STYLE_PROGRESSION_SCALE = 0.15         # long ball +2 -> +0.3, target man +1 -> +0.15
+PASS_MODIFIER_SCALE = 0.5              # style, depth and home modifiers on passes
+GOAL_MODIFIER_SCALE = GOAL_BASE / 50   # goal modifiers relative to the 50 % base
 
 # Passes (ticks) per match ~ Normal(mean, sd)
 TICKS_MEAN = 1000
@@ -117,9 +126,9 @@ class MatchSimulation:
     # Event 1: passing
     def pass_chance(self, attacking, defending, style):
         return (PASS_BASE + (attacking.passing - defending.recovery) / 2
-                + style["pass"]
-                + DEPTH_MODIFIERS[defending.depth]["opponent_pass"]
-                + self.home_bonus(attacking))
+                + PASS_MODIFIER_SCALE * (style["pass"]
+                                         + DEPTH_MODIFIERS[defending.depth]["opponent_pass"]
+                                         + self.home_bonus(attacking)))
 
     # Event 2: ball recovery
     def recovery_chance(self, attacking, defending):
@@ -131,9 +140,9 @@ class MatchSimulation:
     # Event 3: shooting
     def goal_chance(self, attacking, defending):
         return (GOAL_BASE + (attacking.shooting - defending.goalkeeping) / GOAL_DIVISOR
-                + FORMATION_MODIFIERS[attacking.formation]["attack"]
-                + DEPTH_MODIFIERS[defending.depth]["opponent_goal"]
-                + self.home_bonus(attacking))
+                + GOAL_MODIFIER_SCALE * (FORMATION_MODIFIERS[attacking.formation]["attack"]
+                                         + DEPTH_MODIFIERS[defending.depth]["opponent_goal"]
+                                         + self.home_bonus(attacking)))
 
     # Zone transition after a successful pass
     def move_ball(self, team, zone, progression):
@@ -175,7 +184,7 @@ class MatchSimulation:
             if self.happens(self.pass_chance(attacking, defending, style)):
                 # Successful pass: progression grows
                 stats[attacking]["completed"] += 1
-                progression += ZONE_PROGRESSION[zone] + style["progression"]
+                progression += ZONE_PROGRESSION[zone] + style["progression"] * STYLE_PROGRESSION_SCALE
 
                 if progression >= SHOT_THRESHOLD:
                     # Shooting opportunity
