@@ -125,14 +125,12 @@ query FOOTBALL::Team::avgDefending() : Real {
 }
 
 -- Shooting = average shooting of attacking players
--- (falls back to all outfield players if the team has no attackers)
 query FOOTBALL::Team::avgShooting() : Real {
 	var outfield := self.player[FOOTBALL::OutfieldPlayer];
 	var attackers := outfield->select(p | p.position = FOOTBALL::Position::Attacker);
 	return attackers->collect(p | p.shooting)->sum() / attackers->size();
 }
 
--- Goalkeeping = the goalkeeper's goalkeeping rating
 query FOOTBALL::Team::goalkeeperRating() : Integer {
 	return self.player[FOOTBALL::GoalKeeper]->any(true).goalkeeping;
 }
@@ -147,14 +145,12 @@ query FOOTBALL::Formation::toSimFormation() : SIM::Formation {
 		else SIM::Formation::F442 endif endif;
 }
 
--- depth is an Integer in FootballMM: 1 = LOW, 2 = MEDIUM, 3 = HIGH
 query Integer::toSimDepth() : SIM::Depth {
 	return if self <= 1 then SIM::Depth::LOW
 		else if self = 2 then SIM::Depth::MEDIUM
 		else SIM::Depth::HIGH endif endif;
 }
 
--- FootballMM's "Target man" literal contains a space, so it is handled by the else branch
 query FOOTBALL::PassingStyle::toSimPassingStyle() : SIM::PassingStyle {
 	return if self = FOOTBALL::PassingStyle::Longballs then SIM::PassingStyle::LONG_BALLS
 		else if self = FOOTBALL::PassingStyle::One_touch then SIM::PassingStyle::ONE_TOUCH
