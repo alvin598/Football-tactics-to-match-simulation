@@ -1,5 +1,82 @@
-transformation Result2Football();
+modeltype FOOTBALL uses "http://lnu.se/4dt903/football";
+modeltype RESULT uses "http://lnu.se/4dt903/result";
+
+
+transformation Result2Football(in srcModel:RESULT, inout destModel:FOOTBALL);
 
 main() {
+	var simulated : RESULT::Match := srcModel.rootObjects()![RESULT::Match];
+	var league : FOOTBALL::League := destModel.rootObjects()![FOOTBALL::League];
+	var match : FOOTBALL::Match := league.findMatchById(simulated.matchId);
 
+	log('simulated: ' + simulated.repr());
+	log('league: ' + league.repr());
+	
+	-- only a match that exists and is not played yet gets the result
+	log('Updating footballMM: ' + match.repr());
+	if (match <> null and not match.isPlayed) then {
+		updateMatch(match, simulated);
+
+		-- add this match's result to the two teams in the table
+		var homeEntry : FOOTBALL::TableEntry := league.findEntry(match.homeTeam);
+		var awayEntry : FOOTBALL::TableEntry := league.findEntry(match.awayTeam);
+		addResultToTable(homeEntry, match.homeGoals, match.awayGoals);
+		addResultToTable(awayEntry, match.awayGoals, match.homeGoals);
+	} endif;
+}
+
+
+-- returns the matchid from result match
+query FOOTBALL::League::findMatchById(id : Integer) : FOOTBALL::Match {
+	return self.match->any(m | m.matchId = id);
+}
+
+-- find the table entry for a team
+query FOOTBALL::League::findEntry(team : FOOTBALL::Team) : FOOTBALL::TableEntry {
+	return self.table->any(e | e.team = team);
+}
+
+
+-- copy the match stats into the football objects
+helper updateMatch(inout match : FOOTBALL::Match, simulated : RESULT::Match) {
+	match.isPlayed := true;
+	match.homeGoals := simulated.predictedScore.homeGoals;
+	match.awayGoals := simulated.predictedScore.awayGoals;
+	match.homeWinRate := simulated.homeWinRate;
+	match.drawRate := simulated.drawRate;
+	match.awayWinRate := simulated.awayWinRate;
+	match.avgGoals := simulated.avgGoals;
+	match.avgShots := simulated.avgShots;
+	match.avgPasses := simulated.avgPasses;
+	match.homeAvgGoals := simulated.home.avgGoals;
+	match.homeAvgShots := simulated.home.avgShots;
+	match.homeAvgPasses := simulated.home.avgPasses;
+	match.homePossession := simulated.home.possession;
+	match.awayAvgGoals := simulated.away.avgGoals;
+	match.awayAvgShots := simulated.away.avgShots;
+	match.awayAvgPasses := simulated.away.avgPasses;
+	match.awayPossession := simulated.away.possession;
+}
+
+
+-- update the stats according to the result
+helper addResultToTable(inout entry : FOOTBALL::TableEntry, scored : Integer, conceded : Integer) {
+	entry.played := entry.played + 1;
+	entry.goalsFor := entry.goalsFor + scored;
+	entry.goalsAgainst := entry.goalsAgainst + conceded;
+
+	
+	if (scored > conceded) then {
+		entry.won := entry.won + 1;
+		entry.points := entry.points + 3;
+	} endif;
+
+	if (scored = conceded) then {
+		entry.drawn := entry.drawn + 1;
+		entry.points := entry.points + 1;
+	} endif;
+
+	if (scored < conceded) then {
+		entry.lost := entry.lost + 1;
+	} endif;
 }
