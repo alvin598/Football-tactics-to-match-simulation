@@ -58,7 +58,6 @@ public class SimulationMMFactoryImpl extends EFactoryImpl implements SimulationM
 	public EObject create(EClass eClass) {
 		switch (eClass.getClassifierID()) {
 			case SimulationMMPackage.SIMULATION: return createSimulation();
-			case SimulationMMPackage.RULE: return createRule();
 			case SimulationMMPackage.SIM_TEAM: return createSimTeam();
 			default:
 				throw new IllegalArgumentException("The class '" + eClass.getName() + "' is not a valid classifier");
@@ -112,17 +111,6 @@ public class SimulationMMFactoryImpl extends EFactoryImpl implements SimulationM
 	public Simulation createSimulation() {
 		SimulationImpl simulation = new SimulationImpl();
 		return simulation;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public Rule createRule() {
-		RuleImpl rule = new RuleImpl();
-		return rule;
 	}
 
 	/**

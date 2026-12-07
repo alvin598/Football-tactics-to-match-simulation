@@ -95,22 +95,13 @@ public interface SimulationMMPackage extends EPackage {
 	int SIMULATION__NUM_OF_RUNS = 2;
 
 	/**
-	 * The feature id for the '<em><b>Round</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int SIMULATION__ROUND = 3;
-
-	/**
 	 * The number of structural features of the '<em>Simulation</em>' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int SIMULATION_FEATURE_COUNT = 4;
+	int SIMULATION_FEATURE_COUNT = 3;
 
 	/**
 	 * The number of operations of the '<em>Simulation</em>' class.
@@ -122,43 +113,6 @@ public interface SimulationMMPackage extends EPackage {
 	int SIMULATION_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link simulationMM.impl.RuleImpl <em>Rule</em>}' class.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @see simulationMM.impl.RuleImpl
-	 * @see simulationMM.impl.SimulationMMPackageImpl#getRule()
-	 * @generated
-	 */
-	int RULE = 1;
-
-	/**
-	 * The feature id for the '<em><b>Probability</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int RULE__PROBABILITY = 0;
-
-	/**
-	 * The number of structural features of the '<em>Rule</em>' class.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int RULE_FEATURE_COUNT = 1;
-
-	/**
-	 * The number of operations of the '<em>Rule</em>' class.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int RULE_OPERATION_COUNT = 0;
-
-	/**
 	 * The meta object id for the '{@link simulationMM.impl.SimTeamImpl <em>Sim Team</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -166,7 +120,7 @@ public interface SimulationMMPackage extends EPackage {
 	 * @see simulationMM.impl.SimulationMMPackageImpl#getSimTeam()
 	 * @generated
 	 */
-	int SIM_TEAM = 2;
+	int SIM_TEAM = 1;
 
 	/**
 	 * The feature id for the '<em><b>Name</b></em>' attribute.
@@ -275,7 +229,7 @@ public interface SimulationMMPackage extends EPackage {
 	 * @see simulationMM.impl.SimulationMMPackageImpl#getFormation()
 	 * @generated
 	 */
-	int FORMATION = 3;
+	int FORMATION = 2;
 
 	/**
 	 * The meta object id for the '{@link simulationMM.Depth <em>Depth</em>}' enum.
@@ -285,7 +239,7 @@ public interface SimulationMMPackage extends EPackage {
 	 * @see simulationMM.impl.SimulationMMPackageImpl#getDepth()
 	 * @generated
 	 */
-	int DEPTH = 4;
+	int DEPTH = 3;
 
 	/**
 	 * The meta object id for the '{@link simulationMM.PassingStyle <em>Passing Style</em>}' enum.
@@ -295,7 +249,7 @@ public interface SimulationMMPackage extends EPackage {
 	 * @see simulationMM.impl.SimulationMMPackageImpl#getPassingStyle()
 	 * @generated
 	 */
-	int PASSING_STYLE = 5;
+	int PASSING_STYLE = 4;
 
 
 	/**
@@ -340,38 +294,6 @@ public interface SimulationMMPackage extends EPackage {
 	 * @generated
 	 */
 	EAttribute getSimulation_NumOfRuns();
-
-	/**
-	 * Returns the meta object for the attribute '{@link simulationMM.Simulation#getRound <em>Round</em>}'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the meta object for the attribute '<em>Round</em>'.
-	 * @see simulationMM.Simulation#getRound()
-	 * @see #getSimulation()
-	 * @generated
-	 */
-	EAttribute getSimulation_Round();
-
-	/**
-	 * Returns the meta object for class '{@link simulationMM.Rule <em>Rule</em>}'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the meta object for class '<em>Rule</em>'.
-	 * @see simulationMM.Rule
-	 * @generated
-	 */
-	EClass getRule();
-
-	/**
-	 * Returns the meta object for the attribute '{@link simulationMM.Rule#getProbability <em>Probability</em>}'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the meta object for the attribute '<em>Probability</em>'.
-	 * @see simulationMM.Rule#getProbability()
-	 * @see #getRule()
-	 * @generated
-	 */
-	EAttribute getRule_Probability();
 
 	/**
 	 * Returns the meta object for class '{@link simulationMM.SimTeam <em>Sim Team</em>}'.
@@ -568,32 +490,6 @@ public interface SimulationMMPackage extends EPackage {
 		 * @generated
 		 */
 		EAttribute SIMULATION__NUM_OF_RUNS = eINSTANCE.getSimulation_NumOfRuns();
-
-		/**
-		 * The meta object literal for the '<em><b>Round</b></em>' attribute feature.
-		 * <!-- begin-user-doc -->
-		 * <!-- end-user-doc -->
-		 * @generated
-		 */
-		EAttribute SIMULATION__ROUND = eINSTANCE.getSimulation_Round();
-
-		/**
-		 * The meta object literal for the '{@link simulationMM.impl.RuleImpl <em>Rule</em>}' class.
-		 * <!-- begin-user-doc -->
-		 * <!-- end-user-doc -->
-		 * @see simulationMM.impl.RuleImpl
-		 * @see simulationMM.impl.SimulationMMPackageImpl#getRule()
-		 * @generated
-		 */
-		EClass RULE = eINSTANCE.getRule();
-
-		/**
-		 * The meta object literal for the '<em><b>Probability</b></em>' attribute feature.
-		 * <!-- begin-user-doc -->
-		 * <!-- end-user-doc -->
-		 * @generated
-		 */
-		EAttribute RULE__PROBABILITY = eINSTANCE.getRule_Probability();
 
 		/**
 		 * The meta object literal for the '{@link simulationMM.impl.SimTeamImpl <em>Sim Team</em>}' class.

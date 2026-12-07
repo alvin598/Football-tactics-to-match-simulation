@@ -18,7 +18,6 @@ import org.eclipse.emf.ecore.EObject;
  *   <li>{@link simulationMM.Simulation#getMatchId <em>Match Id</em>}</li>
  *   <li>{@link simulationMM.Simulation#getTeam <em>Team</em>}</li>
  *   <li>{@link simulationMM.Simulation#getNumOfRuns <em>Num Of Runs</em>}</li>
- *   <li>{@link simulationMM.Simulation#getRound <em>Round</em>}</li>
  * </ul>
  *
  * @see simulationMM.SimulationMMPackage#getSimulation()
@@ -81,27 +80,5 @@ public interface Simulation extends EObject {
 	 * @generated
 	 */
 	void setNumOfRuns(int value);
-
-	/**
-	 * Returns the value of the '<em><b>Round</b></em>' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Round</em>' attribute.
-	 * @see #setRound(int)
-	 * @see simulationMM.SimulationMMPackage#getSimulation_Round()
-	 * @model required="true"
-	 * @generated
-	 */
-	int getRound();
-
-	/**
-	 * Sets the value of the '{@link simulationMM.Simulation#getRound <em>Round</em>}' attribute.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Round</em>' attribute.
-	 * @see #getRound()
-	 * @generated
-	 */
-	void setRound(int value);
 
 } // Simulation

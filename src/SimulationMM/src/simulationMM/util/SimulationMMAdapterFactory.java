@@ -72,10 +72,6 @@ public class SimulationMMAdapterFactory extends AdapterFactoryImpl {
 				return createSimulationAdapter();
 			}
 			@Override
-			public Adapter caseRule(Rule object) {
-				return createRuleAdapter();
-			}
-			@Override
 			public Adapter caseSimTeam(SimTeam object) {
 				return createSimTeamAdapter();
 			}
@@ -110,20 +106,6 @@ public class SimulationMMAdapterFactory extends AdapterFactoryImpl {
 	 * @generated
 	 */
 	public Adapter createSimulationAdapter() {
-		return null;
-	}
-
-	/**
-	 * Creates a new adapter for an object of class '{@link simulationMM.Rule <em>Rule</em>}'.
-	 * <!-- begin-user-doc -->
-	 * This default implementation returns null so that we can easily ignore cases;
-	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
-	 * <!-- end-user-doc -->
-	 * @return the new adapter.
-	 * @see simulationMM.Rule
-	 * @generated
-	 */
-	public Adapter createRuleAdapter() {
 		return null;
 	}
 

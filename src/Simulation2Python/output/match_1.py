@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 MATCH_ID = 1
-RUNS = 67
+RUNS = 1000
 
 HOME = Team("Växjö FC",
             home_team=True,
@@ -16,15 +16,15 @@ HOME = Team("Växjö FC",
             depth=Depth.HIGH,
             style=PassingStyle.LONG_BALLS)
 
-AWAY = Team("Kalmar aik",
+AWAY = Team("IFK Göteborg",
             home_team=False,
-            passing=64.5,
-            recovery=62.3,
-            shooting=78.66666666666667,
-            goalkeeping=65,
-            formation=Formation.F433,
+            passing=64.1,
+            recovery=60.7,
+            shooting=75.5,
+            goalkeeping=66,
+            formation=Formation.F352,
             depth=Depth.LOW,
-            style=PassingStyle.LONG_BALLS)
+            style=PassingStyle.TARGET_MAN)
 
 
 if __name__ == "__main__":

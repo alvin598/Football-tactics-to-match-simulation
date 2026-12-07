@@ -1,29 +1,29 @@
 {
     "matchId": 1,
-    "numOfRuns": 67,
-    "homeWinRate": 0.7164179104477612,
-    "drawRate": 0.208955223880597,
-    "awayWinRate": 0.07462686567164178,
-    "avgGoals": 2.731343283582089,
-    "avgShots": 22.865671641791046,
-    "avgPasses": 987.3582089552239,
+    "numOfRuns": 1000,
+    "homeWinRate": 0.688,
+    "drawRate": 0.17,
+    "awayWinRate": 0.142,
+    "avgGoals": 2.9400000000000004,
+    "avgShots": 25.511,
+    "avgPasses": 1002.22,
     "home": {
         "name": "Växjö FC",
-        "avgGoals": 2.1641791044776117,
-        "avgShots": 17.26865671641791,
-        "avgPasses": 596.1044776119403,
-        "possession": 0.6034934325355097
+        "avgGoals": 2.115,
+        "avgShots": 17.412,
+        "avgPasses": 575.145,
+        "possession": 0.5738643832844094
     },
     "away": {
-        "name": "Kalmar aik",
-        "avgGoals": 0.5671641791044776,
-        "avgShots": 5.597014925373134,
-        "avgPasses": 391.25373134328356,
-        "possession": 0.39650656746449037
+        "name": "IFK Göteborg",
+        "avgGoals": 0.825,
+        "avgShots": 8.099,
+        "avgPasses": 427.075,
+        "possession": 0.4261356167155905
     },
     "predictedScore": {
-        "homeGoals": 3,
-        "awayGoals": 1,
-        "frequency": 0.13432835820895522
+        "homeGoals": 2,
+        "awayGoals": 0,
+        "frequency": 0.123
     }
 }

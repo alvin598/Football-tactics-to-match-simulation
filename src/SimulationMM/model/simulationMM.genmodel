@@ -25,10 +25,6 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Simulation/matchId"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference simulationMM.ecore#//Simulation/team"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Simulation/numOfRuns"/>
-      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Simulation/round"/>
-    </genClasses>
-    <genClasses ecoreClass="simulationMM.ecore#//Rule">
-      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//Rule/probability"/>
     </genClasses>
     <genClasses ecoreClass="simulationMM.ecore#//SimTeam">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute simulationMM.ecore#//SimTeam/name"/>

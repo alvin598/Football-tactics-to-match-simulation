@@ -13,7 +13,6 @@ import org.eclipse.emf.ecore.impl.EPackageImpl;
 import simulationMM.Depth;
 import simulationMM.Formation;
 import simulationMM.PassingStyle;
-import simulationMM.Rule;
 import simulationMM.SimTeam;
 import simulationMM.Simulation;
 import simulationMM.SimulationMMFactory;
@@ -32,13 +31,6 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 	 * @generated
 	 */
 	private EClass simulationEClass = null;
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	private EClass ruleEClass = null;
 
 	/**
 	 * <!-- begin-user-doc -->
@@ -166,36 +158,6 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 	@Override
 	public EAttribute getSimulation_NumOfRuns() {
 		return (EAttribute)simulationEClass.getEStructuralFeatures().get(2);
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public EAttribute getSimulation_Round() {
-		return (EAttribute)simulationEClass.getEStructuralFeatures().get(3);
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public EClass getRule() {
-		return ruleEClass;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	public EAttribute getRule_Probability() {
-		return (EAttribute)ruleEClass.getEStructuralFeatures().get(0);
 	}
 
 	/**
@@ -361,10 +323,6 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 		createEAttribute(simulationEClass, SIMULATION__MATCH_ID);
 		createEReference(simulationEClass, SIMULATION__TEAM);
 		createEAttribute(simulationEClass, SIMULATION__NUM_OF_RUNS);
-		createEAttribute(simulationEClass, SIMULATION__ROUND);
-
-		ruleEClass = createEClass(RULE);
-		createEAttribute(ruleEClass, RULE__PROBABILITY);
 
 		simTeamEClass = createEClass(SIM_TEAM);
 		createEAttribute(simTeamEClass, SIM_TEAM__NAME);
@@ -417,10 +375,6 @@ public class SimulationMMPackageImpl extends EPackageImpl implements SimulationM
 		initEAttribute(getSimulation_MatchId(), ecorePackage.getEInt(), "matchId", null, 1, 1, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getSimulation_Team(), this.getSimTeam(), null, "team", null, 2, 2, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getSimulation_NumOfRuns(), ecorePackage.getEInt(), "numOfRuns", null, 1, 1, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getSimulation_Round(), ecorePackage.getEInt(), "round", null, 1, 1, Simulation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-
-		initEClass(ruleEClass, Rule.class, "Rule", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getRule_Probability(), ecorePackage.getEInt(), "probability", null, 1, 1, Rule.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(simTeamEClass, SimTeam.class, "SimTeam", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEAttribute(getSimTeam_Name(), ecorePackage.getEString(), "name", null, 1, 1, SimTeam.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);

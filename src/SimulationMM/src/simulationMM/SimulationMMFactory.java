@@ -31,15 +31,6 @@ public interface SimulationMMFactory extends EFactory {
 	Simulation createSimulation();
 
 	/**
-	 * Returns a new object of class '<em>Rule</em>'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return a new object of class '<em>Rule</em>'.
-	 * @generated
-	 */
-	Rule createRule();
-
-	/**
 	 * Returns a new object of class '<em>Sim Team</em>'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
