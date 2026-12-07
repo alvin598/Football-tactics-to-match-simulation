@@ -64,7 +64,8 @@
       <details key="validLegs" value="&#xA;&#x9;&#x9;&#x9;numOfLegs = 1 or numOfLegs = 2"/>
       <details key="positiveRuns" value="&#xA;&#x9;&#x9;&#x9;numOfRuns > 0"/>
       <details key="uniqueTeamNames" value="&#xA;&#x9;&#x9;&#x9;team->isUnique(name)"/>
-      <details key="evenTeams" value="&#xA;&#x9;&#x9;&#x9;team->size() >= 2 and team->size().mod(2) = 0"/>    </eAnnotations>
+      <details key="evenTeams" value="&#xA;&#x9;&#x9;&#x9;team->size() >= 2 and team->size().mod(2) = 0"/>
+    </eAnnotations>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="team" lowerBound="2" upperBound="-1"
         eType="#//Team" containment="true"/>
@@ -80,8 +81,7 @@
   <eClassifiers xsi:type="ecore:EClass" name="Match">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="matchId" lowerBound="1"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="round" lowerBound="1"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="round" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="homeTeam" lowerBound="1"
         eType="#//Team"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="awayTeam" lowerBound="1"
@@ -125,12 +125,9 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="team" eType="#//Team"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="played" lowerBound="1"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="won" lowerBound="1"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="drawn" lowerBound="1"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="lost" lowerBound="1"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="won" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="drawn" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="lost" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="goalsFor" lowerBound="1"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="goalsAgainst" lowerBound="1"

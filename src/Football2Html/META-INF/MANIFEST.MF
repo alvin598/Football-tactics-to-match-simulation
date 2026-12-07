@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Football2Html
+Bundle-SymbolicName: Football2Html
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: org.eclipse.emf.ecore;bundle-version="2.43.0",
+ FootballMM;bundle-version="0.1.0"
+Automatic-Module-Name: Football2Html
+Bundle-RequiredExecutionEnvironment: JavaSE-25

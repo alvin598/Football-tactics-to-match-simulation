@@ -1,0 +1,15 @@
+[comment encoding = UTF-8 /]
+[**
+ * The documentation of the module generate.
+ * @author alvinsvensson
+ * @version 1.0.0
+ * @since 1.0.0
+ */]
+[module generate('http://lnu.se/4dt903/football')/]
+
+[comment @main/]
+[template public generateSite(aLeague : footballMM::League))]
+  [file ('index.html', overwrite, 'UTF-8')]
+    
+  [/file]
+[/template]
