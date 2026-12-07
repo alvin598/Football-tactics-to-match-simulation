@@ -95,13 +95,22 @@ public interface SimulationMMPackage extends EPackage {
 	int SIMULATION__NUM_OF_RUNS = 2;
 
 	/**
+	 * The feature id for the '<em><b>Round</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int SIMULATION__ROUND = 3;
+
+	/**
 	 * The number of structural features of the '<em>Simulation</em>' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int SIMULATION_FEATURE_COUNT = 3;
+	int SIMULATION_FEATURE_COUNT = 4;
 
 	/**
 	 * The number of operations of the '<em>Simulation</em>' class.
@@ -333,6 +342,17 @@ public interface SimulationMMPackage extends EPackage {
 	EAttribute getSimulation_NumOfRuns();
 
 	/**
+	 * Returns the meta object for the attribute '{@link simulationMM.Simulation#getRound <em>Round</em>}'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the attribute '<em>Round</em>'.
+	 * @see simulationMM.Simulation#getRound()
+	 * @see #getSimulation()
+	 * @generated
+	 */
+	EAttribute getSimulation_Round();
+
+	/**
 	 * Returns the meta object for class '{@link simulationMM.Rule <em>Rule</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -548,6 +568,14 @@ public interface SimulationMMPackage extends EPackage {
 		 * @generated
 		 */
 		EAttribute SIMULATION__NUM_OF_RUNS = eINSTANCE.getSimulation_NumOfRuns();
+
+		/**
+		 * The meta object literal for the '<em><b>Round</b></em>' attribute feature.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EAttribute SIMULATION__ROUND = eINSTANCE.getSimulation_Round();
 
 		/**
 		 * The meta object literal for the '{@link simulationMM.impl.RuleImpl <em>Rule</em>}' class.

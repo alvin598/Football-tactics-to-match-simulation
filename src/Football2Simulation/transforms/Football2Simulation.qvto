@@ -30,7 +30,7 @@ helper FOOTBALL::League::createSimulations() {
 	var matchId : Integer := 0;
 
 	var leg : Integer := 1;
-	while (leg <= self.legs) {
+	while (leg <= self.numOfLegs) {
 		var positions : Sequence(Integer) := Sequence{1..numTeams};
 
 		var roundInLeg : Integer := 1;

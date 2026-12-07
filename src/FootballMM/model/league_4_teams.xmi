@@ -6,7 +6,7 @@
     xmlns:footballMM="http://lnu.se/4dt903/football"
     xsi:schemaLocation="http://lnu.se/4dt903/football footballMM.ecore"
     name="Allsvenskan"
-    legs="2"
+    numOfLegs="2"
     numOfRuns="1000">
   <team name="Växjö FC">
     <player

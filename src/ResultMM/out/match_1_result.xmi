@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resultMM:Match xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:resultMM="http://lnu.se/4dt903/result" xsi:schemaLocation="http://lnu.se/4dt903/result ../model/resultMM.ecore" matchId="1" numOfRuns="67" homeWinRate="0.7164179104477612" drawRate="0.208955223880597" awayWinRate="0.07462686567164178" avgGoals="2.731343283582089" avgShots="22.865671641791046" avgPasses="987.3582089552239">
+  <home teamName="Växjö FC" avgGoals="2.1641791044776117" avgShots="17.26865671641791" avgPasses="596.1044776119403" possession="0.6034934325355097"/>
+  <away teamName="Kalmar aik" avgGoals="0.5671641791044776" avgShots="5.597014925373134" avgPasses="391.25373134328356" possession="0.39650656746449037"/>
+  <predictedScore homeGoals="3" awayGoals="1" frequency="0.13432835820895522"/>
+</resultMM:Match>

@@ -3,10 +3,10 @@
   <viewpoint:DAnalysis uid="_tlNdwNzuEfGk4LK2qllW5Q" selectedViews="_tyx_sNzuEfGk4LK2qllW5Q" version="15.4.1.202403191723">
     <semanticResources>footballMM.ecore</semanticResources>
     <semanticResources>footballMM.genmodel</semanticResources>
-    <semanticResources>vaxjokalmar.xmi</semanticResources>
+    <semanticResources>league_4_teams.xmi</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_tyx_sNzuEfGk4LK2qllW5Q">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_t0qPANzuEfGk4LK2qllW5Q" name="footballMM" repPath="#_t0Cj8NzuEfGk4LK2qllW5Q" changeId="1796295635755">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_t0qPANzuEfGk4LK2qllW5Q" name="footballMM" repPath="#_t0Cj8NzuEfGk4LK2qllW5Q" changeId="1796639004211">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="footballMM.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -85,7 +85,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_VXwGVt0REfGC1-a6hiTDag"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_VXwGUd0REfGC1-a6hiTDag" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VXwGUt0REfGC1-a6hiTDag" x="668" y="132" width="120" height="100"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VXwGUt0REfGC1-a6hiTDag" x="644" y="508" width="120" height="100"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_1GprkN0SEfGC1-a6hiTDag" type="2003" element="_1GhvwN0SEfGC1-a6hiTDag">
           <children xmi:type="notation:Node" xmi:id="_1Gprk90SEfGC1-a6hiTDag" type="5007"/>
@@ -106,7 +106,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_1Gprlt0SEfGC1-a6hiTDag"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_1Gprkd0SEfGC1-a6hiTDag" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1Gprkt0SEfGC1-a6hiTDag" x="1728" y="200" width="120" height="100"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1Gprkt0SEfGC1-a6hiTDag" x="1744" y="456" width="120" height="100"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_1fK5QN0SEfGC1-a6hiTDag" type="2003" element="_1fBvUN0SEfGC1-a6hiTDag">
           <children xmi:type="notation:Node" xmi:id="_1fLgUN0SEfGC1-a6hiTDag" type="5007"/>
@@ -127,7 +127,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_1fLgU90SEfGC1-a6hiTDag"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_1fK5Qd0SEfGC1-a6hiTDag" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1fK5Qt0SEfGC1-a6hiTDag" x="1880" y="200" width="120" height="100"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1fK5Qt0SEfGC1-a6hiTDag" x="1896" y="488" width="120" height="100"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_-OowQN3BEfGC1-a6hiTDag" type="2003" element="_-Og0cN3BEfGC1-a6hiTDag">
           <children xmi:type="notation:Node" xmi:id="_-OowQ93BEfGC1-a6hiTDag" type="5007"/>
@@ -136,9 +136,9 @@
               <styles xmi:type="notation:FontStyle" xmi:id="_A2bR4d3CEfGC1-a6hiTDag" fontColor="2697711" fontName=".AppleSystemUIFont" fontHeight="8"/>
               <layoutConstraint xmi:type="notation:Location" xmi:id="_A2bR4t3CEfGC1-a6hiTDag"/>
             </children>
-            <children xmi:type="notation:Node" xmi:id="_5Mh5wO8DEfG4K8a34drVkA" type="3010" element="_4_BCMO8DEfG4K8a34drVkA">
-              <styles xmi:type="notation:FontStyle" xmi:id="_5Mh5we8DEfG4K8a34drVkA" fontColor="2697711" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Location" xmi:id="_5Mh5wu8DEfG4K8a34drVkA"/>
+            <children xmi:type="notation:Node" xmi:id="_-3n5cPImEfGL1qsmRmvX6w" type="3010" element="_-yhXAfImEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_-3oggPImEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_-3oggfImEfGL1qsmRmvX6w"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="__X6d8O8DEfG4K8a34drVkA" type="3010" element="__OI24O8DEfG4K8a34drVkA">
               <styles xmi:type="notation:FontStyle" xmi:id="__X6d8e8DEfG4K8a34drVkA" fontColor="2697711" fontName="Segoe UI" fontHeight="8"/>
@@ -148,7 +148,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_-OpXUt3BEfGC1-a6hiTDag"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_-OowQd3BEfGC1-a6hiTDag" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-OowQt3BEfGC1-a6hiTDag" x="1212" y="12" width="120" height="100"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-OowQt3BEfGC1-a6hiTDag" x="1212" y="-188" width="120" height="143"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_WQg5oOfuEfGQ6YrZzdfLOw" type="2003" element="_WQIfIOfuEfGQ6YrZzdfLOw">
           <children xmi:type="notation:Node" xmi:id="_WQhgsOfuEfGQ6YrZzdfLOw" type="5007"/>
@@ -184,20 +184,142 @@
           <styles xmi:type="notation:ShapeStyle" xmi:id="_ZXTrcefuEfGQ6YrZzdfLOw" fontName=".AppleSystemUIFont" fontHeight="8"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZXTrcufuEfGQ6YrZzdfLOw" x="1056" y="656" width="120" height="100"/>
         </children>
+        <children xmi:type="notation:Node" xmi:id="_aCoSMPInEfGL1qsmRmvX6w" type="2003" element="_aCgWYPInEfGL1qsmRmvX6w">
+          <children xmi:type="notation:Node" xmi:id="_aCqHYPInEfGL1qsmRmvX6w" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_aCqucPInEfGL1qsmRmvX6w" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_BmKG0PIoEfGL1qsmRmvX6w" type="3010" element="_BmDZKfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG0fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG0vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG0_IoEfGL1qsmRmvX6w" type="3010" element="_BmEAMfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG1PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG1fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG1vIoEfGL1qsmRmvX6w" type="3010" element="_BmEAM_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG1_IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG2PIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG2fIoEfGL1qsmRmvX6w" type="3010" element="_BmEANfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG2vIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG2_IoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG3PIoEfGL1qsmRmvX6w" type="3010" element="_BmEAN_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG3fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG3vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG3_IoEfGL1qsmRmvX6w" type="3010" element="_BmEAOfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG4PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG4fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG4vIoEfGL1qsmRmvX6w" type="3010" element="_BmEAO_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG4_IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG5PIoEfGL1qsmRmvX6w"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_aCqucfInEfGL1qsmRmvX6w"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_aCqucvInEfGL1qsmRmvX6w"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_aCoSMfInEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCoSMvInEfGL1qsmRmvX6w" x="1824" y="-108" width="139" height="159"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_fjsuFvInEfGL1qsmRmvX6w" type="2003" element="_fjmAYPInEfGL1qsmRmvX6w">
+          <children xmi:type="notation:Node" xmi:id="_fjtVIPInEfGL1qsmRmvX6w" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_fjtVIfInEfGL1qsmRmvX6w" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_BmKG5fIoEfGL1qsmRmvX6w" type="3010" element="_BmEnQPIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG5vIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG5_IoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG6PIoEfGL1qsmRmvX6w" type="3010" element="_BmEnQvIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG6fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG6vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG6_IoEfGL1qsmRmvX6w" type="3010" element="_BmEnRPIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG7PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG7fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG7vIoEfGL1qsmRmvX6w" type="3010" element="_BmEnRvIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG7_IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG8PIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG8fIoEfGL1qsmRmvX6w" type="3010" element="_BmEnSPIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG8vIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG8_IoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG9PIoEfGL1qsmRmvX6w" type="3010" element="_BmEnSvIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG9fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG9vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG9_IoEfGL1qsmRmvX6w" type="3010" element="_BmFOUfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG-PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG-fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKG-vIoEfGL1qsmRmvX6w" type="3010" element="_BmFOU_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKG-_IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKG_PIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt4PIoEfGL1qsmRmvX6w" type="3010" element="_BmFOVfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt4fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt4vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt4_IoEfGL1qsmRmvX6w" type="3010" element="_BmFOV_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt5PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt5fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt5vIoEfGL1qsmRmvX6w" type="3010" element="_BmFOWfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt5_IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt6PIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt6fIoEfGL1qsmRmvX6w" type="3010" element="_BmFOW_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt6vIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt6_IoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt7PIoEfGL1qsmRmvX6w" type="3010" element="_BmFOXfIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt7fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt7vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt7_IoEfGL1qsmRmvX6w" type="3010" element="_BmFOX_IoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt8PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt8fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt8vIoEfGL1qsmRmvX6w" type="3010" element="_BmF1YPIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt8_IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt9PIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt9fIoEfGL1qsmRmvX6w" type="3010" element="_BmF1YvIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt9vIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt9_IoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt-PIoEfGL1qsmRmvX6w" type="3010" element="_BmF1ZPIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt-fIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt-vIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt-_IoEfGL1qsmRmvX6w" type="3010" element="_BmF1ZvIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt_PIoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKt_fIoEfGL1qsmRmvX6w"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmKt_vIoEfGL1qsmRmvX6w" type="3010" element="_BmF1aPIoEfGL1qsmRmvX6w">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BmKt__IoEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8" bold="true"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmKuAPIoEfGL1qsmRmvX6w"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_fjtVIvInEfGL1qsmRmvX6w"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_fjtVI_InEfGL1qsmRmvX6w"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_fjsuF_InEfGL1qsmRmvX6w" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjsuGPInEfGL1qsmRmvX6w" x="724" y="-160" width="236" height="351"/>
+        </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_t1D3otzuEfGk4LK2qllW5Q"/>
         <edges xmi:type="notation:Edge" xmi:id="_qLRjIN0SEfGC1-a6hiTDag" type="4001" element="_qLK1cN0SEfGC1-a6hiTDag" source="_YWN4AN0QEfGC1-a6hiTDag" target="_xWFO4N0QEfGC1-a6hiTDag">
           <children xmi:type="notation:Node" xmi:id="_qLRjJN0SEfGC1-a6hiTDag" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qLSKMN0SEfGC1-a6hiTDag" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qLSKMN0SEfGC1-a6hiTDag" x="-10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_qLSKMd0SEfGC1-a6hiTDag" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qLSKMt0SEfGC1-a6hiTDag" x="-1" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qLSKMt0SEfGC1-a6hiTDag" x="10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_qLSKM90SEfGC1-a6hiTDag" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qLSKNN0SEfGC1-a6hiTDag" x="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qLSKNN0SEfGC1-a6hiTDag" y="-10"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_qLRjId0SEfGC1-a6hiTDag" routing="Rectilinear"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_qLRjIt0SEfGC1-a6hiTDag" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_qLRjI90SEfGC1-a6hiTDag" points="[-40, -50, 131, -260]$[-266, -50, -95, -260]$[-266, 106, -95, -104]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_qLRjI90SEfGC1-a6hiTDag" points="[20, 0, 191, -210]$[20, 202, 191, -8]$[-171, 202, 0, -8]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qLSKNd0SEfGC1-a6hiTDag" id="(0.3389830508474576,1.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qLSKNt0SEfGC1-a6hiTDag" id="(1.0,0.538860103626943)"/>
         </edges>
@@ -219,18 +341,18 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_GRdXMN3CEfGC1-a6hiTDag" type="4001" element="_GRWpid3CEfGC1-a6hiTDag" source="_-OowQN3BEfGC1-a6hiTDag" target="_YWN4AN0QEfGC1-a6hiTDag">
           <children xmi:type="notation:Node" xmi:id="_GRd-QN3CEfGC1-a6hiTDag" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GRd-Qd3CEfGC1-a6hiTDag" x="-11" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GRd-Qd3CEfGC1-a6hiTDag" x="19" y="16"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_GRd-Qt3CEfGC1-a6hiTDag" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GRd-Q93CEfGC1-a6hiTDag" x="1" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GRd-Q93CEfGC1-a6hiTDag" x="176" y="10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_GRd-RN3CEfGC1-a6hiTDag" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GRd-Rd3CEfGC1-a6hiTDag" x="-2" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GRd-Rd3CEfGC1-a6hiTDag" x="16" y="3"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_GRdXMd3CEfGC1-a6hiTDag" routing="Rectilinear"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_GRdXMt3CEfGC1-a6hiTDag" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_GRdXM93CEfGC1-a6hiTDag" points="[0, 0, -33, -54]$[0, 17, -33, -37]$[33, 17, 0, -37]$[33, 54, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_GRd-Rt3CEfGC1-a6hiTDag" id="(0.5,1.0)"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_GRdXM93CEfGC1-a6hiTDag" points="[-1, 43, -34, -211]$[-1, 254, -34, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_GRd-Rt3CEfGC1-a6hiTDag" id="(0.5,0.6950354609929078)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_GRd-R93CEfGC1-a6hiTDag" id="(0.7796610169491526,0.0)"/>
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_qvkXwOfuEfGQ6YrZzdfLOw" type="4001" element="_qvZ_sOfuEfGQ6YrZzdfLOw" source="_WQg5oOfuEfGQ6YrZzdfLOw" target="_xWFO4N0QEfGC1-a6hiTDag">
@@ -265,6 +387,86 @@
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1_jeQOfuEfGQ6YrZzdfLOw" id="(0.5,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1_jeQefuEfGQ6YrZzdfLOw" id="(1.0,0.538860103626943)"/>
         </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_aCtxwPInEfGL1qsmRmvX6w" type="4001" element="_aCmdD_InEfGL1qsmRmvX6w" source="_-OowQN3BEfGC1-a6hiTDag" target="_aCoSMPInEfGL1qsmRmvX6w">
+          <children xmi:type="notation:Node" xmi:id="_aCtxxPInEfGL1qsmRmvX6w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCtxxfInEfGL1qsmRmvX6w" x="19" y="-28"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_aCtxxvInEfGL1qsmRmvX6w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCtxx_InEfGL1qsmRmvX6w" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_aCuY0PInEfGL1qsmRmvX6w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCuY0fInEfGL1qsmRmvX6w" x="-223" y="-9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_aCtxwfInEfGL1qsmRmvX6w" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_aCtxwvInEfGL1qsmRmvX6w" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aCtxw_InEfGL1qsmRmvX6w" points="[59, 36, -553, -23]$[553, 36, -59, -23]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aCvm8PInEfGL1qsmRmvX6w" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aCvm8fInEfGL1qsmRmvX6w" id="(0.4306569343065693,0.44904458598726116)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_aCvm8vInEfGL1qsmRmvX6w" type="4001" element="_aCnEFvInEfGL1qsmRmvX6w" source="_aCoSMPInEfGL1qsmRmvX6w" target="_YWN4AN0QEfGC1-a6hiTDag">
+          <children xmi:type="notation:Node" xmi:id="_aCvm9vInEfGL1qsmRmvX6w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCvm9_InEfGL1qsmRmvX6w" x="229" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_aCvm-PInEfGL1qsmRmvX6w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCvm-fInEfGL1qsmRmvX6w" x="79" y="307"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_aCvm-vInEfGL1qsmRmvX6w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCvm-_InEfGL1qsmRmvX6w" x="4" y="-10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_aCvm8_InEfGL1qsmRmvX6w" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_aCvm9PInEfGL1qsmRmvX6w" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aCvm9fInEfGL1qsmRmvX6w" points="[1, 49, 613, -223]$[1, 239, 613, -33]$[-553, 239, 59, -33]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aCvm_PInEfGL1qsmRmvX6w" id="(0.4306569343065693,0.44904458598726116)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aCvm_fInEfGL1qsmRmvX6w" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_fjtVJPInEfGL1qsmRmvX6w" type="4001" element="_fjrgCPInEfGL1qsmRmvX6w" source="_-OowQN3BEfGC1-a6hiTDag" target="_fjsuFvInEfGL1qsmRmvX6w">
+          <children xmi:type="notation:Node" xmi:id="_fjtVKPInEfGL1qsmRmvX6w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjtVKfInEfGL1qsmRmvX6w" x="20" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fjtVKvInEfGL1qsmRmvX6w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjtVK_InEfGL1qsmRmvX6w" x="99" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fjtVLPInEfGL1qsmRmvX6w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjtVLfInEfGL1qsmRmvX6w" x="-130" y="2"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_fjtVJfInEfGL1qsmRmvX6w" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_fjtVJvInEfGL1qsmRmvX6w" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fjtVJ_InEfGL1qsmRmvX6w" points="[-59, 25, 337, -99]$[-186, 25, 210, -99]$[-186, 90, 210, -34]$[-313, 90, 83, -34]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fjtVLvInEfGL1qsmRmvX6w" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fjtVL_InEfGL1qsmRmvX6w" id="(0.6452991452991453,0.47707736389684813)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_fjt8MPInEfGL1qsmRmvX6w" type="4001" element="_fjsHAPInEfGL1qsmRmvX6w" source="_fjsuFvInEfGL1qsmRmvX6w" target="_YWN4AN0QEfGC1-a6hiTDag">
+          <children xmi:type="notation:Node" xmi:id="_fjt8NPInEfGL1qsmRmvX6w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjt8NfInEfGL1qsmRmvX6w" x="40" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fjt8NvInEfGL1qsmRmvX6w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjt8N_InEfGL1qsmRmvX6w" x="210" y="-55"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fjt8OPInEfGL1qsmRmvX6w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjt8OfInEfGL1qsmRmvX6w" x="-59" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_fjt8MfInEfGL1qsmRmvX6w" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_fjt8MvInEfGL1qsmRmvX6w" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fjt8M_InEfGL1qsmRmvX6w" points="[-13, 167, -409, -40]$[-13, 220, -409, 13]$[337, 220, -59, 13]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fjt8OvInEfGL1qsmRmvX6w" id="(0.6452991452991453,0.47707736389684813)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fjt8O_InEfGL1qsmRmvX6w" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_fjt8PPInEfGL1qsmRmvX6w" type="4001" element="_fjsHCvInEfGL1qsmRmvX6w" source="_fjsuFvInEfGL1qsmRmvX6w" target="_YWN4AN0QEfGC1-a6hiTDag">
+          <children xmi:type="notation:Node" xmi:id="_fjt8QPInEfGL1qsmRmvX6w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjt8QfInEfGL1qsmRmvX6w" x="-48" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fjt8QvInEfGL1qsmRmvX6w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjt8Q_InEfGL1qsmRmvX6w" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fjt8RPInEfGL1qsmRmvX6w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fjt8RfInEfGL1qsmRmvX6w" x="-145" y="-15"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_fjt8PfInEfGL1qsmRmvX6w" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_fjt8PvInEfGL1qsmRmvX6w" fontColor="7490599" fontName=".AppleSystemUIFont" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fjt8P_InEfGL1qsmRmvX6w" points="[83, 170, -313, -37]$[337, 170, -59, -37]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fjt8RvInEfGL1qsmRmvX6w" id="(0.6452991452991453,0.47707736389684813)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fjt8R_InEfGL1qsmRmvX6w" id="(0.5,0.5)"/>
+        </edges>
       </data>
     </ownedAnnotationEntries>
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_t2T00NzuEfGk4LK2qllW5Q" source="DANNOTATION_CUSTOMIZATION_KEY">
@@ -285,9 +487,28 @@
             <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='dark_blue']"/>
           </endLabelStyleDescription>
         </computedStyleDescriptions>
+        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_aCmdEPInEfGL1qsmRmvX6w" sourceArrow="FillDiamond" routingStyle="manhattan">
+          <strokeColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_aCmdEfInEfGL1qsmRmvX6w" showIcon="false" labelExpression="service:render">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </centerLabelStyleDescription>
+          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_aCmdEvInEfGL1qsmRmvX6w" labelSize="6" showIcon="false" labelExpression="service:eKeysLabel">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='dark_blue']"/>
+          </endLabelStyleDescription>
+        </computedStyleDescriptions>
+        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_fjsHAfInEfGL1qsmRmvX6w" routingStyle="manhattan">
+          <strokeColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_fjsHAvInEfGL1qsmRmvX6w" showIcon="false" labelExpression="service:render">
+            <labelFormat>bold</labelFormat>
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </centerLabelStyleDescription>
+          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_fjsHA_InEfGL1qsmRmvX6w" labelSize="6" showIcon="false" labelExpression="service:eKeysLabel">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='dark_blue']"/>
+          </endLabelStyleDescription>
+        </computedStyleDescriptions>
       </data>
     </ownedAnnotationEntries>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_YWCR0N0QEfGC1-a6hiTDag" name="Team" tooltipText="" outgoingEdges="_qLK1cN0SEfGC1-a6hiTDag _ufQg1t0SEfGC1-a6hiTDag" incomingEdges="_GRWpid3CEfGC1-a6hiTDag" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_YWCR0N0QEfGC1-a6hiTDag" name="Team" tooltipText="" outgoingEdges="_qLK1cN0SEfGC1-a6hiTDag _ufQg1t0SEfGC1-a6hiTDag" incomingEdges="_GRWpid3CEfGC1-a6hiTDag _aCnEFvInEfGL1qsmRmvX6w _fjsHAPInEfGL1qsmRmvX6w _fjsHCvInEfGL1qsmRmvX6w" width="12" height="10">
       <target xmi:type="ecore:EClass" href="footballMM.ecore#//Team"/>
       <semanticElements xmi:type="ecore:EClass" href="footballMM.ecore#//Team"/>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_l8pKgejOEfG2iYq0bdzvUA" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
@@ -478,7 +699,7 @@
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EEnum']/@subNodeMappings[name='EC%20EEnumLiteral']"/>
       </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_-Og0cN3BEfGC1-a6hiTDag" name="League" tooltipText="" outgoingEdges="_GRWpid3CEfGC1-a6hiTDag" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_-Og0cN3BEfGC1-a6hiTDag" name="League" tooltipText="" outgoingEdges="_GRWpid3CEfGC1-a6hiTDag _aCmdD_InEfGL1qsmRmvX6w _fjrgCPInEfGL1qsmRmvX6w" width="12" height="10">
       <target xmi:type="ecore:EClass" href="footballMM.ecore#//League"/>
       <semanticElements xmi:type="ecore:EClass" href="footballMM.ecore#//League"/>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DFx21-8EEfG4K8a34drVkA" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
@@ -493,10 +714,10 @@
         </ownedStyle>
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
       </ownedElements>
-      <ownedElements xmi:type="diagram:DNodeListElement" uid="_4_BCMO8DEfG4K8a34drVkA" name="legs : EInt" tooltipText="">
-        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//League/legs"/>
-        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//League/legs"/>
-        <ownedStyle xmi:type="diagram:BundledImage" uid="_9I2laO8DEfG4K8a34drVkA" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_-yhXAfImEfGL1qsmRmvX6w" name="numOfLegs : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//League/numOfLegs"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//League/numOfLegs"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_-yh-EPImEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
           <labelFormat>bold</labelFormat>
         </ownedStyle>
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
@@ -592,6 +813,290 @@
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1_aUUufuEfGQ6YrZzdfLOw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC%20ESupertypes']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_aCgWYPInEfGL1qsmRmvX6w" name="TableEntry" tooltipText="" outgoingEdges="_aCnEFvInEfGL1qsmRmvX6w" incomingEdges="_aCmdD_InEfGL1qsmRmvX6w" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="footballMM.ecore#//TableEntry"/>
+      <semanticElements xmi:type="ecore:EClass" href="footballMM.ecore#//TableEntry"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_aCg9cPInEfGL1qsmRmvX6w" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmDZKfIoEfGL1qsmRmvX6w" name="played : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/played"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/played"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEAMPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEAMfIoEfGL1qsmRmvX6w" name="won : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/won"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/won"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEAMvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEAM_IoEfGL1qsmRmvX6w" name="drawn : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/drawn"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/drawn"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEANPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEANfIoEfGL1qsmRmvX6w" name="lost : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/lost"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/lost"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEANvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEAN_IoEfGL1qsmRmvX6w" name="goalsFor : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/goalsFor"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/goalsFor"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEAOPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEAOfIoEfGL1qsmRmvX6w" name="goalsAgainst : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/goalsAgainst"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/goalsAgainst"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEAOvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEAO_IoEfGL1qsmRmvX6w" name="points : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/points"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//TableEntry/points"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEAPPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_aCmdD_InEfGL1qsmRmvX6w" name="[0..*] table" sourceNode="_-Og0cN3BEfGC1-a6hiTDag" targetNode="_aCgWYPInEfGL1qsmRmvX6w">
+      <target xmi:type="ecore:EReference" href="footballMM.ecore#//League/table"/>
+      <semanticElements xmi:type="ecore:EReference" href="footballMM.ecore#//League/table"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_aCnEEPInEfGL1qsmRmvX6w" description="_aCmdEPInEfGL1qsmRmvX6w" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_aCnEEvInEfGL1qsmRmvX6w" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_aCnEEfInEfGL1qsmRmvX6w" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_aCnEFvInEfGL1qsmRmvX6w" name="[0..1] team" sourceNode="_aCgWYPInEfGL1qsmRmvX6w" targetNode="_YWCR0N0QEfGC1-a6hiTDag">
+      <target xmi:type="ecore:EReference" href="footballMM.ecore#//TableEntry/team"/>
+      <semanticElements xmi:type="ecore:EReference" href="footballMM.ecore#//TableEntry/team"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_aCnEF_InEfGL1qsmRmvX6w" routingStyle="manhattan" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_aCnEGfInEfGL1qsmRmvX6w" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_aCnEGPInEfGL1qsmRmvX6w" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_fjmAYPInEfGL1qsmRmvX6w" name="Match" tooltipText="" outgoingEdges="_fjsHAPInEfGL1qsmRmvX6w _fjsHCvInEfGL1qsmRmvX6w" incomingEdges="_fjrgCPInEfGL1qsmRmvX6w" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="footballMM.ecore#//Match"/>
+      <semanticElements xmi:type="ecore:EClass" href="footballMM.ecore#//Match"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_fjmAYfInEfGL1qsmRmvX6w" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEnQPIoEfGL1qsmRmvX6w" name="matchId : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/matchId"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/matchId"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEnQfIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEnQvIoEfGL1qsmRmvX6w" name="round : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/round"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/round"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEnQ_IoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEnRPIoEfGL1qsmRmvX6w" name="isPlayed : EBoolean = false" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/isPlayed"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/isPlayed"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEnRfIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEnRvIoEfGL1qsmRmvX6w" name="homeGoals : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeGoals"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeGoals"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEnR_IoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEnSPIoEfGL1qsmRmvX6w" name="awayGoals : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayGoals"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayGoals"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmEnSfIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmEnSvIoEfGL1qsmRmvX6w" name="homeWinRate : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeWinRate"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeWinRate"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOUPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOUfIoEfGL1qsmRmvX6w" name="drawRate : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/drawRate"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/drawRate"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOUvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOU_IoEfGL1qsmRmvX6w" name="awayWinRate : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayWinRate"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayWinRate"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOVPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOVfIoEfGL1qsmRmvX6w" name="avgGoals : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/avgGoals"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/avgGoals"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOVvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOV_IoEfGL1qsmRmvX6w" name="avgShots : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/avgShots"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/avgShots"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOWPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOWfIoEfGL1qsmRmvX6w" name="avgPasses : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/avgPasses"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/avgPasses"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOWvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOW_IoEfGL1qsmRmvX6w" name="homeAvgGoals : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeAvgGoals"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeAvgGoals"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOXPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOXfIoEfGL1qsmRmvX6w" name="homeAvgShots : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeAvgShots"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeAvgShots"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOXvIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmFOX_IoEfGL1qsmRmvX6w" name="homeAvgPasses : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeAvgPasses"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homeAvgPasses"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmFOYPIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmF1YPIoEfGL1qsmRmvX6w" name="homePossession : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homePossession"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/homePossession"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmF1YfIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmF1YvIoEfGL1qsmRmvX6w" name="awayAvgGoals : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayAvgGoals"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayAvgGoals"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmF1Y_IoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmF1ZPIoEfGL1qsmRmvX6w" name="awayAvgShots : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayAvgShots"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayAvgShots"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmF1ZfIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmF1ZvIoEfGL1qsmRmvX6w" name="awayAvgPasses : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayAvgPasses"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayAvgPasses"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmF1Z_IoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BmF1aPIoEfGL1qsmRmvX6w" name="awayPossession : EDouble = 0.0" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayPossession"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="footballMM.ecore#//Match/awayPossession"/>
+        <ownedStyle xmi:type="diagram:BundledImage" uid="_BmF1afIoEfGL1qsmRmvX6w" labelAlignment="LEFT" description="_--aFxd0QEfGC1-a6hiTDag">
+          <labelFormat>bold</labelFormat>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_fjrgCPInEfGL1qsmRmvX6w" name="[0..*] match" sourceNode="_-Og0cN3BEfGC1-a6hiTDag" targetNode="_fjmAYPInEfGL1qsmRmvX6w">
+      <target xmi:type="ecore:EReference" href="footballMM.ecore#//League/match"/>
+      <semanticElements xmi:type="ecore:EReference" href="footballMM.ecore#//League/match"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_fjrgCfInEfGL1qsmRmvX6w" description="_aCmdEPInEfGL1qsmRmvX6w" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_fjrgC_InEfGL1qsmRmvX6w" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_fjrgCvInEfGL1qsmRmvX6w" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_fjsHAPInEfGL1qsmRmvX6w" name="[1..1] homeTeam" sourceNode="_fjmAYPInEfGL1qsmRmvX6w" targetNode="_YWCR0N0QEfGC1-a6hiTDag">
+      <target xmi:type="ecore:EReference" href="footballMM.ecore#//Match/homeTeam"/>
+      <semanticElements xmi:type="ecore:EReference" href="footballMM.ecore#//Match/homeTeam"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_fjsHBPInEfGL1qsmRmvX6w" description="_fjsHAfInEfGL1qsmRmvX6w" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_fjsHBvInEfGL1qsmRmvX6w" showIcon="false">
+          <labelFormat>bold</labelFormat>
+        </centerLabelStyle>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_fjsHBfInEfGL1qsmRmvX6w" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_fjsHCvInEfGL1qsmRmvX6w" name="[1..1] awayTeam" sourceNode="_fjmAYPInEfGL1qsmRmvX6w" targetNode="_YWCR0N0QEfGC1-a6hiTDag">
+      <target xmi:type="ecore:EReference" href="footballMM.ecore#//Match/awayTeam"/>
+      <semanticElements xmi:type="ecore:EReference" href="footballMM.ecore#//Match/awayTeam"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_fjsHC_InEfGL1qsmRmvX6w" description="_fjsHAfInEfGL1qsmRmvX6w" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_fjsHDfInEfGL1qsmRmvX6w" showIcon="false">
+          <labelFormat>bold</labelFormat>
+        </centerLabelStyle>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_fjsHDPInEfGL1qsmRmvX6w" showIcon="false" labelColor="39,76,114">
+          <customFeatures>labelSize</customFeatures>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
     </ownedDiagramElements>
     <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
     <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_t0aXYNzuEfGk4LK2qllW5Q"/>

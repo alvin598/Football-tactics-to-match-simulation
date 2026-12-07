@@ -33,6 +33,7 @@ import simulationMM.SimulationMMPackage;
  *   <li>{@link simulationMM.impl.SimulationImpl#getMatchId <em>Match Id</em>}</li>
  *   <li>{@link simulationMM.impl.SimulationImpl#getTeam <em>Team</em>}</li>
  *   <li>{@link simulationMM.impl.SimulationImpl#getNumOfRuns <em>Num Of Runs</em>}</li>
+ *   <li>{@link simulationMM.impl.SimulationImpl#getRound <em>Round</em>}</li>
  * </ul>
  *
  * @generated
@@ -87,6 +88,26 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 	 * @ordered
 	 */
 	protected int numOfRuns = NUM_OF_RUNS_EDEFAULT;
+
+	/**
+	 * The default value of the '{@link #getRound() <em>Round</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getRound()
+	 * @generated
+	 * @ordered
+	 */
+	protected static final int ROUND_EDEFAULT = 0;
+
+	/**
+	 * The cached value of the '{@link #getRound() <em>Round</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getRound()
+	 * @generated
+	 * @ordered
+	 */
+	protected int round = ROUND_EDEFAULT;
 
 	/**
 	 * <!-- begin-user-doc -->
@@ -172,6 +193,29 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 	 * @generated
 	 */
 	@Override
+	public int getRound() {
+		return round;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public void setRound(int newRound) {
+		int oldRound = round;
+		round = newRound;
+		if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, SimulationMMPackage.SIMULATION__ROUND, oldRound, round));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
 	public NotificationChain eInverseRemove(InternalEObject otherEnd, int featureID, NotificationChain msgs) {
 		switch (featureID) {
 			case SimulationMMPackage.SIMULATION__TEAM:
@@ -194,6 +238,8 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 				return getTeam();
 			case SimulationMMPackage.SIMULATION__NUM_OF_RUNS:
 				return getNumOfRuns();
+			case SimulationMMPackage.SIMULATION__ROUND:
+				return getRound();
 		}
 		return super.eGet(featureID, resolve, coreType);
 	}
@@ -217,6 +263,9 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 			case SimulationMMPackage.SIMULATION__NUM_OF_RUNS:
 				setNumOfRuns((Integer)newValue);
 				return;
+			case SimulationMMPackage.SIMULATION__ROUND:
+				setRound((Integer)newValue);
+				return;
 		}
 		super.eSet(featureID, newValue);
 	}
@@ -238,6 +287,9 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 			case SimulationMMPackage.SIMULATION__NUM_OF_RUNS:
 				setNumOfRuns(NUM_OF_RUNS_EDEFAULT);
 				return;
+			case SimulationMMPackage.SIMULATION__ROUND:
+				setRound(ROUND_EDEFAULT);
+				return;
 		}
 		super.eUnset(featureID);
 	}
@@ -256,6 +308,8 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 				return team != null && !team.isEmpty();
 			case SimulationMMPackage.SIMULATION__NUM_OF_RUNS:
 				return numOfRuns != NUM_OF_RUNS_EDEFAULT;
+			case SimulationMMPackage.SIMULATION__ROUND:
+				return round != ROUND_EDEFAULT;
 		}
 		return super.eIsSet(featureID);
 	}
@@ -274,6 +328,8 @@ public class SimulationImpl extends MinimalEObjectImpl.Container implements Simu
 		result.append(matchId);
 		result.append(", numOfRuns: ");
 		result.append(numOfRuns);
+		result.append(", round: ");
+		result.append(round);
 		result.append(')');
 		return result.toString();
 	}
