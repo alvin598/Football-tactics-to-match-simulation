@@ -1,111 +1,45 @@
 modeltype FOOTBALL uses "http://lnu.se/4dt903/football";
 modeltype SIM uses "http://lnu.se/4dt903/simulation";
 
+-- FootballMM League -> SimulationMM: one Simulation for the next unplayed match
+-- (the fixtures already exist in the League, created by a separate transformation)
 transformation Football2Simulation(in srcModel:FOOTBALL, out destModel:SIM);
 
 main() {
 	srcModel.objectsOfType(FOOTBALL::League)->forEach(league) {
-		league.createSimulations();
+		-- the next match = the unplayed match with the lowest matchId
+		var next : FOOTBALL::Match := league.match
+			->select(m | not m.isPlayed)
+			->sortedBy(m | m.matchId)
+			->first();
+
+		-- no unplayed match left: the season is over, nothing is created
+		if (next <> null) then {
+			next.map toSimulation(league.numOfRuns);
+		} endif;
 	};
 }
 
--- ---------------------------------------------------------------------------
--- Fixtures: round-robin with the circle method
--- ---------------------------------------------------------------------------
--- The league always has an even number of teams, 2 or more (constraint evenTeams),
--- so every team plays once per round: numTeams-1 rounds per leg.
--- Each team has a number: its index in the league's team list (1..numTeams).
--- "positions" is the circle: positions->at(p) = the number of the team at position p.
--- Each round, position 1 plays the last position, position 2 the second last, and so on.
--- After each round position 1 stays and the other teams move one step around the circle.
--- The team at position 1 alternates home/away every round, in the other pairs
--- the team on the left is home, which gives every team (almost) half of its games at home.
--- Leg 2 repeats leg 1 with home and away swapped.
-
-helper FOOTBALL::League::createSimulations() {
-	var teams : OrderedSet(FOOTBALL::Team) := self.team;
-	var numTeams : Integer := teams->size();
-	var roundsPerLeg : Integer := numTeams - 1;
-	var matchesPerRound : Integer := numTeams.div(2);
-	var matchId : Integer := 0;
-
-	var leg : Integer := 1;
-	while (leg <= self.numOfLegs) {
-		var positions : Sequence(Integer) := Sequence{1..numTeams};
-
-		var roundInLeg : Integer := 1;
-		while (roundInLeg <= roundsPerLeg) {
-			-- round number counted over the whole league (leg 2 continues after leg 1)
-			var roundNo : Integer := (leg - 1) * roundsPerLeg + roundInLeg;
-
-			var pairNo : Integer := 1;
-			while (pairNo <= matchesPerRound) {
-				-- fold the circle in half: position pairNo plays the position opposite it
-				var leftPos : Integer := pairNo;
-				var rightPos : Integer := numTeams + 1 - pairNo;
-				var leftTeamNo : Integer := positions->at(leftPos);
-				var rightTeamNo : Integer := positions->at(rightPos);
-
-				-- home or away: normally the left team is home
-				var leftIsHome : Boolean := true;
-
-				-- the team at position 1 never moves, so it would always be home:
-				-- let it play away in even rounds
-				if (pairNo = 1 and roundInLeg.mod(2) = 0) then {
-					leftIsHome := false;
-				} endif;
-
-				-- leg 2 swap the boolean
-				if (leg = 2) then {
-					leftIsHome := not leftIsHome;
-				} endif;
-
-				var homeTeamNo : Integer := if leftIsHome then leftTeamNo else rightTeamNo endif;
-				var awayTeamNo : Integer := if leftIsHome then rightTeamNo else leftTeamNo endif;
-
-				matchId := matchId + 1;
-				createSimulation(matchId, roundNo, self.numOfRuns,
-					teams->at(homeTeamNo), teams->at(awayTeamNo));
-				pairNo := pairNo + 1;
-			};
-
-			-- rotate the circle: 1, 2, 3, 4, 5, 6 -> 1, 6, 2, 3, 4, 5
-			if (numTeams > 2) then {
-				positions := Sequence{positions->at(1), positions->at(numTeams)}
-					->union(positions->subSequence(2, numTeams - 1));
-			} endif;
-			roundInLeg := roundInLeg + 1;
-		};
-		leg := leg + 1;
-	};
+-- Match -> Simulation
+mapping FOOTBALL::Match::toSimulation(runs : Integer) : SIM::Simulation {
+	matchId := self.matchId;
+	numOfRuns := runs;
+	team := Sequence{self.homeTeam.map toSimTeam(true), self.awayTeam.map toSimTeam(false)};
 }
 
--- create the simulation class
-helper createSimulation(id : Integer, roundNo : Integer, runs : Integer,
-		home : FOOTBALL::Team, away : FOOTBALL::Team) : SIM::Simulation {
-	return object SIM::Simulation@destModel {
-		matchId := id;
-		round := roundNo;
-		numOfRuns := runs;
-		team := Sequence{home.toSimTeam(true), away.toSimTeam(false)};
-	};
-}
+-- Team -> SimTeam (team stats from rule-definitions.md)
+mapping FOOTBALL::Team::toSimTeam(isHome : Boolean) : SIM::SimTeam {
+	name := self.name;
+	homeTeam := isHome;
 
--- create the simulation teams
-helper FOOTBALL::Team::toSimTeam(isHome : Boolean) : SIM::SimTeam {
-	return object SIM::SimTeam@destModel {
-		name := self.name;
-		homeTeam := isHome;
+	passing := self.avgPassing();
+	recovery := self.avgDefending();
+	shooting := self.avgShooting();
+	goalkeeping := self.goalkeeperRating();
 
-		passing := self.avgPassing();
-		recovery := self.avgDefending();
-		shooting := self.avgShooting();
-		goalkeeping := self.goalkeeperRating();
-
-		formation := self.tactics.formation.toSimFormation();
-		depth := self.tactics.depth.toSimDepth();
-		passingStyle := self.tactics.passingStyle.toSimPassingStyle();
-	};
+	formation := self.tactics.formation.toSimFormation();
+	depth := self.tactics.depth.toSimDepth();
+	passingStyle := self.tactics.passingStyle.toSimPassingStyle();
 }
 
 -- ---------------------------------------------------------------------------
