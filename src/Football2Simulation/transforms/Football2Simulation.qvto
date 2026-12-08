@@ -2,21 +2,17 @@ modeltype FOOTBALL uses "http://lnu.se/4dt903/football";
 modeltype SIM uses "http://lnu.se/4dt903/simulation";
 
 -- FootballMM League -> SimulationMM: one Simulation for the next unplayed match
--- (the fixtures already exist in the League, created by a separate transformation)
 transformation Football2Simulation(in srcModel:FOOTBALL, out destModel:SIM);
 
 main() {
-	srcModel.objectsOfType(FOOTBALL::League)->forEach(league) {
-		-- the next match = the unplayed match with the lowest matchId
-		var next : FOOTBALL::Match := league.match
-			->select(m | not m.isPlayed)
-			->sortedBy(m | m.matchId)
-			->first();
+	var league := srcModel.rootObjects()![FOOTBALL::League];
 
-		-- no unplayed match left: the season is over, nothing is created
-		if (next <> null) then {
-			next.map toSimulation(league.numOfRuns);
-		} endif;
+	-- pick the next match
+	var unplayed := league.match->select(m | not m.isPlayed)->sortedBy(m | m.matchId);
+
+	-- no unplayed match left: the season is over, nothing is created
+	if (unplayed->notEmpty()) {
+		unplayed->first().map toSimulation(league.numOfRuns);
 	};
 }
 
