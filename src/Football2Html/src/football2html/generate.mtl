@@ -68,13 +68,13 @@
       <tr><th>Statistic</th><th>[m.homeTeam.name/]</th><th>[m.awayTeam.name/]</th></tr>
       <tr><td>Win rate</td><td>[m.homeWinRate.toPercent()/]</td><td>[m.awayWinRate.toPercent()/]</td></tr>
       <tr><td>Draw rate</td><td colspan="2">[m.drawRate.toPercent()/]</td></tr>
-      <tr><td>Avg. goals</td><td>[m.homeAvgGoals.round()/]</td><td>[m.awayAvgGoals.round()/]</td></tr>
-      <tr><td>Avg. shots</td><td>[m.homeAvgShots.round()/]</td><td>[m.awayAvgShots.round()/]</td></tr>
-      <tr><td>Avg. passes</td><td>[m.homeAvgPasses.round()/]</td><td>[m.awayAvgPasses.round()/]</td></tr>
+      <tr><td>Avg. goals</td><td>[m.homeAvgGoals.roundToTwo()/]</td><td>[m.awayAvgGoals.roundToTwo()/]</td></tr>
+      <tr><td>Avg. shots</td><td>[m.homeAvgShots.roundToTwo()/]</td><td>[m.awayAvgShots.roundToTwo()/]</td></tr>
+      <tr><td>Avg. passes</td><td>[m.homeAvgPasses.roundToTwo()/]</td><td>[m.awayAvgPasses.roundToTwo()/]</td></tr>
       <tr><td>Possession</td><td>[m.homePossession.toPercent()/]</td><td>[m.awayPossession.toPercent()/]</td></tr>
-      <tr><td>Whole match: avg. goals</td><td colspan="2">[m.avgGoals.round()/]</td></tr>
-      <tr><td>Whole match: avg. shots</td><td colspan="2">[m.avgShots.round()/]</td></tr>
-      <tr><td>Whole match: avg. passes</td><td colspan="2">[m.avgPasses.round()/]</td></tr>
+      <tr><td>Whole match: avg. goals</td><td colspan="2">[m.avgGoals.roundToTwo()/]</td></tr>
+      <tr><td>Whole match: avg. shots</td><td colspan="2">[m.avgShots.roundToTwo()/]</td></tr>
+      <tr><td>Whole match: avg. passes</td><td colspan="2">[m.avgPasses.roundToTwo()/]</td></tr>
     </table>
     <p><a href="matches.html">Back to all matches</a></p>
     </body>
@@ -98,4 +98,4 @@
 [query private toPercent(x : Real) : String = let n = (x * 1000.0).round() in (n / 10).toString() + '.' + (n - (n / 10) * 10).toString() + '%' /]
 
 [comment tound to 2 decimals/]
-[query private round(x : Real) : String = let n = (x * 100.0).round() in let d = n - (n / 100) * 100 in (n / 100).toString() + '.' + (if d < 10 then '0' else '' endif) + d.toString() /]
+[query private roundToTwo(x : Real) : String = let n = (x * 100.0).round() in let d = n - (n / 100) * 100 in (n / 100).toString() + '.' + (if d < 10 then '0' else '' endif) + d.toString() /]
