@@ -3,7 +3,6 @@ package json2result;
 import java.io.IOException;
 import java.io.Reader;
 import java.nio.charset.StandardCharsets;
-import java.nio.file.DirectoryStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Map;
@@ -25,7 +24,7 @@ import resultMM.Score;
 import resultMM.TeamStats;
 
 /**
- * T2M: match_<id>_results.json (written by the generated Python) -> ResultMM model (.xmi).
+ * T2M: match_results.json -> ResultMM model (match.xmi).
  *
  * The model is built with the classes generated from resultMM.ecore (ResultMMFactory).
  */
@@ -40,19 +39,14 @@ public class Json2Result {
 
 		ResourceSet resourceSet = createResourceSet();
 
-		try (DirectoryStream<Path> files = Files.newDirectoryStream(inputDir, "match_*_results.json")) {
-			for (Path json : files) {
-				Match match = toMatch(readJson(json));
-				Path xmi = outputDir.resolve("match_" + match.getMatchId() + "_result.xmi");
-				save(resourceSet, match, xmi);
-				System.out.println(json.getFileName() + " -> " + xmi.normalize());
-			}
-		}
+		Path json = inputDir.resolve("match_results.json");
+		Match match = toMatch(readJson(json));
+		Path xmi = outputDir.resolve("match.xmi");
+		save(resourceSet, match, xmi);
+		System.out.println(json.getFileName() + " -> " + xmi.normalize());
 	}
 
-	// ---------------------------------------------------------------- mapping rules
 
-	/** JSON root object -> Match */
 	static Match toMatch(JsonObject json) {
 		Match match = FACTORY.createMatch();
 		match.setMatchId(json.get("matchId").getAsInt());
@@ -69,7 +63,6 @@ public class Json2Result {
 		return match;
 	}
 
-	/** "home" / "away" object -> TeamStats */
 	static TeamStats toTeamStats(JsonObject json) {
 		TeamStats team = FACTORY.createTeamStats();
 		team.setTeamName(json.get("name").getAsString());
@@ -89,7 +82,6 @@ public class Json2Result {
 		return score;
 	}
 
-	// ---------------------------------------------------------------- EMF / IO helpers
 
 	private static JsonObject readJson(Path file) throws IOException {
 		try (Reader reader = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {

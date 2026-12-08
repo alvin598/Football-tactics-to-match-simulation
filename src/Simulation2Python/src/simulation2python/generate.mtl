@@ -1,9 +1,8 @@
 [module generate('http://lnu.se/4dt903/simulation')/]
 
-[comment Generates match_<matchId>.py: the two teams from the model + a call to run_many in the simulation engine /]
 [comment @main /]
 [template public generateSimulation(aSimulation : simulationMM::Simulation)]
-  [file ('match_' + aSimulation.matchId.toString() + '.py', overwrite, 'UTF-8')]
+  [file ('match.py', overwrite, 'UTF-8')]
     from sample_match_simulation_realistic import run_many, Team, Formation, Depth, PassingStyle, TICKS_MEAN, TICKS_SD
     import json
     from pathlib import Path
@@ -22,14 +21,13 @@
         result = {"matchId": MATCH_ID, **run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)}
 
         # results/ next to this script, no matter which folder it is run from
-        out = Path(__file__).parent / "results" / f"match_{MATCH_ID}_results.json"
+        out = Path(__file__).parent / "results" / f"match_results.json"
         out.parent.mkdir(exist_ok=True)
         with open(out, "w", encoding="utf-8") as f:
             json.dump(result, f, indent=4, ensure_ascii=False)
   [/file]
 [/template]
 
-[comment HOME = Team(...) or AWAY = Team(...) for a SimTeam /]
 [template private pythonTeam(t : simulationMM::SimTeam)]
   [if (t.homeTeam)]HOME[else]AWAY[/if] = Team("[t.name/]",
               home_team=[if (t.homeTeam)]True[else]False[/if],
