@@ -1,0 +1,349 @@
+{
+  "league": {
+    "name": "Premier League",
+    "number_of_legs": 2,
+    "number_of_runs": 1000,
+    "teams": [
+      {
+        "name": "Manchester United",
+        "players": [
+          {
+            "id": 1,
+            "goalkeeping": 46,
+            "passing": 85
+          },
+          {
+            "id": 2,
+            "position": "Defender",
+            "defending": 82,
+            "passing": 78,
+            "shooting": 70
+          },
+          {
+            "id": 3,
+            "position": "Defender",
+            "defending": 82,
+            "passing": 78,
+            "shooting": 70
+          },
+          {
+            "id": 4,
+            "position": "Defender",
+            "defending": 82,
+            "passing": 78,
+            "shooting": 70
+          },
+          {
+            "id": 5,
+            "position": "Defender",
+            "defending": 80,
+            "passing": 76,
+            "shooting": 68
+          },
+          {
+            "id": 6,
+            "position": "Midfielder",
+            "defending": 80,
+            "passing": 88,
+            "shooting": 85
+          },
+          {
+            "id": 7,
+            "position": "Midfielder",
+            "defending": 78,
+            "passing": 86,
+            "shooting": 82
+          },
+          {
+            "id": 8,
+            "position": "Midfielder",
+            "defending": 75,
+            "passing": 84,
+            "shooting": 80
+          },
+          {
+            "id": 9,
+            "position": "Attacker",
+            "defending": 45,
+            "passing": 80,
+            "shooting": 90
+          },
+          {
+            "id": 10,
+            "position": "Attacker",
+            "defending": 42,
+            "passing": 78,
+            "shooting": 88
+          },
+          {
+            "id": 11,
+            "position": "Attacker",
+            "defending": 40,
+            "passing": 76,
+            "shooting": 86
+          }
+        ],
+        "tactics": {
+          "depth": 3,
+          "formation": "F433",
+          "passing_style": "Longballs"
+        }
+      },
+      {
+        "name": "Arsenal",
+        "players": [
+          {
+            "id": 12,
+            "goalkeeping": 84,
+            "passing": 82
+          },
+          {
+            "id": 13,
+            "position": "Defender",
+            "defending": 86,
+            "passing": 80,
+            "shooting": 72
+          },
+          {
+            "id": 14,
+            "position": "Defender",
+            "defending": 85,
+            "passing": 79,
+            "shooting": 70
+          },
+          {
+            "id": 15,
+            "position": "Defender",
+            "defending": 84,
+            "passing": 82,
+            "shooting": 68
+          },
+          {
+            "id": 16,
+            "position": "Defender",
+            "defending": 83,
+            "passing": 81,
+            "shooting": 69
+          },
+          {
+            "id": 17,
+            "position": "Midfielder",
+            "defending": 82,
+            "passing": 89,
+            "shooting": 84
+          },
+          {
+            "id": 18,
+            "position": "Midfielder",
+            "defending": 80,
+            "passing": 87,
+            "shooting": 83
+          },
+          {
+            "id": 19,
+            "position": "Midfielder",
+            "defending": 78,
+            "passing": 86,
+            "shooting": 81
+          },
+          {
+            "id": 20,
+            "position": "Attacker",
+            "defending": 44,
+            "passing": 82,
+            "shooting": 91
+          },
+          {
+            "id": 21,
+            "position": "Attacker",
+            "defending": 43,
+            "passing": 84,
+            "shooting": 89
+          },
+          {
+            "id": 22,
+            "position": "Attacker",
+            "defending": 41,
+            "passing": 80,
+            "shooting": 88
+          }
+        ],
+        "tactics": {
+          "depth": 3,
+          "formation": "F433",
+          "passing_style": "One_Touch"
+        }
+      },
+      {
+        "name": "Liverpool",
+        "players": [
+          {
+            "id": 23,
+            "goalkeeping": 86,
+            "passing": 83
+          },
+          {
+            "id": 24,
+            "position": "Defender",
+            "defending": 87,
+            "passing": 82,
+            "shooting": 73
+          },
+          {
+            "id": 25,
+            "position": "Defender",
+            "defending": 86,
+            "passing": 81,
+            "shooting": 71
+          },
+          {
+            "id": 26,
+            "position": "Defender",
+            "defending": 85,
+            "passing": 80,
+            "shooting": 69
+          },
+          {
+            "id": 27,
+            "position": "Defender",
+            "defending": 84,
+            "passing": 83,
+            "shooting": 72
+          },
+          {
+            "id": 28,
+            "position": "Midfielder",
+            "defending": 83,
+            "passing": 90,
+            "shooting": 85
+          },
+          {
+            "id": 29,
+            "position": "Midfielder",
+            "defending": 81,
+            "passing": 88,
+            "shooting": 84
+          },
+          {
+            "id": 30,
+            "position": "Midfielder",
+            "defending": 79,
+            "passing": 87,
+            "shooting": 82
+          },
+          {
+            "id": 31,
+            "position": "Attacker",
+            "defending": 45,
+            "passing": 83,
+            "shooting": 92
+          },
+          {
+            "id": 32,
+            "position": "Attacker",
+            "defending": 44,
+            "passing": 82,
+            "shooting": 90
+          },
+          {
+            "id": 33,
+            "position": "Attacker",
+            "defending": 42,
+            "passing": 81,
+            "shooting": 89
+          }
+        ],
+        "tactics": {
+          "depth": 3,
+          "formation": "F433",
+          "passing_style": "Longballs"
+        }
+      },
+      {
+        "name": "Chelsea",
+        "players": [
+          {
+            "id": 34,
+            "goalkeeping": 85,
+            "passing": 80
+          },
+          {
+            "id": 35,
+            "position": "Defender",
+            "defending": 86,
+            "passing": 79,
+            "shooting": 71
+          },
+          {
+            "id": 36,
+            "position": "Defender",
+            "defending": 85,
+            "passing": 78,
+            "shooting": 70
+          },
+          {
+            "id": 37,
+            "position": "Defender",
+            "defending": 84,
+            "passing": 80,
+            "shooting": 69
+          },
+          {
+            "id": 38,
+            "position": "Defender",
+            "defending": 83,
+            "passing": 82,
+            "shooting": 68
+          },
+          {
+            "id": 39,
+            "position": "Midfielder",
+            "defending": 81,
+            "passing": 88,
+            "shooting": 83
+          },
+          {
+            "id": 40,
+            "position": "Midfielder",
+            "defending": 80,
+            "passing": 87,
+            "shooting": 82
+          },
+          {
+            "id": 41,
+            "position": "Midfielder",
+            "defending": 78,
+            "passing": 85,
+            "shooting": 80
+          },
+          {
+            "id": 42,
+            "position": "Attacker",
+            "defending": 44,
+            "passing": 81,
+            "shooting": 90
+          },
+          {
+            "id": 43,
+            "position": "Attacker",
+            "defending": 43,
+            "passing": 80,
+            "shooting": 89
+          },
+          {
+            "id": 44,
+            "position": "Attacker",
+            "defending": 41,
+            "passing": 79,
+            "shooting": 87
+          }
+        ],
+        "tactics": {
+          "depth": 3,
+          "formation": "F433",
+          "passing_style": "Target_Man"
+        }
+      }
+    ]
+  }
+}

@@ -14,5 +14,7 @@ Export-Package: se.lnu.football.footballMM,
 Require-Bundle: org.eclipse.emf.ecore;visibility:=reexport,
  org.eclipse.ocl.pivot;visibility:=reexport,
  org.eclipse.ocl.examples.codegen;visibility:=reexport,
- org.eclipse.core.runtime
+ org.eclipse.core.runtime,
+ org.eclipse.emf.ecore.xmi,
+ com.google.gson
 Bundle-ActivationPolicy: lazy

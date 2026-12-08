@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <simulationMM:Simulation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:simulationMM="http://lnu.se/4dt903/simulation" xsi:schemaLocation="http://lnu.se/4dt903/simulation ../model/simulationMM.ecore" matchId="1" numOfRuns="1000">
-  <team name="Växjö FC" homeTeam="true" passing="68.7" recovery="61.7" shooting="80.66666666666667" goalkeeping="69" formation="F433" depth="HIGH" passingStyle="LONG_BALLS"/>
-  <team name="IFK Göteborg" passing="64.1" recovery="60.7" shooting="75.5" goalkeeping="66" formation="F352" passingStyle="TARGET_MAN"/>
+  <team name="Manchester United" homeTeam="true" passing="80.2" recovery="68.6" shooting="88.0" goalkeeping="46" formation="F433" depth="HIGH" passingStyle="LONG_BALLS"/>
+  <team name="Chelsea" passing="81.9" recovery="70.5" shooting="88.66666666666667" goalkeeping="85" formation="F433" depth="HIGH" passingStyle="TARGET_MAN"/>
 </simulationMM:Simulation>

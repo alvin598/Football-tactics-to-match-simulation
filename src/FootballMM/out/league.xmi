@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<footballMM:League xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:footballMM="http://lnu.se/4dt903/football" xsi:schemaLocation="http://lnu.se/4dt903/football ../model/footballMM.ecore" name="Premier League" numOfLegs="2" numOfRuns="1000">
+  <team name="Manchester United">
+    <player xsi:type="footballMM:GoalKeeper" id="1" passing="85" goalkeeping="46"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="2" passing="78" shooting="70" defending="82"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="3" passing="78" shooting="70" defending="82"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="4" passing="78" shooting="70" defending="82"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="5" passing="76" shooting="68" defending="80"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="6" passing="88" shooting="85" defending="80" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="7" passing="86" shooting="82" defending="78" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="8" passing="84" shooting="80" defending="75" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="9" passing="80" shooting="90" defending="45" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="10" passing="78" shooting="88" defending="42" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="11" passing="76" shooting="86" defending="40" position="Attacker"/>
+    <tactics formation="F433" depth="3"/>
+  </team>
+  <team name="Arsenal">
+    <player xsi:type="footballMM:GoalKeeper" id="12" passing="82" goalkeeping="84"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="13" passing="80" shooting="72" defending="86"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="14" passing="79" shooting="70" defending="85"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="15" passing="82" shooting="68" defending="84"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="16" passing="81" shooting="69" defending="83"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="17" passing="89" shooting="84" defending="82" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="18" passing="87" shooting="83" defending="80" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="19" passing="86" shooting="81" defending="78" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="20" passing="82" shooting="91" defending="44" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="21" passing="84" shooting="89" defending="43" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="22" passing="80" shooting="88" defending="41" position="Attacker"/>
+    <tactics formation="F433" depth="3" passingStyle="One_Touch"/>
+  </team>
+  <team name="Liverpool">
+    <player xsi:type="footballMM:GoalKeeper" id="23" passing="83" goalkeeping="86"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="24" passing="82" shooting="73" defending="87"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="25" passing="81" shooting="71" defending="86"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="26" passing="80" shooting="69" defending="85"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="27" passing="83" shooting="72" defending="84"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="28" passing="90" shooting="85" defending="83" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="29" passing="88" shooting="84" defending="81" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="30" passing="87" shooting="82" defending="79" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="31" passing="83" shooting="92" defending="45" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="32" passing="82" shooting="90" defending="44" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="33" passing="81" shooting="89" defending="42" position="Attacker"/>
+    <tactics formation="F433" depth="3"/>
+  </team>
+  <team name="Chelsea">
+    <player xsi:type="footballMM:GoalKeeper" id="34" passing="80" goalkeeping="85"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="35" passing="79" shooting="71" defending="86"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="36" passing="78" shooting="70" defending="85"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="37" passing="80" shooting="69" defending="84"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="38" passing="82" shooting="68" defending="83"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="39" passing="88" shooting="83" defending="81" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="40" passing="87" shooting="82" defending="80" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="41" passing="85" shooting="80" defending="78" position="Midfielder"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="42" passing="81" shooting="90" defending="44" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="43" passing="80" shooting="89" defending="43" position="Attacker"/>
+    <player xsi:type="footballMM:OutfieldPlayer" id="44" passing="79" shooting="87" defending="41" position="Attacker"/>
+    <tactics formation="F433" depth="3" passingStyle="Target_Man"/>
+  </team>
+  <match matchId="1" round="1" homeTeam="//@team.0" awayTeam="//@team.3"/>
+  <match matchId="2" round="1" homeTeam="//@team.1" awayTeam="//@team.2"/>
+  <match matchId="3" round="2" homeTeam="//@team.0" awayTeam="//@team.2"/>
+  <match matchId="4" round="2" homeTeam="//@team.3" awayTeam="//@team.1"/>
+  <match matchId="5" round="3" homeTeam="//@team.0" awayTeam="//@team.1"/>
+  <match matchId="6" round="3" homeTeam="//@team.2" awayTeam="//@team.3"/>
+  <match matchId="7" round="4" homeTeam="//@team.3" awayTeam="//@team.0"/>
+  <match matchId="8" round="4" homeTeam="//@team.2" awayTeam="//@team.1"/>
+  <match matchId="9" round="5" homeTeam="//@team.2" awayTeam="//@team.0"/>
+  <match matchId="10" round="5" homeTeam="//@team.1" awayTeam="//@team.3"/>
+  <match matchId="11" round="6" homeTeam="//@team.1" awayTeam="//@team.0"/>
+  <match matchId="12" round="6" homeTeam="//@team.3" awayTeam="//@team.2"/>
+  <table team="//@team.0"/>
+  <table team="//@team.1"/>
+  <table team="//@team.2"/>
+  <table team="//@team.3"/>
+</footballMM:League>

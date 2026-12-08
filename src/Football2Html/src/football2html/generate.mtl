@@ -21,7 +21,7 @@
 [template public generateTable(aLeague : footballMM::League)]
   [file ('index.html', overwrite, 'UTF-8')]
     [aLeague.name.pageStart()/]
-    <h1>[aLeague.name/] – table</h1>
+    <h1>[aLeague.name/] - table</h1>
     <table>
       <tr>
         <th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GS</th><th>GC</th><th>GD</th><th>Pts</th>
@@ -47,7 +47,7 @@
     <ul>
       [for (m | aLeague.match->sortedBy(x | x.matchId))]
         [if (m.isPlayed)]
-          <li><a href="match_[m.matchId/].html">[m.homeTeam.name/] [m.homeGoals/] – [m.awayGoals/] [m.awayTeam.name/]</a></li>
+          <li><a href="match_[m.matchId/].html">[m.homeTeam.name/] [m.homeGoals/] - [m.awayGoals/] [m.awayTeam.name/]</a></li>
         [else]
           <li>[m.homeTeam.name/] vs [m.awayTeam.name/] (not played)</li>
         [/if]
@@ -62,7 +62,7 @@
 [template public generateMatchPage(m : footballMM::Match)]
   [file ('match_' + m.matchId.toString() + '.html', overwrite, 'UTF-8')]
     [(m.homeTeam.name + ' vs ' + m.awayTeam.name).pageStart()/]
-    <h1>[m.homeTeam.name/] [m.homeGoals/] – [m.awayGoals/] [m.awayTeam.name/]</h1>
+    <h1>[m.homeTeam.name/] [m.homeGoals/] - [m.awayGoals/] [m.awayTeam.name/]</h1>
     <p>Round [m.round/], match [m.matchId/]</p>
     <table>
       <tr><th>Statistic</th><th>[m.homeTeam.name/]</th><th>[m.awayTeam.name/]</th></tr>
@@ -89,7 +89,7 @@
   <head>
     <meta charset="UTF-8">
     <title>[title/]</title>
-    <link rel="stylesheet" href="style.css"
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
   <nav><a href="index.html">Table</a> | <a href="matches.html">Matches</a></nav>
@@ -98,5 +98,5 @@
 [comment convert to percent and add '%' sign /]
 [query private toPercent(x : Real) : String = let n = (x * 1000.0).round() in (n / 10).toString() + '.' + (n - (n / 10) * 10).toString() + '%' /]
 
-[comment tound to 2 decimals/]
+[comment round to 2 decimals/]
 [query private roundToTwo(x : Real) : String = let n = (x * 100.0).round() in let d = n - (n / 100) * 100 in (n / 100).toString() + '.' + (if d < 10 then '0' else '' endif) + d.toString() /]
