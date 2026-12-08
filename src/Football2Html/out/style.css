@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 1rem; background: #f4f6f4; color: #222; }
+nav { background: #1b5e20; padding: 0.75rem 1rem; border-radius: 6px; margin-bottom: 1.5rem; }
+nav a { color: white; text-decoration: none; font-weight: bold; margin-right: 0.5rem; }
+h1 { color: #1b5e20; }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { padding: 0.5rem 0.75rem; border-bottom: 1px solid #ddd; text-align: left; }
+th { background: #2e7d32; color: white; }
+tr:nth-child(even) td { background: #f1f8f1; }
+ul { list-style: none; padding: 0; }
+li { background: white; margin-bottom: 0.4rem; padding: 0.6rem 0.8rem; border-radius: 4px; }
+a { color: #1b5e20; }
