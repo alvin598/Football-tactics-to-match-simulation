@@ -22,7 +22,7 @@
   [file ('index.html', overwrite, 'UTF-8')]
     [aLeague.name.pageStart()/]
     <h1>[aLeague.name/] – table</h1>
-    <table>
+    <table border="1">
       <tr>
         <th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GS</th><th>GC</th><th>GD</th><th>Pts</th>
       </tr>
@@ -64,7 +64,7 @@
     [(m.homeTeam.name + ' vs ' + m.awayTeam.name).pageStart()/]
     <h1>[m.homeTeam.name/] [m.homeGoals/] – [m.awayGoals/] [m.awayTeam.name/]</h1>
     <p>Round [m.round/], match [m.matchId/]</p>
-    <table>
+    <table border="1">
       <tr><th>Statistic</th><th>[m.homeTeam.name/]</th><th>[m.awayTeam.name/]</th></tr>
       <tr><td>Win rate</td><td>[m.homeWinRate.toPercent()/]</td><td>[m.awayWinRate.toPercent()/]</td></tr>
       <tr><td>Draw rate</td><td colspan="2">[m.drawRate.toPercent()/]</td></tr>
@@ -89,7 +89,6 @@
   <head>
     <meta charset="UTF-8">
     <title>[title/]</title>
-    <link rel="stylesheet" href="style.css">
   </head>
   <body>
   <nav><a href="index.html">Table</a> | <a href="matches.html">Matches</a></nav>
