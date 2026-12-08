@@ -27,7 +27,7 @@ mapping FOOTBALL::Match::toSimulation(runs : Integer) : SIM::Simulation {
 	team := Sequence{self.homeTeam.map toSimTeam(true), self.awayTeam.map toSimTeam(false)};
 }
 
--- Team -> SimTeam (team stats from rule-definitions.md)
+-- Team -> SimTeam
 mapping FOOTBALL::Team::toSimTeam(isHome : Boolean) : SIM::SimTeam {
 	name := self.name;
 	homeTeam := isHome;
@@ -42,9 +42,7 @@ mapping FOOTBALL::Team::toSimTeam(isHome : Boolean) : SIM::SimTeam {
 	passingStyle := self.tactics.passingStyle.toSimPassingStyle();
 }
 
--- ---------------------------------------------------------------------------
--- Team stats
--- ---------------------------------------------------------------------------
+-- Team stats querys
 
 -- Passing = average passing of all outfield players
 query FOOTBALL::Team::avgPassing() : Real {
@@ -69,10 +67,7 @@ query FOOTBALL::Team::goalkeeperRating() : Integer {
 	return self.player[FOOTBALL::GoalKeeper]->any(true).goalkeeping;
 }
 
--- ---------------------------------------------------------------------------
--- Tactics: FootballMM types -> SimulationMM enums
--- ---------------------------------------------------------------------------
-
+-- Tactics
 query FOOTBALL::Formation::toSimFormation() : SIM::Formation {
 	return if self = FOOTBALL::Formation::F433 then SIM::Formation::F433
 		else if self = FOOTBALL::Formation::F352 then SIM::Formation::F352
