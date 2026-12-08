@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.0"?>
+
+<!--
+-->
+
+<plugin>
+
+   <extension point="org.eclipse.emf.ecore.generated_package">
+      <!-- @generated footballMM -->
+      <package
+            uri="http://lnu.se/4dt903/football"
+            class="se.lnu.football.footballMM.FootballMMPackage"
+            genModel="model/footballMM.genmodel"/>
+   </extension>
+
+</plugin>

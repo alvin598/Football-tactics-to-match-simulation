@@ -1,7 +1,18 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: FootballMM
-Bundle-SymbolicName: FootballMM; singleton:=true
+Bundle-Name: %pluginName
+Bundle-SymbolicName: FootballMM;singleton:=true
+Automatic-Module-Name: FootballMM
 Bundle-Version: 0.1.0.qualifier
+Bundle-ClassPath: .
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Bundle-RequiredExecutionEnvironment: JavaSE-25
+Export-Package: se.lnu.football.footballMM,
+ se.lnu.football.footballMM.impl,
+ se.lnu.football.footballMM.util
 Require-Bundle: org.eclipse.emf.ecore;visibility:=reexport,
+ org.eclipse.ocl.pivot;visibility:=reexport,
+ org.eclipse.ocl.examples.codegen;visibility:=reexport,
  org.eclipse.core.runtime
+Bundle-ActivationPolicy: lazy
