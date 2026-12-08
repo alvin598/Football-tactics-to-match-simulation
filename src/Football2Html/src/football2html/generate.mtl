@@ -66,15 +66,15 @@
     <p>Round [m.round/], match [m.matchId/]</p>
     <table border="1">
       <tr><th>Statistic</th><th>[m.homeTeam.name/]</th><th>[m.awayTeam.name/]</th></tr>
-      <tr><td>Win rate</td><td>[m.homeWinRate.percent()/]</td><td>[m.awayWinRate.percent()/]</td></tr>
-      <tr><td>Draw rate</td><td colspan="2">[m.drawRate.percent()/]</td></tr>
-      <tr><td>Avg. goals</td><td>[m.homeAvgGoals.twoDecimals()/]</td><td>[m.awayAvgGoals.twoDecimals()/]</td></tr>
-      <tr><td>Avg. shots</td><td>[m.homeAvgShots.twoDecimals()/]</td><td>[m.awayAvgShots.twoDecimals()/]</td></tr>
-      <tr><td>Avg. passes</td><td>[m.homeAvgPasses.twoDecimals()/]</td><td>[m.awayAvgPasses.twoDecimals()/]</td></tr>
-      <tr><td>Possession</td><td>[m.homePossession.percent()/]</td><td>[m.awayPossession.percent()/]</td></tr>
-      <tr><td>Whole match: avg. goals</td><td colspan="2">[m.avgGoals.twoDecimals()/]</td></tr>
-      <tr><td>Whole match: avg. shots</td><td colspan="2">[m.avgShots.twoDecimals()/]</td></tr>
-      <tr><td>Whole match: avg. passes</td><td colspan="2">[m.avgPasses.twoDecimals()/]</td></tr>
+      <tr><td>Win rate</td><td>[m.homeWinRate.toPercent()/]</td><td>[m.awayWinRate.toPercent()/]</td></tr>
+      <tr><td>Draw rate</td><td colspan="2">[m.drawRate.toPercent()/]</td></tr>
+      <tr><td>Avg. goals</td><td>[m.homeAvgGoals.round()/]</td><td>[m.awayAvgGoals.round()/]</td></tr>
+      <tr><td>Avg. shots</td><td>[m.homeAvgShots.round()/]</td><td>[m.awayAvgShots.round()/]</td></tr>
+      <tr><td>Avg. passes</td><td>[m.homeAvgPasses.round()/]</td><td>[m.awayAvgPasses.round()/]</td></tr>
+      <tr><td>Possession</td><td>[m.homePossession.toPercent()/]</td><td>[m.awayPossession.toPercent()/]</td></tr>
+      <tr><td>Whole match: avg. goals</td><td colspan="2">[m.avgGoals.round()/]</td></tr>
+      <tr><td>Whole match: avg. shots</td><td colspan="2">[m.avgShots.round()/]</td></tr>
+      <tr><td>Whole match: avg. passes</td><td colspan="2">[m.avgPasses.round()/]</td></tr>
     </table>
     <p><a href="matches.html">Back to all matches</a></p>
     </body>
@@ -94,8 +94,8 @@
   <nav><a href="index.html">Table</a> | <a href="matches.html">Matches</a></nav>
 [/template]
 
-[comment 0.688 -> 68.8% (AQL has no Real * Integer, so the rounding is done with whole numbers) /]
-[query private percent(x : Real) : String = let n = (x * 1000.0).round() in (n / 10).toString() + '.' + (n - (n / 10) * 10).toString() + '%' /]
+[comment convert to percent and add '%' sign /]
+[query private toPercent(x : Real) : String = let n = (x * 1000.0).round() in (n / 10).toString() + '.' + (n - (n / 10) * 10).toString() + '%' /]
 
-[comment 2.9400000000000004 -> 2.94 /]
-[query private twoDecimals(x : Real) : String = let n = (x * 100.0).round() in let d = n - (n / 100) * 100 in (n / 100).toString() + '.' + (if d < 10 then '0' else '' endif) + d.toString() /]
+[comment tound to 2 decimals/]
+[query private round(x : Real) : String = let n = (x * 100.0).round() in let d = n - (n / 100) * 100 in (n / 100).toString() + '.' + (if d < 10 then '0' else '' endif) + d.toString() /]

@@ -28,11 +28,6 @@ import resultMM.TeamStats;
  * T2M: match_<id>_results.json (written by the generated Python) -> ResultMM model (.xmi).
  *
  * The model is built with the classes generated from resultMM.ecore (ResultMMFactory).
- *
- * Usage: Json2Result [inputDir] [outputDir]
- *   default inputDir  = ../Simulation2Python/output/results
- *   default outputDir = out
- * (paths relative to the ResultMM project, which is the working directory when run from Eclipse)
  */
 public class Json2Result {
 
