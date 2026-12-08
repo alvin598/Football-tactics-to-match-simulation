@@ -232,7 +232,7 @@ def run_many(home, away, ticks_mean, ticks_sd, n):
         totals[team] = {"goals": 0, "shots": 0, "passes": 0, "possession": 0.0}
 
     for i in range(n):
-        stats = MatchSimulation(home, away, ticks_mean, ticks_sd, seed=i).run()
+        stats = MatchSimulation(home, away, ticks_mean, ticks_sd).run()
         h, a = stats[home]["goals"], stats[away]["goals"]
         scores[(h, a)] += 1
         ticks_played = stats[home]["possession"] + stats[away]["possession"]
@@ -286,24 +286,3 @@ def run_many(home, away, ticks_mean, ticks_sd, n):
           f"(happened in {score_count / n:.1%} of the runs)")
 
     return result
-
-
-### this part will be generated in another file
-
-# RUNS = 1000
-
-# HOME = Team("Vaxjo FC", home_team = True,
-#             passing=72.6, recovery=56.3, shooting=79.7, goalkeeping=78,
-#             formation=Formation.F433, depth=Depth.HIGH, style=PassingStyle.ONE_TOUCH)
-
-# AWAY = Team("Kalmar AIK", home_team = False,
-#             passing=72.6, recovery=56.3, shooting=79.7, goalkeeping=78,
-#             formation=Formation.F433, depth=Depth.HIGH, style=PassingStyle.ONE_TOUCH)
-
-
-# if __name__ == "__main__":
-
-#     result =run_many(HOME, AWAY, TICKS_MEAN, TICKS_SD, RUNS)
-
-#     with open("match_simulation_realistic_results.json", "w") as f:
-#         json.dump(result, f, indent=4, ensure_ascii=False)
