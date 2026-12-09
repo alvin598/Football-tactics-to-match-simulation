@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<footballMM:League xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:footballMM="http://lnu.se/4dt903/football" xsi:schemaLocation="http://lnu.se/4dt903/football ../model/footballMM.ecore" name="Premier League" numOfLegs="2" numOfRuns="1000">
+<footballMM:League xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:footballMM="http://lnu.se/4dt903/football" name="Premier League" numOfLegs="2" numOfRuns="1000">
   <team name="Manchester United">
     <player xsi:type="footballMM:GoalKeeper" id="1" passing="85" goalkeeping="46"/>
     <player xsi:type="footballMM:OutfieldPlayer" id="2" passing="78" shooting="70" defending="82"/>
@@ -56,7 +56,7 @@
     <player xsi:type="footballMM:OutfieldPlayer" id="44" passing="79" shooting="87" defending="41" position="Attacker"/>
     <tactics formation="F433" depth="3" passingStyle="Target_Man"/>
   </team>
-  <match matchId="1" round="1" homeTeam="//@team.0" awayTeam="//@team.3"/>
+  <match matchId="1" round="1" homeTeam="//@team.0" awayTeam="//@team.3" isPlayed="true" awayGoals="2" homeWinRate="0.107" drawRate="0.146" awayWinRate="0.747" avgGoals="3.604" avgShots="23.525" avgPasses="1002.22" homeAvgGoals="0.959" homeAvgShots="9.278" homeAvgPasses="443.101" homePossession="0.4420540546603899" awayAvgGoals="2.645" awayAvgShots="14.247" awayAvgPasses="559.119" awayPossession="0.5579459453396102"/>
   <match matchId="2" round="1" homeTeam="//@team.1" awayTeam="//@team.2"/>
   <match matchId="3" round="2" homeTeam="//@team.0" awayTeam="//@team.2"/>
   <match matchId="4" round="2" homeTeam="//@team.3" awayTeam="//@team.1"/>
@@ -68,8 +68,8 @@
   <match matchId="10" round="5" homeTeam="//@team.1" awayTeam="//@team.3"/>
   <match matchId="11" round="6" homeTeam="//@team.1" awayTeam="//@team.0"/>
   <match matchId="12" round="6" homeTeam="//@team.3" awayTeam="//@team.2"/>
-  <table team="//@team.0"/>
+  <table team="//@team.0" played="1" lost="1" goalsAgainst="2"/>
   <table team="//@team.1"/>
   <table team="//@team.2"/>
-  <table team="//@team.3"/>
+  <table team="//@team.3" played="1" won="1" goalsFor="2" points="3"/>
 </footballMM:League>

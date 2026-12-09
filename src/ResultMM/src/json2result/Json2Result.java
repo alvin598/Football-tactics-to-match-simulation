@@ -33,17 +33,18 @@ public class Json2Result {
 	private static final ResultMMFactory FACTORY = ResultMMFactory.eINSTANCE;
 
 	public static void main(String[] args) throws IOException {
-		Path inputDir = Path.of(args.length > 0 ? args[0] : "../Simulation2Python/output/results");
-		Path outputDir = Path.of(args.length > 1 ? args[1] : "out");
-		Files.createDirectories(outputDir);
+		Path input = Path.of("../Simulation2Python/out/results/match_results.json");
+		Path output = Path.of("out/match.xmi");
+		if (output.getParent() != null) {
+			Files.createDirectories(output.getParent());
+			
+		}
 
 		ResourceSet resourceSet = createResourceSet();
 
-		Path json = inputDir.resolve("match_results.json");
-		Match match = toMatch(readJson(json));
-		Path xmi = outputDir.resolve("match.xmi");
-		save(resourceSet, match, xmi);
-		System.out.println(json.getFileName() + " -> " + xmi.normalize());
+		Match match = toMatch(readJson(input));
+		save(resourceSet, match, output);
+		System.out.println(input.getFileName() + " -> " + output.normalize());
 	}
 
 

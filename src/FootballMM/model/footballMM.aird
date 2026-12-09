@@ -3,7 +3,6 @@
   <viewpoint:DAnalysis uid="_tlNdwNzuEfGk4LK2qllW5Q" selectedViews="_tyx_sNzuEfGk4LK2qllW5Q" version="15.4.1.202403191723">
     <semanticResources>footballMM.ecore</semanticResources>
     <semanticResources>footballMM.genmodel</semanticResources>
-    <semanticResources>test_league_4_teams.xmi</semanticResources>
     <semanticResources>../out/league.xmi</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_tyx_sNzuEfGk4LK2qllW5Q">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>

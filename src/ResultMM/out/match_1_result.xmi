@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<resultMM:Match xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:resultMM="http://lnu.se/4dt903/result" xsi:schemaLocation="http://lnu.se/4dt903/result ../model/resultMM.ecore" matchId="1" numOfRuns="1000" homeWinRate="0.688" drawRate="0.17" awayWinRate="0.142" avgGoals="2.9400000000000004" avgShots="25.511" avgPasses="1002.22">
-  <home teamName="Växjö FC" avgGoals="2.115" avgShots="17.412" avgPasses="575.145" possession="0.5738643832844094"/>
-  <away teamName="IFK Göteborg" avgGoals="0.825" avgShots="8.099" avgPasses="427.075" possession="0.4261356167155905"/>
-  <predictedScore homeGoals="2" frequency="0.123"/>
-</resultMM:Match>

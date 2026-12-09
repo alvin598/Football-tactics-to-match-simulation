@@ -47,8 +47,8 @@ public class Json2Football {
 	public static final FootballMMFactory FACTORY = FootballMMFactory.eINSTANCE;
 
 	public static void main(String[] args) throws IOException {
-		Path input = Path.of(args.length > 0 ? args[0] : "in/input_data.json");
-		Path output = Path.of(args.length > 1 ? args[1] : "out/league.xmi");
+		Path input = Path.of("in/input_data.json");
+		Path output = Path.of("out/league.xmi");
 		if (output.getParent() != null) {
 			Files.createDirectories(output.getParent());
 		}
@@ -140,7 +140,7 @@ public class Json2Football {
 		return value;
 	}
 
-	/** Same rules as the metamodel (11 players, exactly one goalkeeper), checked early with a clear message. */
+	// add the 11 players to each team
 	private static void checkTeam(Team team) {
 		long keepers = team.getPlayer().stream().filter(GoalKeeper.class::isInstance).count();
 		if (team.getPlayer().size() != 11 || keepers != 1) {
