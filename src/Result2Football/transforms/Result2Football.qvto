@@ -13,8 +13,8 @@ main() {
 	log('league: ' + league.repr());
 	
 	-- only a match that exists and is not played yet gets the result
-	log('Updating footballMM: ' + match.repr());
 	if (match <> null and not match.isPlayed) then {
+		log('Updating footballMM: ' + match.repr());
 		updateMatch(match, simulated);
 
 		-- add this match's result to the two teams in the table
