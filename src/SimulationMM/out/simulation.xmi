@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<simulationMM:Simulation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:simulationMM="http://lnu.se/4dt903/simulation" xsi:schemaLocation="http://lnu.se/4dt903/simulation ../model/simulationMM.ecore" matchId="2" numOfRuns="1000">
-  <team name="Arsenal" homeTeam="true" passing="83.0" recovery="70.6" shooting="89.33333333333333" goalkeeping="84" formation="F433" depth="HIGH"/>
+<simulationMM:Simulation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:simulationMM="http://lnu.se/4dt903/simulation" xsi:schemaLocation="http://lnu.se/4dt903/simulation ../model/simulationMM.ecore" matchId="3" numOfRuns="1000">
+  <team name="Manchester United" homeTeam="true" passing="80.2" recovery="68.6" shooting="88.0" goalkeeping="46" formation="F433" depth="HIGH" passingStyle="LONG_BALLS"/>
   <team name="Liverpool" passing="83.7" recovery="71.6" shooting="90.33333333333333" goalkeeping="86" formation="F433" depth="HIGH" passingStyle="LONG_BALLS"/>
 </simulationMM:Simulation>

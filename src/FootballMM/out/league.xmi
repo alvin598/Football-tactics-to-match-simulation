@@ -58,7 +58,7 @@
   </team>
   <match matchId="1" round="1" homeTeam="//@team.0" awayTeam="//@team.3" isPlayed="true" awayGoals="2" homeWinRate="0.107" drawRate="0.146" awayWinRate="0.747" avgGoals="3.604" avgShots="23.525" avgPasses="1002.22" homeAvgGoals="0.959" homeAvgShots="9.278" homeAvgPasses="443.101" homePossession="0.4420540546603899" awayAvgGoals="2.645" awayAvgShots="14.247" awayAvgPasses="559.119" awayPossession="0.5579459453396102"/>
   <match matchId="2" round="1" homeTeam="//@team.1" awayTeam="//@team.2" isPlayed="true" homeGoals="1" homeWinRate="0.393" drawRate="0.283" awayWinRate="0.324" avgGoals="2.194" avgShots="20.646" avgPasses="997.4180000000001" homeAvgGoals="1.185" homeAvgShots="11.115" homeAvgPasses="553.758" homePossession="0.5550924076631405" awayAvgGoals="1.009" awayAvgShots="9.531" awayAvgPasses="443.66" awayPossession="0.44490759233685956"/>
-  <match matchId="3" round="2" homeTeam="//@team.0" awayTeam="//@team.2"/>
+  <match matchId="3" round="2" homeTeam="//@team.0" awayTeam="//@team.2" isPlayed="true" awayGoals="1" homeWinRate="0.131" drawRate="0.193" awayWinRate="0.676" avgGoals="3.216" avgShots="21.851" avgPasses="994.808" homeAvgGoals="0.966" homeAvgShots="9.819" homeAvgPasses="480.837" homePossession="0.48345922338166514" awayAvgGoals="2.25" awayAvgShots="12.032" awayAvgPasses="513.971" awayPossession="0.5165407766183345"/>
   <match matchId="4" round="2" homeTeam="//@team.3" awayTeam="//@team.1"/>
   <match matchId="5" round="3" homeTeam="//@team.0" awayTeam="//@team.1"/>
   <match matchId="6" round="3" homeTeam="//@team.2" awayTeam="//@team.3"/>
@@ -68,8 +68,8 @@
   <match matchId="10" round="5" homeTeam="//@team.1" awayTeam="//@team.3"/>
   <match matchId="11" round="6" homeTeam="//@team.1" awayTeam="//@team.0"/>
   <match matchId="12" round="6" homeTeam="//@team.3" awayTeam="//@team.2"/>
-  <table team="//@team.0" played="1" lost="1" goalsAgainst="2"/>
+  <table team="//@team.0" played="2" lost="2" goalsAgainst="3"/>
   <table team="//@team.1" played="1" won="1" goalsFor="1" points="3"/>
-  <table team="//@team.2" played="1" lost="1" goalsAgainst="1"/>
+  <table team="//@team.2" played="2" won="1" lost="1" goalsFor="1" goalsAgainst="1" points="3"/>
   <table team="//@team.3" played="1" won="1" goalsFor="2" points="3"/>
 </footballMM:League>
