@@ -1,29 +1,29 @@
 {
-    "matchId": 1,
+    "matchId": 2,
     "numOfRuns": 1000,
-    "homeWinRate": 0.107,
-    "drawRate": 0.146,
-    "awayWinRate": 0.747,
-    "avgGoals": 3.604,
-    "avgShots": 23.525,
-    "avgPasses": 1002.22,
+    "homeWinRate": 0.393,
+    "drawRate": 0.283,
+    "awayWinRate": 0.324,
+    "avgGoals": 2.194,
+    "avgShots": 20.646,
+    "avgPasses": 997.4180000000001,
     "home": {
-        "name": "Manchester United",
-        "avgGoals": 0.959,
-        "avgShots": 9.278,
-        "avgPasses": 443.101,
-        "possession": 0.4420540546603899
+        "name": "Arsenal",
+        "avgGoals": 1.185,
+        "avgShots": 11.115,
+        "avgPasses": 553.758,
+        "possession": 0.5550924076631405
     },
     "away": {
-        "name": "Chelsea",
-        "avgGoals": 2.645,
-        "avgShots": 14.247,
-        "avgPasses": 559.119,
-        "possession": 0.5579459453396102
+        "name": "Liverpool",
+        "avgGoals": 1.009,
+        "avgShots": 9.531,
+        "avgPasses": 443.66,
+        "possession": 0.44490759233685956
     },
     "predictedScore": {
-        "homeGoals": 0,
-        "awayGoals": 2,
-        "frequency": 0.103
+        "homeGoals": 1,
+        "awayGoals": 0,
+        "frequency": 0.122
     }
 }
