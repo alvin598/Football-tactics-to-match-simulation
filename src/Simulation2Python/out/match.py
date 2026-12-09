@@ -3,28 +3,28 @@ import json
 from pathlib import Path
 
 
-MATCH_ID = 1
+MATCH_ID = 2
 RUNS = 1000
 
-HOME = Team("Manchester United",
+HOME = Team("Arsenal",
             home_team=True,
-            passing=80.2,
-            recovery=68.6,
-            shooting=88.0,
-            goalkeeping=46,
+            passing=83.0,
+            recovery=70.6,
+            shooting=89.33333333333333,
+            goalkeeping=84,
+            formation=Formation.F433,
+            depth=Depth.HIGH,
+            style=PassingStyle.ONE_TOUCH)
+
+AWAY = Team("Liverpool",
+            home_team=False,
+            passing=83.7,
+            recovery=71.6,
+            shooting=90.33333333333333,
+            goalkeeping=86,
             formation=Formation.F433,
             depth=Depth.HIGH,
             style=PassingStyle.LONG_BALLS)
-
-AWAY = Team("Chelsea",
-            home_team=False,
-            passing=81.9,
-            recovery=70.5,
-            shooting=88.66666666666667,
-            goalkeeping=85,
-            formation=Formation.F433,
-            depth=Depth.HIGH,
-            style=PassingStyle.TARGET_MAN)
 
 
 if __name__ == "__main__":

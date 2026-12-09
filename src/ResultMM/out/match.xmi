@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<resultMM:Match xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:resultMM="http://lnu.se/4dt903/result" xsi:schemaLocation="http://lnu.se/4dt903/result ../model/resultMM.ecore" matchId="1" numOfRuns="1000" homeWinRate="0.107" drawRate="0.146" awayWinRate="0.747" avgGoals="3.604" avgShots="23.525" avgPasses="1002.22">
-  <home teamName="Manchester United" avgGoals="0.959" avgShots="9.278" avgPasses="443.101" possession="0.4420540546603899"/>
-  <away teamName="Chelsea" avgGoals="2.645" avgShots="14.247" avgPasses="559.119" possession="0.5579459453396102"/>
-  <predictedScore awayGoals="2" frequency="0.103"/>
+<resultMM:Match xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:resultMM="http://lnu.se/4dt903/result" xsi:schemaLocation="http://lnu.se/4dt903/result ../model/resultMM.ecore" matchId="2" numOfRuns="1000" homeWinRate="0.393" drawRate="0.283" awayWinRate="0.324" avgGoals="2.194" avgShots="20.646" avgPasses="997.4180000000001">
+  <home teamName="Arsenal" avgGoals="1.185" avgShots="11.115" avgPasses="553.758" possession="0.5550924076631405"/>
+  <away teamName="Liverpool" avgGoals="1.009" avgShots="9.531" avgPasses="443.66" possession="0.44490759233685956"/>
+  <predictedScore homeGoals="1" frequency="0.122"/>
 </resultMM:Match>
