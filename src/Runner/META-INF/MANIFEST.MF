@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Runner
+Bundle-SymbolicName: Runner
+Bundle-Version: 1.0.0.qualifier
+Bundle-RequiredExecutionEnvironment: JavaSE-25
+Require-Bundle: org.eclipse.emf.ecore,
+ org.eclipse.emf.ecore.xmi,
+ org.eclipse.m2m.qvt.oml,
+ org.eclipse.acceleo.aql,
+ org.eclipse.acceleo.query,
+ com.google.gson,
+ FootballMM,
+ SimulationMM,
+ ResultMM,
+ Simulation2Python,
+ Football2Html

@@ -6,6 +6,10 @@ Bundle-Version: 1.0.0.qualifier
 Require-Bundle: org.eclipse.swt,
  org.eclipse.jface,
  org.eclipse.emf.ecore,
- SimulationMM
+ SimulationMM,
+ org.eclipse.acceleo.aql,
+ org.eclipse.acceleo.query,
+  org.eclipse.acceleo.aql.profiler
 Automatic-Module-Name: Simulation2Python
 Bundle-RequiredExecutionEnvironment: JavaSE-25
+Export-Package: simulation2python
